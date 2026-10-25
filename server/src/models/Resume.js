@@ -68,6 +68,25 @@ const resumeSchema = new Schema(
       perField: { type: Schema.Types.Mixed, default: {} },
     },
     atsScore:  { type: Number, default: null },
+    atsAnalysis: {
+      overallScore:  { type: Number, default: null },
+      sectionScores: {
+        format:       { type: Number, default: 0 },
+        keywords:     { type: Number, default: 0 },
+        impact:       { type: Number, default: 0 },
+        clarity:      { type: Number, default: 0 },
+        completeness: { type: Number, default: 0 },
+      },
+      issues: [{
+        section:  String,
+        severity: { type: String, enum: ['critical', 'warning', 'info'] },
+        message:  String,
+        fix:      String,
+      }],
+      explanations: { type: Schema.Types.Mixed, default: {} },
+      stats:        { type: Schema.Types.Mixed, default: {} },
+      analyzedAt:   { type: Date, default: null },
+    },
     isActive:  { type: Boolean, default: true, index: true },
   },
   { timestamps: true }

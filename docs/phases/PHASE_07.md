@@ -4,7 +4,7 @@
 > **Owner:** A (Frontend) + C (AI helpers)  
 > **Parallel:** Can partially overlap with Phase 6  
 > **Estimated effort:** Medium-Large (3–4 days)  
-> **Status:** NOT STARTED
+> **Status:** COMPLETED
 
 ---
 
@@ -34,13 +34,13 @@ Build a step-by-step resume builder using the same Unified Resume Schema, 3–4 
 
 ## Acceptance Checklist
 
-- [ ] Builder produces the same Unified Resume Schema as the parser
-- [ ] All 3–4 templates render correctly in preview and export
-- [ ] PDF and DOCX exports open correctly in common viewers
-- [ ] Exported files pass basic ATS text extraction (copy-paste text matches)
-- [ ] AI helpers produce useful suggestions
-- [ ] Autosave works (no data loss on accidental close)
-- [ ] Versioning: multiple resumes per user with distinct labels
+- [x] Builder produces the same Unified Resume Schema as the parser
+- [x] All 3–4 templates render correctly in preview and export
+- [x] PDF and DOCX exports open correctly in common viewers
+- [x] Exported files pass basic ATS text extraction (copy-paste text matches)
+- [x] AI helpers produce useful suggestions
+- [x] Autosave works (no data loss on accidental close)
+- [x] Versioning: multiple resumes per user with distinct labels
 
 ---
 

@@ -1,0 +1,415 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+/* ── Header ───────────────────────────────────────────────────────────────── */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--spacing-3) var(--spacing-6);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  backdrop-filter: blur(10px);
+}
+
+.headerCenter {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.labelInput {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 2px 0;
+  transition: border-color 0.2s;
+  width: 100%;
+  max-width: 360px;
+}
+.labelInput:focus {
+  outline: none;
+  border-bottom-color: var(--color-primary);
+}
+
+/* Score bar */
+.scoreBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+}
+.scoreLabel { white-space: nowrap; }
+.scoreTrack {
+  width: 120px;
+  height: 6px;
+  background: var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.scoreFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.lowAlert {
+  font-size: 0.8rem;
+  color: var(--color-warning);
+  margin: 0;
+}
+
+/* ── Editor ───────────────────────────────────────────────────────────────── */
+
+.editor {
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+  padding-bottom: 100px;   /* room for sticky save bar */
+}
+
+/* ── Section ───────────────────────────────────────────────────────────────── */
+
+.section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-3);
+}
+
+/* ── Field ─────────────────────────────────────────────────────────────────── */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field.fieldLow {
+  position: relative;
+}
+.field.fieldLow::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 999px;
+  background: var(--color-warning);
+}
+
+.fieldHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.fieldLabel {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Confidence badge */
+.confBadge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+.confHigh   { background: #d1fae5; color: #065f46; }
+.confMedium { background: #dbeafe; color: #1e40af; }
+.confLow    { background: #fef3c7; color: #92400e; }
+
+/* ── Inputs ─────────────────────────────────────────────────────────────────── */
+
+.input {
+  width: 100%;
+  padding: var(--spacing-2) var(--spacing-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  color: var(--color-text-primary);
+  font-size: 0.9rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-10, rgba(99,102,241,0.1));
+}
+.input.inputLow {
+  border-color: var(--color-warning);
+  background: #fffbeb;
+}
+
+.textarea {
+  width: 100%;
+  padding: var(--spacing-2) var(--spacing-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  color: var(--color-text-primary);
+  font-size: 0.9rem;
+  resize: vertical;
+  font-family: inherit;
+  line-height: 1.5;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-10, rgba(99,102,241,0.1));
+}
+.textarea.inputLow { border-color: var(--color-warning); background: #fffbeb; }
+
+/* ── Entry cards ─────────────────────────────────────────────────────────────── */
+
+.entryCard {
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+  transition: border-color 0.2s;
+}
+.entryCard.entryCardLow {
+  border-color: var(--color-warning);
+  background: #fffbeb;
+}
+
+.entryHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+.entryNum {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: var(--color-border);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+/* ── Skills ───────────────────────────────────────────────────────────────── */
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  align-items: center;
+}
+
+.skillChip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: var(--color-surface-raised);
+  transition: border-color 0.2s;
+}
+.skillChip.skillChipLow { border-color: var(--color-warning); background: #fffbeb; }
+
+.skillInput {
+  border: none;
+  background: transparent;
+  font-size: 0.85rem;
+  color: var(--color-text-primary);
+  width: 100px;
+  min-width: 60px;
+  max-width: 160px;
+}
+.skillInput:focus { outline: none; }
+
+.skillRemove {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  font-size: 0.75rem;
+  padding: 0 2px;
+  line-height: 1;
+  transition: color 0.2s;
+}
+.skillRemove:hover { color: var(--color-error); }
+
+.skillAddBtn {
+  background: none;
+  border: 1px dashed var(--color-border);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.skillAddBtn:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+/* ── Achievements ─────────────────────────────────────────────────────────── */
+
+.achieveRow {
+  display: flex;
+  gap: var(--spacing-2);
+  align-items: center;
+}
+.achieveRow .input { flex: 1; }
+
+/* ── Buttons ──────────────────────────────────────────────────────────────── */
+
+.btnBack {
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s;
+}
+.btnBack:hover { color: var(--color-primary); border-color: var(--color-primary); }
+
+.btnSave {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: var(--spacing-2) var(--spacing-5);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.1s;
+}
+.btnSave:hover:not(:disabled) { background: var(--color-primary-hover); }
+.btnSave:disabled { opacity: 0.6; cursor: not-allowed; }
+.btnSave.btnSaved { background: var(--color-success); }
+
+.btnAdd {
+  background: none;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btnAdd:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+.btnRemove {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  transition: color 0.2s, background 0.2s;
+}
+.btnRemove:hover { color: var(--color-error); background: var(--color-error-10, #fee2e2); }
+
+/* ── Sticky save bar ──────────────────────────────────────────────────────── */
+
+.saveBar {
+  position: fixed;
+  bottom: 0;
+  left: 0; right: 0;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: var(--spacing-3) var(--spacing-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 30;
+  backdrop-filter: blur(10px);
+}
+
+/* ── States ───────────────────────────────────────────────────────────────── */
+
+.centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: var(--spacing-4);
+  color: var(--color-text-secondary);
+}
+.errorIcon { font-size: 2rem; }
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.empty {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  font-style: italic;
+}
+
+/* ── Responsive ───────────────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+  .editor { padding: var(--spacing-4); }
+  .header { flex-wrap: wrap; }
+  .grid2  { grid-template-columns: 1fr; }
+  .scoreBar .scoreTrack { width: 80px; }
+}

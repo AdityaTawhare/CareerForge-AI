@@ -1,14 +1,15 @@
 # CareerForge AI — Progress Log
 
-> **Last updated:** 2026-10-08
+> **Last updated:** 2026-10-24
 
 ---
 
 ## Current Status
 
-- **Last completed phase:** Phase 2 — Design System, UI Shell & Wireframes ✅
-- **Current task:** Awaiting Phase 3 start
-- **Next step:** Phase 3 — Database Schema & API Foundation (Owner: B)
+- **Last completed phase:** Phase 13 — Mock Interview Engine (Core) ✅
+- **Completed phases:** Phase 1 through Phase 13 ✅
+- **Current task:** Ready to start Phase 14
+- **Next step:** Phase 14 — Voice & Behaviour Analytics (Web Speech API, TTS, speech metrics)
 
 ---
 
@@ -46,6 +47,76 @@
 - Created `setup.bat` — first-time team setup script
 - Husky + commitlint + lint-staged configured
 - npm install: 847 packages ✅
+
+### Session 13 — 2026-10-25 — Phase 13 Complete ✅
+- **Backend Mocks Module:** `mockRoutes.js`, `mockController.js`, `mockService.js` mounted at `/api/mocks`
+  - Endpoints: `POST /setup`, `POST /:sessionId/start`, `POST /:sessionId/answer`, `POST /:sessionId/complete`, `GET /:sessionId/evaluation`, `GET /:sessionId/transcript`, `GET /history`
+  - Question generation: 60% curated question bank + 40% AI-generated tailored to resume + JD
+  - Modes: Standard, Project Grill (questions targeting student's actual projects from resume), Technical, HR, Aptitude
+  - Rubric AI evaluation: 0-10 per dimension (Correctness, Depth, Structure, Communication, JD relevance), evidence quotes, improvement tips, model answers
+- **Frontend Mock System:** `MockInterview.tsx` with full state-machine (setup, ready, in_progress, evaluating, results, history)
+  - Interactive split interview room with timer, counter, question panel, answer area, and STAR method helper pills
+  - Rubric scorecard breakdown, strengths/weaknesses, model answers, past mock history list
+  - Wired into `MockSetup.tsx`, `MockRoom.tsx`, `MockFeedback.tsx` and router `/app/mock`
+
+### Session 12 — 2026-10-25 — Phase 12 Complete ✅
+- **Backend Practice Module:** `practiceRoutes.js`, `practiceController.js`, `practiceService.js` mounted at `/api/practice`
+  - Endpoints: `/questions`, `/start-quiz`, `/submit-answer`, `/submit-quiz`, `/mastery`, `/code/review`, `/flashcards`, `/stats`
+  - Topic mastery calculation with accuracy tracking across DSA, DBMS, OS, CN, OOP, SQL
+- **Frontend Practice Hub:** `LearningHub.tsx` with 5 tabs (Quiz, Coding, Mastery, Flashcards, Analytics)
+  - Timed quizzes with category/topic selection, timer, instant score & explanation breakdown
+  - Monaco code editor (`CodingPractice.tsx`) with built-in problem set, Web Worker JS execution, Pyodide Python WASM runner, AI code reviews
+  - Interactive 3D flip flashcards with spaced repetition metadata
+  - Pyodide CDN added to `index.html`
+
+### Session 11 — 2026-10-25 — Phase 11 Complete ✅
+- **Backend Roadmap Module:** `roadmapRoutes.js`, `roadmapController.js`, `roadmapService.js` mounted at `/api/roadmaps`
+  - Endpoints: `POST /generate`, `GET /me`, `PUT /:id/task/:taskId`, `POST /:id/replan`, `GET /:id/progress`, `GET /:id/graph`
+  - LLM prompts: `roadmap_generation.v1.md`, `project_recommendation.v1.md`, `coding_plan.v1.md`
+  - Adaptive re-planning & progress calculation
+- **Frontend Roadmap Page:** `RoadmapView.tsx` with 4 tabs (Tasks, Dependency Graph, Projects, Coding Plan)
+  - 3 tracks: Technical, Aptitude, HR
+  - Interactive task status updating (pending → in progress → completed / skipped) with feedback rating (easy / good / hard)
+  - React Flow dependency graph using `KnowledgeGraph.tsx`
+  - Project recommendations with tech stack tags and gap address tags
+
+### Session 10 — 2026-10-24 — Phase 10 Complete ✅
+- **Gap Engine & Matching Module:** `gapRoutes.js`, `gapController.js`, `gapService.js` mounted at `/api/gap`
+  - SBERT semantic similarity matching + skills taxonomy exact/fuzzy match
+  - Multi-round gap analysis with mandatory skill cut-offs & CGPA eligibility
+  - Transparent readiness formula with weights
+- **Frontend Gap Pages:** `GapReport.tsx`, `ReadinessReport.tsx`, radar chart & heatmap visualization
+
+### Session 9 — 2026-10-24 — Phase 9 Complete ✅
+- **LLM Prompts:** Added `jd_parser.v1.md` (extracts must-have/nice-to-have skills, tools, keywords, responsibilities) and `company_draft.v1.md` (AI-drafts Company DNA for unknown companies)
+- **Company Module (backend):** `company.service.js`, `company.controller.js`, `company.routes.js` — list, search, get, vote, AI draft, admin CRUD (create/update/delete company & rounds), mounted at `/api/companies`
+- **JD Module (backend):** `jd.service.js`, `jd.controller.js`, `jd.routes.js` — LLM parse, save, list, get endpoints at `/api/jd`; on save → Journey advances to `JD_ANALYZED`
+- **Seed data:** Expanded `seedCompanies.js` from 10 to **32 companies** spanning IT Services, Product/Fintech, FoodTech, SaaS, Consulting, and AdTech sectors
+- **TargetSelection page:** Searchable company dropdown with real-time fuzzy search, role suggestions pills, 4-step progress indicator, AI Draft warning banner
+- **JDAnalysis page:** Tab-switch (paste / URL), AI JD parser call, color-coded skill tag results (Must / Nice-to-Have / Tools / Keywords), ATS keyword count
+- **CompanyDNA page:** Tabbed round browser with difficulty stars, topic/skill tags, preparation tips, common interview questions, student voting with live counts, AI Draft orange banner
+- **TypeScript:** `0 errors` (`npx tsc --noEmit`)
+
+### Session 4 — 2026-10-17 — Phase 4 Complete ✅
+- Installed: `bcryptjs`, `jsonwebtoken`, `cookie-parser` on server
+- **Backend auth module:**
+  - `server/src/modules/auth/auth.utils.js` — bcrypt hash/compare, JWT sign/verify, httpOnly cookie options
+  - `server/src/modules/auth/auth.schemas.js` — Zod schemas for signup, login, onboarding, change-password
+  - `server/src/modules/auth/auth.service.js` — signup (creates User+Profile+Journey), login, refreshTokens, getMe, saveOnboarding, updateProfile, changePassword, deleteAccount, changeUserRole
+  - `server/src/modules/auth/auth.controller.js` — Swagger-annotated controllers for all endpoints
+  - `server/src/modules/auth/auth.routes.js` — strict auth rate limiter (10/15min), all routes mounted
+  - `server/src/middleware/auth.js` — `authenticate` (JWT cookie verify) + `authorize(...roles)` RBAC middleware
+  - `server/src/index.js` — wired `cookieParser()` + auth router at `/api/auth` and `/api`
+- **Frontend auth:**
+  - `client/src/stores/authStore.ts` — Zustand persisted store with user state, fetchMe, logout, authApi helpers
+  - `client/src/components/auth/ProtectedRoute.tsx` — guards: auth, role, onboarding redirect, guestOnly
+  - `client/src/pages/auth/Login.tsx` — real API call, error banner, loading spinner, return-URL redirect
+  - `client/src/pages/auth/Signup.tsx` — split name fields, real API call, redirect to onboarding
+  - `client/src/pages/onboarding/Onboarding.tsx` — 6-step animated wizard (personal, academic, goals, skills, prefs, consent)
+  - `client/src/pages/onboarding/Onboarding.module.css` — full sidebar stepper + content layout
+  - `client/src/router.tsx` — all routes wrapped in ProtectedRoute with correct role/onboarding guards
+- **Tests:** `server/src/__tests__/auth.test.js` — 4 auth unit tests (signup 201, conflict 409, bad payload 400, unauthenticated 401)
+- **Build:** ✅ 0 TypeScript errors
 
 ### Session 3 — 2026-10-08 — Phase 2 Complete ✅
 - Installed: framer-motion, lucide-react, recharts, reactflow, @hello-pangea/dnd, zustand, clsx, tailwind-merge

@@ -1,10 +1,11 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   LayoutDashboard, FileText, User, Target, BarChart2, Map,
-  Mic, Briefcase, MessageSquare, Settings, ChevronLeft, Zap,
+  Mic, Briefcase, MessageSquare, Settings, ChevronLeft, Zap, LogOut,
 } from 'lucide-react';
 import { ROUTES } from '@/lib/constants';
+import { useAuthStore } from '@/stores/authStore';
 import styles from './Sidebar.module.css';
 
 const navItems = [
@@ -25,6 +26,13 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ collapsed, onToggle }: SidebarProps) {
+  const { logout, user } = useAuthStore();
+  const navigate = useNavigate();
+
+  const handleLogout = async () => {
+    await logout();
+    navigate('/login');
+  };
   return (
     <motion.aside
       className={styles.sidebar}
@@ -81,8 +89,26 @@ export default function Sidebar({ collapsed, onToggle }: SidebarProps) {
         ))}
       </nav>
 
-      {/* Bottom — Settings + Collapse toggle */}
+      {/* Bottom — Settings + Logout + Collapse toggle */}
       <div className={styles.bottom}>
+        {/* User info when expanded */}
+        <AnimatePresence>
+          {!collapsed && user && (
+            <motion.div
+              className={styles.userInfo}
+              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+            >
+              <div className={styles.userAvatar}>
+                {user.firstName?.[0]?.toUpperCase() || '?'}
+              </div>
+              <div className={styles.userMeta}>
+                <span className={styles.userName}>{user.firstName} {user.lastName}</span>
+                <span className={styles.userRole}>{user.role}</span>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
         <NavLink
           to={ROUTES.SETTINGS}
           className={({ isActive }) =>
@@ -99,6 +125,24 @@ export default function Sidebar({ collapsed, onToggle }: SidebarProps) {
             )}
           </AnimatePresence>
         </NavLink>
+
+        {/* Logout button */}
+        <button
+          className={`${styles.navItem} ${styles.logoutBtn}`}
+          onClick={handleLogout}
+          title={collapsed ? 'Logout' : undefined}
+          id="sidebar-logout-btn"
+          aria-label="Logout"
+        >
+          <LogOut size={20} strokeWidth={1.75} className={styles.navIcon} />
+          <AnimatePresence>
+            {!collapsed && (
+              <motion.span className={styles.navLabel} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+                Logout
+              </motion.span>
+            )}
+          </AnimatePresence>
+        </button>
 
         <button
           className={styles.collapseBtn}

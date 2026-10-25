@@ -4,7 +4,7 @@
 > **Owner:** C (AI/NLP lead)  
 > **Parallel:** None — needs Phase 8 + 9  
 > **Estimated effort:** Medium-Large (3–4 days)  
-> **Status:** NOT STARTED
+> **Status:** ✅ COMPLETED
 
 ---
 

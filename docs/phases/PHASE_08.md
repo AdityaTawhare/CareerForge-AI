@@ -4,7 +4,7 @@
 > **Owner:** C (AI) + A (Frontend)  
 > **Parallel:** Phase 9 can partially overlap  
 > **Estimated effort:** Medium-Large (3–4 days)  
-> **Status:** NOT STARTED
+> **Status:** COMPLETED
 
 ---
 
@@ -54,12 +54,12 @@ Build ATS scoring with section-level scores, issue detection with fix suggestion
 
 ## Acceptance Checklist
 
-- [ ] ATS score shows per-section breakdown with explanations
-- [ ] Issues list includes actionable fix suggestions
-- [ ] Skills mapped to taxonomy with proficiency levels
-- [ ] Profile auto-updates when resume changes
-- [ ] GitHub import extracts languages and projects (if token provided)
-- [ ] Skill Passport shows evidence for each skill
+- [x] ATS score shows per-section breakdown with explanations
+- [x] Issues list includes actionable fix suggestions
+- [x] Skills mapped to taxonomy with proficiency levels
+- [x] Profile auto-updates when resume changes
+- [x] GitHub import extracts languages and projects (if token provided)
+- [x] Skill Passport shows evidence for each skill
 
 ---
 

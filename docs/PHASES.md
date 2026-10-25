@@ -8,19 +8,19 @@
 
 | # | Phase | Priority | Owner | Status | Parallel with | Notes |
 |---|---|---|---|---|---|---|
-| 1 | Foundation & Project Setup | [M] | B | NOT STARTED | — | Must be first |
-| 2 | Design System, UI Shell & Wireframes | [M] | A | NOT STARTED | 3 | A and B work in parallel |
-| 3 | Database Schema & API Foundation | [M] | B | NOT STARTED | 2 | A and B work in parallel |
-| 4 | Authentication, Roles & Onboarding | [M] | B + A | NOT STARTED | — | Needs Phase 2 + 3 done |
-| 5 | LLM Gateway & AI Infrastructure | [M] | C | NOT STARTED | 4 | C starts while A+B do auth |
-| 6 | Resume Stage A: Upload & Parser | [M] | C + A | NOT STARTED | — | Needs Phase 5 |
-| 7 | Resume Stage B: Builder & Generator | [M] | A + C | NOT STARTED | 6 (partial) | Can overlap with Phase 6 |
-| 8 | Resume Analysis & Profile / Skill Passport | [M] | C + A | NOT STARTED | — | Needs Phase 6 + 7 |
-| 9 | Target Company, JD Intelligence & Company DNA | [M] | C + B | NOT STARTED | 8 (partial) | Can overlap with Phase 8 |
-| 10 | Resume↔Job Matching & Skill Gap Engine | [M] | C | NOT STARTED | — | Needs Phase 8 + 9 |
-| 11 | Roadmap 1: Placement Roadmap Generator | [M] | C + A | NOT STARTED | — | Needs Phase 10 |
-| 12 | Learning Hub & Practice Engine | [M] | D + A | NOT STARTED | 11 | D starts while C+A do Roadmap |
-| 13 | Mock Interview Engine (Core) | [M] | D + C | NOT STARTED | — | Needs Phase 11 + 12 |
+| 1 | Foundation & Project Setup | [M] | B | DONE ✅ | — | Must be first |
+| 2 | Design System, UI Shell & Wireframes | [M] | A | DONE ✅ | 3 | A and B work in parallel |
+| 3 | Database Schema & API Foundation | [M] | B | DONE ✅ | 2 | A and B work in parallel |
+| 4 | Authentication, Roles & Onboarding | [M] | B + A | DONE ✅ | — | Needs Phase 2 + 3 done |
+| 5 | LLM Gateway & AI Infrastructure | [M] | C | DONE ✅ | 4 | C starts while A+B do auth |
+| 6 | Resume Stage A: Upload & Parser | [M] | C + A | DONE ✅ | — | Needs Phase 5 |
+| 7 | Resume Stage B: Builder & Generator | [M] | A + C | DONE ✅ | 6 (partial) | Can overlap with Phase 6 |
+| 8 | Resume Analysis & Profile / Skill Passport | [M] | C + A | DONE ✅ | — | Needs Phase 6 + 7 |
+| 9 | Target Company, JD Intelligence & Company DNA | [M] | C + B | DONE ✅ | 8 (partial) | Can overlap with Phase 8 |
+| 10 | Resume↔Job Matching & Skill Gap Engine | [M] | C | DONE ✅ | — | Needs Phase 8 + 9 |
+| 11 | Roadmap 1: Placement Roadmap Generator | [M] | C + A | DONE ✅ | — | Needs Phase 10 |
+| 12 | Learning Hub & Practice Engine | [M] | D + A | DONE ✅ | 11 | D starts while C+A do Roadmap |
+| 13 | Mock Interview Engine (Core) | [M] | D + C | DONE ✅ | — | Needs Phase 11 + 12 |
 | 14 | Voice & Behaviour Analytics | [S] | D | NOT STARTED | 13 (late) | Can start once mock basics work |
 | 15 | Performance Analytics & Roadmap 2 | [M] | C + D | NOT STARTED | — | Needs Phase 13 |
 | 16 | Company Readiness, Final Prep & Job Tools | [M] | C + B + A | NOT STARTED | — | Needs Phase 15 |

@@ -33,4 +33,16 @@ export class ApiResponse {
   static noContent(res) {
     return res.status(204).send();
   }
+
+  /**
+   * Returns a plain { success, data, message } object — useful for
+   * res.json(ApiResponse.success(...)) style responses.
+   */
+  static success(data = null, message = 'Success') {
+    return { success: true, data, message };
+  }
+
+  static fail(message = 'Error', code = 'ERROR') {
+    return { success: false, message, code };
+  }
 }

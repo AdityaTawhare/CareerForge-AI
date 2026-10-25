@@ -1,0 +1,59 @@
+{
+  "resume_analysis": {
+    "skills": ["Data Structures", "Algorithms", "React", "Node.js", "MongoDB", "Python"],
+    "experience_years": 0,
+    "education": {
+      "degree": "B.E.",
+      "field": "Computer Engineering",
+      "institution": "Zeal College of Engineering, Pune"
+    },
+    "summary": "Final year Computer Engineering student with strong DSA fundamentals and full-stack development skills. Built 3 web projects using MERN stack.",
+    "strengths": ["Strong problem solving", "Modern web development", "Good academic record (CGPA 8.2)"],
+    "improvements": ["System design experience needed", "Cloud/AWS exposure limited", "No internship experience yet"],
+    "_demo": true
+  },
+  "job_description_parse": {
+    "title": "Software Development Engineer (SDE-1)",
+    "company": "Google",
+    "required_skills": ["Data Structures", "Algorithms", "Problem Solving", "Java or C++ or Python"],
+    "preferred_skills": ["System Design", "Distributed Systems", "Open Source"],
+    "experience_years": 0,
+    "responsibilities": [
+      "Design and implement scalable software components",
+      "Write clean, efficient, and maintainable code",
+      "Collaborate with senior engineers on complex features"
+    ],
+    "qualifications": ["B.Tech/B.E. in CS or related field", "Strong programming fundamentals"],
+    "_demo": true
+  },
+  "gap_analysis": {
+    "readiness_score": 62,
+    "matched_skills": ["Data Structures", "Algorithms", "Python"],
+    "missing_skills": ["System Design", "Distributed Systems", "Low-level programming"],
+    "partial_skills": ["Problem Solving", "Java"],
+    "priority_gaps": [
+      { "skill": "System Design", "importance": "critical", "estimated_weeks": 4 },
+      { "skill": "Advanced DSA", "importance": "high", "estimated_weeks": 3 }
+    ],
+    "estimated_prep_weeks": 8,
+    "_demo": true
+  },
+  "interview_question": [
+    {
+      "question": "Implement a function to find the longest common subsequence of two strings.",
+      "type": "technical",
+      "difficulty": "medium",
+      "hints": ["Think dynamic programming", "Build a 2D DP table"],
+      "model_answer": "Use DP with O(m*n) time and space. Build table where dp[i][j] = LCS of first i and j characters.",
+      "_demo": true
+    },
+    {
+      "question": "Design a URL shortener like bit.ly.",
+      "type": "technical",
+      "difficulty": "hard",
+      "hints": ["Consider hash functions", "Think about collisions", "What about analytics?"],
+      "model_answer": "Use base62 encoding, consistent hashing for distributed storage, Redis for caching hot URLs.",
+      "_demo": true
+    }
+  ]
+}

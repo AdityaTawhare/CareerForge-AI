@@ -1,4 +1,6 @@
-﻿import PlaceholderPage from '@/components/common/PlaceholderPage';
+import { Navigate } from 'react-router-dom';
+
+/** /app/resume/upload → redirect to the Resume Hub (which has the upload dropzone built in) */
 export default function ResumeUpload() {
-  return <PlaceholderPage title="Resume Upload" description="Upload or paste your resume for AI parsing. Built in Phase 6." />;
+  return <Navigate to="/app/resume" replace />;
 }

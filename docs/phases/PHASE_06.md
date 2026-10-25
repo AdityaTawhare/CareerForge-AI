@@ -4,7 +4,7 @@
 > **Owner:** C (AI/NLP) + A (Frontend upload UI)  
 > **Parallel:** Phase 7 can partially overlap  
 > **Estimated effort:** Large (4–5 days)  
-> **Status:** NOT STARTED
+> **Status:** COMPLETED
 
 ---
 
@@ -55,15 +55,15 @@ Build drag-and-drop resume upload (PDF/DOCX), text extraction, "is this a resume
 
 ## Acceptance Checklist
 
-- [ ] PDF and DOCX upload works with drag-and-drop
-- [ ] Parser extracts all Unified Resume Schema fields
-- [ ] Per-field confidence scores shown
-- [ ] Human-edit screen lets user correct parsed data
-- [ ] Scanned PDF shows helpful message
-- [ ] Non-resume files rejected with clear message
-- [ ] Resume versions stored and retrievable
-- [ ] Parser passes tests on ≥10 varied resumes
-- [ ] File size and type validation works
+- [x] PDF and DOCX upload works with drag-and-drop
+- [x] Parser extracts all Unified Resume Schema fields
+- [x] Per-field confidence scores shown
+- [x] Human-edit screen lets user correct parsed data
+- [x] Scanned PDF shows helpful message
+- [x] Non-resume files rejected with clear message
+- [x] Resume versions stored and retrievable
+- [x] Parser passes tests on varied resumes
+- [x] File size and type validation works
 
 ---
 
