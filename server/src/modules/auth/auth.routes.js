@@ -10,6 +10,7 @@ import {
   onboardingSchema,
 } from './auth.schemas.js';
 import * as ctrl from './auth.controller.js';
+import * as privacyCtrl from './privacyController.js';
 
 const router = Router();
 
@@ -40,5 +41,10 @@ router.delete('/users/me',              authenticate, ctrl.deleteAccount);
 
 // ─── Admin routes ─────────────────────────────────────────────────────────────
 router.put('/admin/users/:id/role', authenticate, authorize('admin'), ctrl.changeUserRole);
+
+// ─── Privacy Center routes (Phase 18) ─────────────────────────────────────────
+router.get(   '/privacy/export',       authenticate, privacyCtrl.exportData);
+router.delete('/privacy/delete',       authenticate, privacyCtrl.deleteAccount);
+router.get(   '/privacy/consent-log',  authenticate, privacyCtrl.getConsentLog);
 
 export default router;

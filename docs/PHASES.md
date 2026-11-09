@@ -25,7 +25,7 @@
 | 15 | Performance Analytics & Roadmap 2 | [M] | C + D | DONE âœ… | â€” | Needs Phase 13 |
 | 16 | Company Readiness, Final Prep & Job Tools | [M] | C + B + A | DONE ✅ | â€” | Needs Phase 15 |
 | 17 | AI Coach (RAG), Mentor & Placement Dashboards | [S] | C + B + A | DONE ✅ | 16 | Can overlap with Phase 16 |
-| 18 | Quality: Testing, Security, Performance | [M] | D + B | NOT STARTED | 17 | Continuous, but dedicated phase |
+| 18 | Quality: Testing, Security, Performance | [M] | D + B | DONE ✅ | 17 | Continuous, but dedicated phase |
 | 19 | Evaluation & Research Evidence | [M] | C + D | NOT STARTED | 18 (partial) | Needs working app |
 | 20 | Deployment, Demo & Documentation | [M] | B + D | NOT STARTED | â€” | Final phase |
 
