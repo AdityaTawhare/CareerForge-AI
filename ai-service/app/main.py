@@ -2,11 +2,12 @@
 CareerForge AI — FastAPI application entry point.
 
 Services grow per phase:
-  Phase 1: /health
-  Phase 5: /embed, /embed/batch  ← ACTIVE
-  Phase 6: /parse/resume
-  Phase 9: /parse/jd, /company/draft
+  Phase 1:  /health
+  Phase 5:  /embed, /embed/batch
+  Phase 6:  /parse/resume
+  Phase 9:  /parse/jd, /company/draft
   Phase 10: /match/resume-jd, /gap/analyze
+  Phase 14: /speech/transcribe, /speech/analyze
 """
 
 import time
@@ -68,12 +69,14 @@ app.add_middleware(
 from app.routers import parse as parse_router
 from app.routers import analyze as analyze_router
 from app.routers import gap as gap_router
+from app.routers import speech as speech_router
 
 app.include_router(embed.router,          prefix="/embed",   tags=["Embeddings"])
 app.include_router(parse_router.router,   prefix="/parse",   tags=["Resume Parsing"])
 app.include_router(analyze_router.router, prefix="/analyze", tags=["Resume Analysis"])
 app.include_router(analyze_router.router, prefix="/extract", tags=["Skill Extraction"])
 app.include_router(gap_router.router)
+app.include_router(speech_router.router,  prefix="/speech",  tags=["Speech Analytics"])
 
 
 # ── Health endpoint ───────────────────────────────────────────────────────────

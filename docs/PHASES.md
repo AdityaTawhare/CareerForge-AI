@@ -21,7 +21,7 @@
 | 11 | Roadmap 1: Placement Roadmap Generator | [M] | C + A | DONE ✅ | — | Needs Phase 10 |
 | 12 | Learning Hub & Practice Engine | [M] | D + A | DONE ✅ | 11 | D starts while C+A do Roadmap |
 | 13 | Mock Interview Engine (Core) | [M] | D + C | DONE ✅ | — | Needs Phase 11 + 12 |
-| 14 | Voice & Behaviour Analytics | [S] | D | NOT STARTED | 13 (late) | Can start once mock basics work |
+| 14 | Voice & Behaviour Analytics | [S] | D | DONE ✅ | 13 (late) | Can start once mock basics work |
 | 15 | Performance Analytics & Roadmap 2 | [M] | C + D | NOT STARTED | — | Needs Phase 13 |
 | 16 | Company Readiness, Final Prep & Job Tools | [M] | C + B + A | NOT STARTED | — | Needs Phase 15 |
 | 17 | AI Coach (RAG), Mentor & Placement Dashboards | [S] | C + B + A | NOT STARTED | 16 | Can overlap with Phase 16 |

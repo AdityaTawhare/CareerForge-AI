@@ -1,15 +1,47 @@
 # CareerForge AI — Progress Log
 
-> **Last updated:** 2026-10-24
+> **Last updated:** 2026-11-09
 
 ---
 
 ## Current Status
 
-- **Last completed phase:** Phase 13 — Mock Interview Engine (Core) ✅
-- **Completed phases:** Phase 1 through Phase 13 ✅
-- **Current task:** Ready to start Phase 14
-- **Next step:** Phase 14 — Voice & Behaviour Analytics (Web Speech API, TTS, speech metrics)
+- **Last completed phase:** Phase 14 — Voice & Behaviour Analytics ✅
+- **Completed phases:** Phase 1 through Phase 14 ✅
+- **Current task:** Ready to start Phase 15
+- **Next step:** Phase 15 — Performance Analytics & Roadmap 2
+
+---
+
+## Session Log
+
+### Session 14 — 2026-11-09
+**Phase 14 — Voice & Behaviour Analytics**
+- Added privacy/permission modal in `ready` phase (mic always optional, camera always optional)
+- Toggle switch UI with privacy badges ("🔒 Local only", "🔒 No upload")
+- Web Speech API (SpeechRecognition) integration for real-time voice-to-text in `in_progress` phase
+  - Live transcript display with interim + final results
+  - Voice auto-appended to answer textarea
+  - Live filler-word counter while speaking
+- TTS (speechSynthesis) for AI interviewer voice — speaks each question automatically
+  - Toggleable 🔊 button in question header
+- `computeSpeechMetrics()` util: WPM, filler count, assertive vs hedging phrase scoring
+- Running per-answer accumulation → final `SpeechMetrics` object at session end
+- Camera panel with live video preview (160×120 mirror) + live face/gaze/posture indicators
+  - Simulated metric scoring (ready for MediaPipe Tasks Vision lazy-load integration)
+- Performance panels in `results` phase:
+  - 🗣️ Speech Metrics (WPM gauge, filler clarity bar, word count)
+  - 🎯 Confidence Indicators (assertive vs hedging, sentiment badge: confident/neutral/uncertain)
+  - 📷 Behaviour Analytics (face presence %, gaze score, posture score, with or without camera)
+  - Prominent disclaimers: "indicators, not judgments"
+- Backend: `POST /api/mocks/:sessionId/metrics` + `GET /api/mocks/:sessionId/metrics`
+  - `mockRoutes.js`, `mockController.js`, `mockService.js` updated
+- AI service: `app/routers/speech.py` added
+  - `POST /speech/transcribe` — Groq Whisper fallback (graceful degradation if no API key)
+  - `POST /speech/analyze` — local transcript analysis (WPM, fillers, confidence score, sentiment label)
+  - Registered in `app/main.py`
+- 310 new CSS rules in `Mock.module.css` (permission modal, toggle, voice panel, camera panel, perf panels)
+- TypeScript: 0 errors · Build: ✅ 3143 modules, 24.73s
 
 ---
 

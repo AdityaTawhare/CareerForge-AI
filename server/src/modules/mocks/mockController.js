@@ -36,3 +36,14 @@ export const getTranscript = asyncHandler(async (req, res) => {
   const data = await svc.getTranscript(req.user.id, req.params.sessionId);
   res.json(ApiResponse.success(data));
 });
+
+// Phase 14 — Voice & Behaviour Analytics
+export const saveMetrics = asyncHandler(async (req, res) => {
+  const data = await svc.saveMetrics(req.user.id, req.params.sessionId, req.body);
+  res.json(ApiResponse.success(data, 'Metrics saved'));
+});
+
+export const getMetrics  = asyncHandler(async (req, res) => {
+  const data = await svc.getMetrics(req.user.id, req.params.sessionId);
+  res.json(ApiResponse.success(data));
+});

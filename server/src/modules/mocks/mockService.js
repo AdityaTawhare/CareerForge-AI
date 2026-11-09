@@ -369,3 +369,46 @@ export const getTranscript = async (userId, sessionId) => {
   const answers = await MockAnswer.find({ sessionId }).sort({ questionIndex: 1 }).lean();
   return { session, answers };
 };
+
+// ─── Phase 14: Voice & Behaviour Metrics ──────────────────────────────────────
+
+/**
+ * Save aggregated speech and camera metrics for a completed session.
+ * No raw audio/video is stored — only computed numbers.
+ */
+export const saveMetrics = async (userId, sessionId, { speechMetrics, cameraMetrics }) => {
+  const session = await MockSession.findOne({ _id: sessionId, userId });
+  if (!session) throw ApiError.notFound('Session not found');
+
+  if (speechMetrics) {
+    session.speechMetrics = {
+      wpm:             speechMetrics.wpm             ?? session.speechMetrics?.wpm,
+      fillerCount:     speechMetrics.fillerCount      ?? session.speechMetrics?.fillerCount,
+      pauseCount:      speechMetrics.pauseCount       ?? session.speechMetrics?.pauseCount,
+      avgPauseDuration: speechMetrics.avgPauseDuration ?? session.speechMetrics?.avgPauseDuration,
+    };
+  }
+
+  if (cameraMetrics) {
+    session.cameraMetrics = {
+      facePresencePercent: cameraMetrics.facePresencePercent ?? session.cameraMetrics?.facePresencePercent,
+      gazeScore:           cameraMetrics.gazeScore            ?? session.cameraMetrics?.gazeScore,
+      postureScore:        cameraMetrics.postureScore         ?? session.cameraMetrics?.postureScore,
+    };
+  }
+
+  await session.save();
+  return { speechMetrics: session.speechMetrics, cameraMetrics: session.cameraMetrics };
+};
+
+/**
+ * Retrieve speech and camera metrics for a session.
+ */
+export const getMetrics = async (userId, sessionId) => {
+  const session = await MockSession.findOne({ _id: sessionId, userId }).lean();
+  if (!session) throw ApiError.notFound('Session not found');
+  return {
+    speechMetrics: session.speechMetrics || null,
+    cameraMetrics: session.cameraMetrics || null,
+  };
+};

@@ -12,4 +12,8 @@ router.get('/:sessionId/evaluation',       authenticate, ctrl.getEval);
 router.get('/:sessionId/transcript',       authenticate, ctrl.getTranscript);
 router.get('/history',                     authenticate, ctrl.getHistory);
 
+// Phase 14 — Voice & Behaviour Analytics
+router.post('/:sessionId/metrics',         authenticate, ctrl.saveMetrics);
+router.get('/:sessionId/metrics',          authenticate, ctrl.getMetrics);
+
 export default router;
