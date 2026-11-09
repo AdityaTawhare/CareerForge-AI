@@ -1,4 +1,4 @@
-﻿# CareerForge AI â€” Phases Overview
+# CareerForge AI â€” Phases Overview
 
 > **Last updated:** 2026-09-28  
 > **Legend:** [M] Must Â· [S] Should Â· [N] Nice  
