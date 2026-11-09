@@ -6,14 +6,36 @@
 
 ## Current Status
 
-- **Last completed phase:** Phase 15 — Performance Analytics & Roadmap 2 ✅
-- **Completed phases:** Phase 1 through Phase 15 ✅
-- **Current task:** Ready to start Phase 16
-- **Next step:** Phase 16 — Company Readiness, Final Prep & Job Tools
+- **Last completed phase:** Phase 16 — Company Readiness, Final Prep & Job Tools ✅
+- **Completed phases:** Phase 1 through Phase 16 ✅
+- **Current task:** Phase 16 complete — awaiting user confirmation to start Phase 17
+- **Next step:** Phase 17 — AI Coach (RAG), Mentor & Placement Dashboards
 
 ---
 
 ## Session Log
+
+### Session 16 — 2026-11-09
+**Phase 16 — Company Readiness, Final Prep & Job Tools**
+- Backend readiness module (`server/src/modules/readiness/`):
+  - `POST /api/readiness/assess` — full readiness score (formula: resumeMatch×0.20 + technical×0.35 + aptitude×0.20 + hr×0.10 + projects×0.15) × 10; READY (≥75, all rounds ≥60) / NOT_READY decision
+  - `GET /api/readiness` — latest report
+  - `POST /api/readiness/override` — manual override with AuditLog entry and warning
+  - `GET /api/readiness/final-prep` — revision sheet, top questions, day-before checklist, interview timeline
+  - `POST /api/readiness/cover-letter` — AI + template fallback cover letter generation
+- Backend tracker module (`server/src/modules/tracker/`):
+  - `GET /api/tracker` — Kanban-grouped applications (7 columns)
+  - `POST /api/tracker` — create application
+  - `PUT /api/tracker/:id` — update application
+  - `DELETE /api/tracker/:id` — delete application
+  - `PATCH /api/tracker/:id/move` — move to new column
+- Registered routes in `server/src/index.js`
+- Client pages:
+  - `FinalReadiness.tsx` — Score ring gauge, decision banner, formula table, per-round cards, reasons, override modal
+  - `InterviewPlan.tsx` — Revision sheet tabs, top questions accordion, day-before checklist, interview timeline, cover letter generator with AI-generated badge
+  - `JobTracker.tsx` — 7-column Kanban board, add/edit/delete modals, quick-move buttons
+  - `Readiness.module.css` — shared CSS for all Phase 16 UI
+- TypeScript: 0 errors; Production build: ✅ passed
 
 ### Session 15 — 2026-11-09
 **Phase 15 — Performance Analytics & Roadmap 2**

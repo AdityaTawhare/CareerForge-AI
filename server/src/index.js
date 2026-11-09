@@ -25,7 +25,9 @@ import gapRouter      from './modules/gap/gap.routes.js';
 import roadmapRouter  from './modules/roadmaps/roadmapRoutes.js';
 import practiceRouter from './modules/practice/practiceRoutes.js';
 import mockRouter     from './modules/mocks/mockRoutes.js';
-import analyticsRouter from './modules/analytics/analyticsRoutes.js';
+import analyticsRouter  from './modules/analytics/analyticsRoutes.js';
+import readinessRouter  from './modules/readiness/readinessRoutes.js';
+import trackerRouter    from './modules/tracker/trackerRoutes.js';
 import { loadDemoFixtures } from './llm/demoLoader.js';
 
 // ─── App ──────────────────────────────────────────────────────────────────────
@@ -117,6 +119,8 @@ app.use('/api/roadmaps',  roadmapRouter);
 app.use('/api/practice',  practiceRouter);
 app.use('/api/mocks',     mockRouter);
 app.use('/api/analytics', analyticsRouter);
+app.use('/api/readiness', readinessRouter);
+app.use('/api/tracker',   trackerRouter);
 
 // ─── 404 handler ──────────────────────────────────────────────────────────────
 app.use((_req, _res, next) => {

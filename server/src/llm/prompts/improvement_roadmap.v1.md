@@ -35,3 +35,4 @@ Return a JSON array of tasks:
 ```
 
 Keep descriptions concise and actionable. Total plan should be completable in 3–5 days.
+
