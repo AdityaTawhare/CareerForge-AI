@@ -1,5 +1,5 @@
 /**
- * Roadmap Controller — Phase 11
+ * Roadmap Controller — Phase 11 + Phase 15
  */
 import { asyncHandler } from '../../utils/asyncHandler.js';
 import { ApiResponse }  from '../../utils/ApiResponse.js';
@@ -40,4 +40,11 @@ export const getProgress = asyncHandler(async (req, res) => {
 export const getGraph = asyncHandler(async (req, res) => {
   const result = await svc.getDependencyGraph(req.user.id, req.params.id);
   res.json(ApiResponse.success(result));
+});
+
+// Phase 15 — Improvement Roadmap (Roadmap 2)
+export const generateImprovement = asyncHandler(async (req, res) => {
+  const { weaknesses, mockSessionId, strategy, loopIteration } = req.body;
+  const result = await svc.generateImprovementRoadmap(req.user.id, { weaknesses, mockSessionId, strategy, loopIteration });
+  res.json(ApiResponse.success(result, 'Improvement Roadmap generated'));
 });

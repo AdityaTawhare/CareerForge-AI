@@ -23,7 +23,7 @@ const trackSchema = new Schema(
  */
 const roadmapSchema = new Schema(
   {
-    journeyId:       { type: Schema.Types.ObjectId, ref: 'Journey', required: true, index: true },
+    journeyId:       { type: Schema.Types.ObjectId, ref: 'Journey', required: false, default: null, index: true },
     userId:          { type: Schema.Types.ObjectId, ref: 'User', required: true, index: true },
     type:            { type: String, enum: ['placement', 'improvement'], default: 'placement' },
     version:         { type: Number, default: 1 },
@@ -35,6 +35,12 @@ const roadmapSchema = new Schema(
     deadline:        { type: Date, default: null },
     adaptiveWeights: { type: Schema.Types.Mixed, default: {} },
     isActive:        { type: Boolean, default: true },
+    // Phase 15 — Improvement Roadmap extra fields
+    strategy:        { type: String, default: 'standard' },
+    loopIteration:   { type: Number, default: 1 },
+    sourceSessionId: { type: Schema.Types.ObjectId, ref: 'MockSession', default: null },
+    weaknesses:      { type: Schema.Types.Mixed, default: [] },
+    estimatedHours:  { type: Number, default: 0 },
   },
   { timestamps: true }
 );

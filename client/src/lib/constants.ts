@@ -31,6 +31,7 @@ export const ROUTES = {
   MOCK_ROOM: '/app/mock/room',
   MOCK_FEEDBACK: '/app/mock/feedback',
 
+  ANALYTICS: '/app/analytics',
   COMPARISON: '/app/improvement/compare',
   IMPROVEMENT_ROADMAP: '/app/improvement/roadmap',
 
@@ -56,6 +57,7 @@ export const NAV_ITEMS = [
   { label: 'Gap Report', href: ROUTES.GAP_REPORT, icon: 'BarChart2' },
   { label: 'Roadmap', href: ROUTES.ROADMAP, icon: 'Map' },
   { label: 'Mock Interview', href: ROUTES.MOCK_SETUP, icon: 'Mic' },
+  { label: 'Analytics',     href: ROUTES.ANALYTICS,  icon: 'TrendingUp' },
   { label: 'Job Tracker', href: ROUTES.JOB_TRACKER, icon: 'Briefcase' },
   { label: 'AI Coach', href: ROUTES.COACH_CHAT, icon: 'MessageSquare' },
 ] as const;

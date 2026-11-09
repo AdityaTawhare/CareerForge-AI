@@ -427,3 +427,138 @@ export const getDependencyGraph = async (userId, roadmapId) => {
 
   return { nodes, edges };
 };
+
+// ── Phase 15: Improvement Roadmap (Roadmap 2) ─────────────────────────────────
+
+/**
+ * Generate a focused Roadmap 2 (improvement plan) based on mock performance weaknesses.
+ * Uses a different approach if strategy !== 'standard' (loop iteration 2+).
+ */
+export const generateImprovementRoadmap = async (userId, {
+  weaknesses = [],         // top ranked weak topics [{topic, avgScore, severity}]
+  mockSessionId,           // source mock session for context
+  strategy = 'standard',  // 'standard' | 'different_resources' | 'spaced_repetition' | 'expert_mentoring'
+  loopIteration = 1,
+} = {}) => {
+  if (!weaknesses || weaknesses.length === 0) {
+    throw ApiError.badRequest('weaknesses array is required');
+  }
+
+  const topWeaknesses = weaknesses.slice(0, 3);
+
+  // Build task list focused on the weak areas — shorter/more focused than Roadmap 1
+  const strategyLabel = {
+    standard:           'Review concepts, then targeted practice problems',
+    different_resources: 'Using alternative resources and explanations',
+    spaced_repetition:  'Spaced repetition drill (15 problems/day per topic)',
+    expert_mentoring:   'Focus on model answers and expert explanations',
+  }[strategy] || 'Review and practice';
+
+  const IMPROVEMENT_TASK_TEMPLATES = {
+    technical: [
+      { type: 'concept_revision',  durationMins: 45, label: 'Concept Revision', desc: 'Re-read core theory and worked examples.' },
+      { type: 'practice_problems', durationMins: 60, label: 'Practice Problems', desc: '5 targeted problems, increasing difficulty.' },
+      { type: 'mock_answer_rewrite', durationMins: 30, label: 'Answer Rewrite', desc: 'Rewrite your previous weak answers using the model answer as a guide.' },
+    ],
+    hr: [
+      { type: 'answer_rewrite',   durationMins: 30, label: 'STAR Answer Rewrite', desc: 'Rewrite your answers using the STAR method.' },
+      { type: 'speaking_practice', durationMins: 45, label: 'Speaking Practice', desc: 'Practice speaking your answers aloud, record yourself.' },
+    ],
+    aptitude: [
+      { type: 'concept_revision',  durationMins: 30, label: 'Formula Revision', desc: 'Revise key formulas and shortcut techniques.' },
+      { type: 'practice_problems', durationMins: 60, label: 'Timed Practice', desc: '20 aptitude problems with 1-minute timer each.' },
+    ],
+    general: [
+      { type: 'concept_revision',  durationMins: 45, label: 'Review', desc: 'Review this topic from first principles.' },
+      { type: 'practice_problems', durationMins: 60, label: 'Practice', desc: 'Work through 5–10 problems on this topic.' },
+    ],
+  };
+
+  const tasks = [];
+  let totalMins = 0;
+  const startDate = new Date();
+
+  for (const weakness of topWeaknesses) {
+    const topicType = weakness.topic.includes('hr') || weakness.topic === 'hr' ? 'hr'
+      : weakness.topic === 'aptitude' ? 'aptitude'
+      : weakness.topic.includes('technical') ? 'technical'
+      : 'general';
+
+    const templates = IMPROVEMENT_TASK_TEMPLATES[topicType] || IMPROVEMENT_TASK_TEMPLATES.general;
+    const resources = lookupResources(weakness.topic);
+
+    // For non-standard strategies, add extra repetition or context
+    const extraReps = strategy === 'spaced_repetition' ? 2 : 1;
+
+    for (let rep = 0; rep < extraReps; rep++) {
+      for (const tmpl of templates) {
+        const scheduledDate = new Date(startDate);
+        scheduledDate.setDate(startDate.getDate() + Math.floor(totalMins / (2 * 60)));
+
+        tasks.push({
+          topic:        weakness.topic,
+          track:        topicType === 'hr' ? 'HR' : topicType === 'aptitude' ? 'Aptitude' : 'Technical',
+          taskType:     tmpl.type,
+          title:        `${weakness.topic} — ${tmpl.label}${rep > 0 ? ` (Repeat ${rep + 1})` : ''}`,
+          description:  `${tmpl.desc}\n\nStrategy: ${strategyLabel}${resources.length > 0 ? `\n\nResource: ${resources[0].title} (${resources[0].url})` : ''}`,
+          durationMins: tmpl.durationMins,
+          difficulty:   weakness.severity === 'critical' ? 'hard' : weakness.severity === 'moderate' ? 'medium' : 'easy',
+          scheduledDate,
+          status:       'not_started',
+          source:       'improvement_roadmap',
+          resources:    resources.length > 0 ? [resources[0]] : [],
+        });
+        totalMins += tmpl.durationMins;
+      }
+    }
+  }
+
+  // Create a Roadmap document (type: 'improvement')
+  let roadmap;
+  try {
+    roadmap = await Roadmap.create({
+      userId,
+      type:         'improvement',
+      status:       'active',
+      strategy,
+      loopIteration,
+      sourceSessionId: mockSessionId || null,
+      weaknesses:   topWeaknesses,
+      totalTasks:   tasks.length,
+      completedTasks: 0,
+      estimatedHours: Math.ceil(totalMins / 60),
+    });
+  } catch (err) {
+    logger.warn({ err: err.message }, 'Could not persist improvement roadmap — returning in-memory plan');
+    return {
+      type: 'improvement',
+      strategy,
+      loopIteration,
+      tasks,
+      totalTasks:     tasks.length,
+      estimatedHours: Math.ceil(totalMins / 60),
+      weaknesses:     topWeaknesses,
+      note: 'Roadmap generated in-memory (DB save skipped).',
+    };
+  }
+
+  // Persist tasks
+  let savedTasks = [];
+  try {
+    savedTasks = await RoadmapTask.insertMany(tasks.map(t => ({ ...t, roadmapId: roadmap._id, userId })));
+  } catch (err) {
+    logger.warn({ err: err.message }, 'Could not persist roadmap tasks');
+    savedTasks = tasks;
+  }
+
+  return {
+    roadmap,
+    tasks: savedTasks,
+    totalTasks:     tasks.length,
+    estimatedHours: Math.ceil(totalMins / 60),
+    weaknesses:     topWeaknesses,
+    strategy,
+    strategyLabel,
+    loopIteration,
+  };
+};

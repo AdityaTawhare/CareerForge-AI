@@ -6,14 +6,36 @@
 
 ## Current Status
 
-- **Last completed phase:** Phase 14 — Voice & Behaviour Analytics ✅
-- **Completed phases:** Phase 1 through Phase 14 ✅
-- **Current task:** Ready to start Phase 15
-- **Next step:** Phase 15 — Performance Analytics & Roadmap 2
+- **Last completed phase:** Phase 15 — Performance Analytics & Roadmap 2 ✅
+- **Completed phases:** Phase 1 through Phase 15 ✅
+- **Current task:** Ready to start Phase 16
+- **Next step:** Phase 16 — Company Readiness, Final Prep & Job Tools
 
 ---
 
 ## Session Log
+
+### Session 15 — 2026-11-09
+**Phase 15 — Performance Analytics & Roadmap 2**
+- Backend analytics module (`server/src/modules/analytics/`):
+  - `GET /api/analytics/performance` — dashboard with trend, topic breakdown, round-type averages, speech metrics
+  - `GET /api/analytics/weaknesses` — ranked weakness list (severity: critical/moderate/mild, impact label)
+  - `GET /api/analytics/comparison` — Mock 1 vs Mock 2 comparison with per-topic delta bars, ±1pt minimum-change threshold, plain-language explanation
+  - `POST /api/analytics/improvement-loop` — loop logic: improved → next weakness, not_improved → regenerate with new strategy, max 3 iterations
+- Roadmap 2 (`POST /api/roadmaps/improvement`) — focused improvement plan targeting top 3 weaknesses
+  - 4 strategies: standard, different_resources, spaced_repetition, expert_mentoring
+  - Tasks: concept_revision, practice_problems, mock_answer_rewrite, speaking_practice
+  - Resources linked from curated catalog
+- Roadmap model updated — `journeyId` now optional for improvement type; added `strategy`, `loopIteration`, `sourceSessionId`, `weaknesses`, `estimatedHours` fields
+- AI prompt files: `improvement_roadmap.v1.md`, `performance_comparison.v1.md`
+- Client pages:
+  - `PerformanceDashboard.tsx` — 3-tab page (Overview, Weaknesses, Trend); stat cards, topic bars, trend chart, generate IR button with inline IR view
+  - `Comparison.tsx` — dual mock score header, verdict badge (Improved/Not Improved/Mixed), dual stacked delta bars, plain-language explanation, improvement loop trigger
+  - `ImprovementRoadmap.tsx` — full standalone page with strategy selector, task cards with resources, loop regeneration with alternate strategy buttons
+  - `Improvement.module.css` — 300+ CSS rules for all Phase 15 UI
+- Router: added `/app/analytics` route → `PerformanceDashboard`
+- Constants: added `ROUTES.ANALYTICS`, `Analytics` sidebar nav item
+- TypeScript: 0 errors · Build: ✅ 3145 modules, 19.27s
 
 ### Session 14 — 2026-11-09
 **Phase 14 — Voice & Behaviour Analytics**

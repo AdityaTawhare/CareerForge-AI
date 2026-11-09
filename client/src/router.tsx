@@ -52,6 +52,7 @@ import MockFeedback from '@/pages/mock/MockFeedback';
 // Improvement
 import Comparison        from '@/pages/improvement/Comparison';
 import ImprovementRoadmap from '@/pages/improvement/ImprovementRoadmap';
+import PerformanceDashboard from '@/pages/improvement/PerformanceDashboard';
 
 // Readiness
 import FinalReadiness from '@/pages/readiness/FinalReadiness';
@@ -108,6 +109,7 @@ export default function AppRouter() {
           <Route path="mock/feedback"      element={<MockFeedback />} />
           <Route path="improvement/compare" element={<Comparison />} />
           <Route path="improvement/roadmap" element={<ImprovementRoadmap />} />
+          <Route path="analytics"           element={<PerformanceDashboard />} />
           <Route path="readiness"          element={<FinalReadiness />} />
           <Route path="readiness/plan"     element={<InterviewPlan />} />
           <Route path="tracker"            element={<JobTracker />} />
