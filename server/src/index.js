@@ -28,6 +28,11 @@ import mockRouter     from './modules/mocks/mockRoutes.js';
 import analyticsRouter  from './modules/analytics/analyticsRoutes.js';
 import readinessRouter  from './modules/readiness/readinessRoutes.js';
 import trackerRouter    from './modules/tracker/trackerRoutes.js';
+import coachRouter       from './modules/coach/coachRoutes.js';
+import notificationRouter from './modules/notifications/notificationRoutes.js';
+import mentorRouter      from './modules/mentor/mentorRoutes.js';
+import adminRouter       from './modules/mentor/adminRoutes.js';
+import passportRouter    from './modules/passport/passportRoutes.js';
 import { loadDemoFixtures } from './llm/demoLoader.js';
 
 // ─── App ──────────────────────────────────────────────────────────────────────
@@ -121,6 +126,11 @@ app.use('/api/mocks',     mockRouter);
 app.use('/api/analytics', analyticsRouter);
 app.use('/api/readiness', readinessRouter);
 app.use('/api/tracker',   trackerRouter);
+app.use('/api/coach',         coachRouter);
+app.use('/api/notifications', notificationRouter);
+app.use('/api/mentor',        mentorRouter);
+app.use('/api/admin',         adminRouter);
+app.use('/api/passport',      passportRouter);
 
 // ─── 404 handler ──────────────────────────────────────────────────────────────
 app.use((_req, _res, next) => {

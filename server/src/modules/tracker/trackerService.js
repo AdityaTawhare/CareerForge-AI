@@ -76,3 +76,4 @@ export const moveApplication = async (userId, id, newStatus) => {
   await app.save();
   return app;
 };
+

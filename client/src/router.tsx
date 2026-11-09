@@ -65,6 +65,7 @@ import Settings     from '@/pages/settings/Settings';
 import PrivacyCenter from '@/pages/settings/PrivacyCenter';
 import MentorDashboard from '@/pages/mentor/MentorDashboard';
 import AdminDashboard  from '@/pages/admin/AdminDashboard';
+import PublicPassport  from '@/pages/profile/PublicPassport';
 
 export default function AppRouter() {
   return (
@@ -72,6 +73,7 @@ export default function AppRouter() {
       <Routes>
         {/* ── Public ──────────────────────────────────── */}
         <Route path="/" element={<Landing />} />
+        <Route path="/public/passport/:token" element={<PublicPassport />} />
 
         {/* Guest-only (redirect logged-in users to dashboard) */}
         <Route path="/login"  element={<ProtectedRoute guestOnly><Login /></ProtectedRoute>} />

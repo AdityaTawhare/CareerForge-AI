@@ -77,6 +77,17 @@ const profileSchema = new Schema(
       importedAt:   { type: Date, default: null },
     },
     onboardingCompleted:{ type: Boolean, default: false },
+    // Phase 17 — Mentor fields
+    mentorId:           { type: Schema.Types.ObjectId, ref: 'User', default: null, index: true },
+    targetCompany:      { type: String, default: '' },
+    mentorNotes:        [{
+      note:      { type: String },
+      addedAt:   { type: Date, default: Date.now },
+      mentorId:  { type: Schema.Types.ObjectId, ref: 'User' },
+    }],
+    // Phase 17 — Passport share token
+    passportToken:      { type: String, default: null, index: true },
+    passportTokenExpiry:{ type: Date, default: null },
   },
   { timestamps: true }
 );

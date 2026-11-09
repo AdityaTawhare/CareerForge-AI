@@ -6,10 +6,10 @@
 
 ## Current Status
 
-- **Last completed phase:** Phase 16 — Company Readiness, Final Prep & Job Tools ✅
-- **Completed phases:** Phase 1 through Phase 16 ✅
-- **Current task:** Phase 16 complete — awaiting user confirmation to start Phase 17
-- **Next step:** Phase 17 — AI Coach (RAG), Mentor & Placement Dashboards
+- **Last completed phase:** Phase 17 — AI Coach (RAG), Mentor & Placement Dashboards ✅
+- **Completed phases:** Phase 1 through Phase 17 ✅
+- **Current task:** Phase 17 complete — awaiting user confirmation to start Phase 18
+- **Next step:** Phase 18 — Quality: Testing, Security, Performance
 
 ---
 

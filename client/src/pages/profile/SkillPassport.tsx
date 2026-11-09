@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import styles from './SkillPassport.module.css';
+import p17styles from '../coach/Phase17.module.css';
 
 interface EvidenceItem {
   type: 'resume' | 'github' | 'mock' | 'quiz' | 'self';
@@ -34,6 +35,10 @@ export default function SkillPassport() {
   const [error, setError] = useState<string | null>(null);
   const [data, setData] = useState<PassportData | null>(null);
   const [activeCategory, setActiveCategory] = useState<string>('all');
+  // Phase 17 — Share link
+  const [shareUrl, setShareUrl]     = useState('');
+  const [shareLoading, setShareLoading] = useState(false);
+  const [copied, setCopied]         = useState(false);
 
   const loadPassport = async () => {
     try {
@@ -52,6 +57,22 @@ export default function SkillPassport() {
   useEffect(() => {
     loadPassport();
   }, []);
+
+  const generateShareLink = async () => {
+    setShareLoading(true);
+    try {
+      const res = await fetch('/api/passport/generate', { method: 'POST', credentials: 'include' });
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.message || 'Failed');
+      const url = `${window.location.origin}/public/passport/${d.data.token}`;
+      setShareUrl(url);
+    } catch (_e) { /* handle silently */ }
+    finally { setShareLoading(false); }
+  };
+
+  const copyLink = () => {
+    if (shareUrl) { navigator.clipboard.writeText(shareUrl); setCopied(true); setTimeout(() => setCopied(false), 2000); }
+  };
 
   if (loading) {
     return (
@@ -255,6 +276,28 @@ export default function SkillPassport() {
           })}
         </div>
       )}
+
+      {/* Phase 17 — Share Skill Passport */}
+      <div className={p17styles.shareBox}>
+        <span style={{ fontSize: '0.88rem', color: '#a0aec0' }}>🔗 Share your Skill Passport:</span>
+        {shareUrl ? (
+          <>
+            <span className={p17styles.shareUrl}>{shareUrl}</span>
+            <button className={`${p17styles.btn} ${p17styles.btnOutline}`} onClick={copyLink}>
+              {copied ? '✅ Copied!' : '📋 Copy'}
+            </button>
+          </>
+        ) : (
+          <button
+            className={`${p17styles.btn} ${p17styles.btnPrimary}`}
+            onClick={generateShareLink}
+            disabled={shareLoading}
+          >
+            {shareLoading ? <span className={p17styles.spinner} /> : '🔗 Generate Link'}
+          </button>
+        )}
+        <span style={{ fontSize: '0.75rem', color: '#718096' }}>Valid 30 days · No login required to view</span>
+      </div>
     </div>
   );
 }

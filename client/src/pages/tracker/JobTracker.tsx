@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import styles from '../readiness/Readiness.module.css';
 
 // ── Types ────────────────────────────────────────────────────────────────────
