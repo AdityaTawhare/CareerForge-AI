@@ -1,0 +1,65 @@
+{
+  "evaluations": [
+    {
+      "sessionLabel": "mock1_baseline",
+      "scores": {
+        "technical": 5.7,
+        "communication": 6.0,
+        "confidence": 6.1,
+        "overall": 5.9
+      },
+      "strengths": [
+        "Accurate high-level DSA and full-stack project awareness",
+        "Steady eye contact (74 gaze score) during system answers"
+      ],
+      "weaknesses": [
+        "DBMS & SQL indexing depth",
+        "Java HashMap internal scaling edge cases",
+        "High filler word count (9 fillers at 168 WPM)"
+      ],
+      "priorityWeakness": "DBMS & SQL indexing depth",
+      "comparison": {
+        "deltas": {},
+        "verdict": "baseline"
+      },
+      "recommendations": [
+        "Target B-Tree indexing and 3NF examples in Roadmap 2",
+        "Slow speaking rate from 168 WPM toward 135 WPM"
+      ]
+    },
+    {
+      "sessionLabel": "mock2_remedial",
+      "scores": {
+        "technical": 8.0,
+        "communication": 7.9,
+        "confidence": 7.8,
+        "overall": 7.9
+      },
+      "strengths": [
+        "+2.3 pt jump in technical explanation depth (SQL indexes & HashMap)",
+        "Filler words reduced from 9 to 2 (-78%) with calm 136 WPM cadence",
+        "High answer relevance (8.1/10) using concrete metrics"
+      ],
+      "weaknesses": [
+        "Could cover read-replica failover strategies in follow-ups"
+      ],
+      "priorityWeakness": "Distributed system edge cases",
+      "comparison": {
+        "deltas": {
+          "technical": 2.3,
+          "communication": 1.9,
+          "confidence": 1.7,
+          "overall": 2.0,
+          "wpm": -32,
+          "fillerCount": -7
+        },
+        "verdict": "improved"
+      },
+      "recommendations": [
+        "Proceed to Readiness Check — target TCS Digital benchmark exceeded",
+        "Review final-prep cheat sheet before campus drive"
+      ]
+    }
+  ]
+}
+

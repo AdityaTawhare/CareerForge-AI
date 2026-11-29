@@ -130,6 +130,28 @@ export default function Login() {
             }
           </button>
 
+          <button
+            type="button"
+            onClick={() => {
+              setEmail('demo@careerforge.ai');
+              setPassword('Demo1234!');
+              setError(null);
+            }}
+            style={{
+              width: '100%',
+              marginTop: '8px',
+              padding: '9px 14px',
+              borderRadius: 'var(--radius-md)',
+              border: '1px solid var(--border)',
+              background: 'var(--bg-secondary)',
+              color: 'var(--text-secondary)',
+              fontSize: '0.82rem',
+              cursor: 'pointer',
+            }}
+          >
+            Fill Demo Student Credentials (demo@careerforge.ai)
+          </button>
+
           <p className={styles.switchText}>
             Don't have an account?{' '}
             <Link to={ROUTES.SIGNUP} className={styles.switchLink}>Create one free</Link>

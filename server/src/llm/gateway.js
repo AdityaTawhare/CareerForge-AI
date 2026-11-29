@@ -144,7 +144,7 @@ export const generate = async ({
   opts          = {},
 }) => {
   // 1. Demo Mode — return fixture immediately
-  if (env.DEMO_MODE && _demoFixtures.has(promptName)) {
+  if ((env.DEMO_MODE || process.env.DEMO_MODE === 'true') && _demoFixtures.has(promptName)) {
     logger.debug({ promptName }, 'Demo Mode: returning fixture');
     return { data: _demoFixtures.get(promptName), fromCache: false, provider: 'demo', tokens: {} };
   }
@@ -174,6 +174,10 @@ export const generate = async ({
   const availableProviders = ALL_PROVIDERS.filter(p => p.isAvailable() && !isCircuitOpen(p.name));
 
   if (availableProviders.length === 0) {
+    if ((env.DEMO_MODE || process.env.DEMO_MODE === 'true' || process.env.ALLOW_DEMO_FALLBACK === 'true') && _demoFixtures.has(promptName)) {
+      logger.warn({ promptName }, 'No live LLM providers available — falling back to cached demo fixture');
+      return { data: _demoFixtures.get(promptName), fromCache: false, provider: 'demo-fallback', tokens: {} };
+    }
     throw ApiError.internal('No LLM providers available. Check your API keys in .env');
   }
 
@@ -240,6 +244,48 @@ export const generate = async ({
 
       if (isRateLimit || isServerErr) recordFailure(provider.name);
 
+      lastError = err;
+    }
+  }
+
+  if ((env.DEMO_MODE || process.env.DEMO_MODE === 'true' || process.env.ALLOW_DEMO_FALLBACK === 'true') && _demoFixtures.has(promptName)) {
+    logger.warn({ promptName, error: lastError?.message }, 'All LLM providers failed — serving cached demo fixture');
+    return { data: _demoFixtures.get(promptName), fromCache: false, provider: 'demo-fallback', tokens: {} };
+  }
+
+  throw ApiError.internal(`All LLM providers failed. Last error: ${lastError?.message}`);
+};
+
+/**
+ * Direct raw-prompt helper for services that assemble custom prompts (e.g., cover letters).
+ * Supports Demo Mode, PII masking, circuit breakers, and provider fallback.
+ */
+export const callLLM = async ({ prompt, maxTokens = 600, temperature = 0.7 } = {}) => {
+  if (!prompt) throw ApiError.badRequest('Prompt is required');
+
+  if (env.DEMO_MODE || process.env.DEMO_MODE === 'true') {
+    const fallback = _demoFixtures.get('cover_letter') || _demoFixtures.get('coach_chat');
+    if (fallback) {
+      const text = typeof fallback === 'string' ? fallback : fallback.response || JSON.stringify(fallback);
+      return { content: text, text, provider: 'demo' };
+    }
+  }
+
+  const { maskedText, mapping } = maskPII(prompt);
+  const availableProviders = ALL_PROVIDERS.filter(p => p.isAvailable() && !isCircuitOpen(p.name));
+  if (availableProviders.length === 0) {
+    throw ApiError.internal('No LLM providers available');
+  }
+
+  let lastError = null;
+  for (const provider of availableProviders) {
+    try {
+      const result = await provider.generate(maskedText, { maxTokens, temperature });
+      recordSuccess(provider.name);
+      const text = restorePII(result.text, mapping);
+      return { content: text, text, provider: provider.name, usage: result.usage };
+    } catch (err) {
+      recordFailure(provider.name);
       lastError = err;
     }
   }

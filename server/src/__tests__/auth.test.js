@@ -3,6 +3,7 @@
  * Tests signup, login, and protected route behaviour.
  * Requires a running MongoDB instance or uses the in-memory stub.
  */
+import { jest } from '@jest/globals';
 import request from 'supertest';
 import express from 'express';
 import cookieParser from 'cookie-parser';
@@ -11,7 +12,7 @@ import cookieParser from 'cookie-parser';
 // We import the real modules but mock User/Profile/Journey to avoid MongoDB.
 
 // Mock mongoose models before importing the service
-jest.unstable_mockModule('../../models/User.js', () => ({
+jest.unstable_mockModule('../models/User.js', () => ({
   default: {
     findOne: jest.fn(),
     findById: jest.fn(),
@@ -20,14 +21,15 @@ jest.unstable_mockModule('../../models/User.js', () => ({
     create: jest.fn(),
   },
 }));
-jest.unstable_mockModule('../../models/Profile.js', () => ({
+jest.unstable_mockModule('../models/Profile.js', () => ({
   default: { create: jest.fn(), findOneAndUpdate: jest.fn(), findOneAndDelete: jest.fn() },
 }));
-jest.unstable_mockModule('../../models/Journey.js', () => ({
+jest.unstable_mockModule('../models/Journey.js', () => ({
   default: { create: jest.fn(), deleteMany: jest.fn() },
 }));
 
-const { default: authRouter } = await import('../../modules/auth/auth.routes.js');
+const { default: authRouter } = await import('../modules/auth/auth.routes.js');
+const { default: errorHandler } = await import('../middleware/errorHandler.js');
 
 const buildApp = () => {
   const app = express();
@@ -35,6 +37,7 @@ const buildApp = () => {
   app.use(cookieParser());
   app.use('/api/auth', authRouter);
   app.use('/api', authRouter);
+  app.use(errorHandler);
   return app;
 };
 
@@ -60,9 +63,9 @@ describe('POST /api/auth/signup', () => {
   beforeEach(() => jest.clearAllMocks());
 
   it('returns 201 and sets cookies on valid signup', async () => {
-    const { default: User }    = await import('../../models/User.js');
-    const { default: Profile } = await import('../../models/Profile.js');
-    const { default: Journey } = await import('../../models/Journey.js');
+    const { default: User }    = await import('../models/User.js');
+    const { default: Profile } = await import('../models/Profile.js');
+    const { default: Journey } = await import('../models/Journey.js');
 
     User.findOne.mockResolvedValue(null); // no existing user
     const user = makeUser();
@@ -81,7 +84,7 @@ describe('POST /api/auth/signup', () => {
   });
 
   it('returns 409 when email already exists', async () => {
-    const { default: User } = await import('../../models/User.js');
+    const { default: User } = await import('../models/User.js');
     User.findOne.mockResolvedValue(makeUser());
 
     const app = buildApp();

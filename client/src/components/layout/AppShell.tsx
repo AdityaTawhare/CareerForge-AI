@@ -3,6 +3,7 @@ import { Outlet } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import TopBar from './TopBar';
 import JourneyProgressBar from './JourneyProgressBar';
+import ServiceWakeup from '@/components/common/ServiceWakeup';
 import styles from './AppShell.module.css';
 
 interface Props {
@@ -36,6 +37,7 @@ export default function AppShell({ showJourney = false, completedSteps }: Props)
       >
         <TopBar onMenuClick={() => setMobileOpen(o => !o)} />
         {showJourney && <JourneyProgressBar completedSteps={completedSteps} />}
+        <ServiceWakeup />
         <main className={styles.content} id="main-content">
           <Outlet />
         </main>

@@ -14,28 +14,222 @@
   },
   "job_description_parse": {
     "title": "Software Development Engineer (SDE-1)",
-    "company": "Google",
+    "company": "TCS",
     "required_skills": ["Data Structures", "Algorithms", "Problem Solving", "Java or C++ or Python"],
-    "preferred_skills": ["System Design", "Distributed Systems", "Open Source"],
+    "preferred_skills": ["System Design", "SQL/RDBMS", "Communication Skills"],
     "experience_years": 0,
     "responsibilities": [
       "Design and implement scalable software components",
       "Write clean, efficient, and maintainable code",
       "Collaborate with senior engineers on complex features"
     ],
-    "qualifications": ["B.Tech/B.E. in CS or related field", "Strong programming fundamentals"],
+    "qualifications": ["B.Tech/B.E. in CS or related field", "Strong programming fundamentals", "60%+ in 10th, 12th, and graduation"],
+    "_demo": true
+  },
+  "jd_parser": {
+    "title": "Assistant System Engineer",
+    "company": "TCS",
+    "required_skills": ["Java", "Python", "Data Structures", "Algorithms", "SQL", "Communication"],
+    "preferred_skills": ["Spring Boot", "Microservices", "Agile/Scrum"],
+    "experience_years": 0,
+    "responsibilities": [
+      "Develop and maintain enterprise applications",
+      "Participate in code reviews and documentation",
+      "Support production deployments and incident resolution"
+    ],
+    "qualifications": ["B.E./B.Tech (CSE/IT/ECE)", "60% aggregate across academics", "No active backlogs"],
     "_demo": true
   },
   "gap_analysis": {
     "readiness_score": 62,
     "matched_skills": ["Data Structures", "Algorithms", "Python"],
-    "missing_skills": ["System Design", "Distributed Systems", "Low-level programming"],
-    "partial_skills": ["Problem Solving", "Java"],
+    "missing_skills": ["System Design", "SQL", "Java", "Communication Skills"],
+    "partial_skills": ["Problem Solving", "DBMS"],
     "priority_gaps": [
       { "skill": "System Design", "importance": "critical", "estimated_weeks": 4 },
+      { "skill": "SQL & RDBMS", "importance": "high", "estimated_weeks": 2 },
+      { "skill": "Java Basics", "importance": "high", "estimated_weeks": 3 },
       { "skill": "Advanced DSA", "importance": "high", "estimated_weeks": 3 }
     ],
     "estimated_prep_weeks": 8,
+    "_demo": true
+  },
+  "improvement_roadmap": {
+    "title": "8-Week TCS Prep Roadmap",
+    "total_weeks": 8,
+    "phases": [
+      {
+        "week": 1,
+        "focus": "DSA Foundation",
+        "tasks": ["Arrays & Strings", "Recursion basics", "10 LeetCode Easy problems"],
+        "resources": ["GeeksForGeeks DSA Sheet", "LeetCode Explore Cards"]
+      },
+      {
+        "week": 2,
+        "focus": "SQL & DBMS",
+        "tasks": ["Joins, Subqueries, Aggregations", "ACID properties", "Normalization (1NF-3NF)"],
+        "resources": ["SQLZoo.net", "W3Schools SQL"]
+      },
+      {
+        "week": 3,
+        "focus": "Java Fundamentals",
+        "tasks": ["OOP concepts", "Collections framework", "Exception handling"],
+        "resources": ["JavaTPoint", "HackerRank Java track"]
+      },
+      {
+        "week": 4,
+        "focus": "Advanced DSA",
+        "tasks": ["Trees & Graphs", "Dynamic Programming basics", "20 LeetCode Medium problems"],
+        "resources": ["Striver SDE Sheet", "Take U Forward YouTube"]
+      },
+      {
+        "week": 5,
+        "focus": "System Design Basics",
+        "tasks": ["CAP theorem", "Load balancing", "Caching strategies", "Database design"],
+        "resources": ["Grokking System Design", "System Design Primer GitHub"]
+      },
+      {
+        "week": 6,
+        "focus": "Mock Tests & Aptitude",
+        "tasks": ["TCS iON practice tests", "Logical reasoning", "Verbal ability"],
+        "resources": ["PrepInsta TCS Mock", "IndiaBIX"]
+      },
+      {
+        "week": 7,
+        "focus": "Interview Preparation",
+        "tasks": ["HR questions preparation", "Technical interview simulation", "STAR method practice"],
+        "resources": ["AmbitionBox TCS interviews", "Glassdoor TCS questions"]
+      },
+      {
+        "week": 8,
+        "focus": "Final Revision & Demo",
+        "tasks": ["Resume polish", "Mock interviews x3", "Company research"],
+        "resources": ["TCS Careers page", "LinkedIn TCS profiles"]
+      }
+    ],
+    "_demo": true
+  },
+  "roadmap_generation": {
+    "title": "TCS Placement Readiness Roadmap",
+    "target_company": "TCS",
+    "target_role": "Assistant System Engineer",
+    "total_weeks": 8,
+    "readiness_score_start": 62,
+    "readiness_score_target": 85,
+    "milestones": [
+      { "week": 2, "milestone": "Complete DSA + SQL foundation", "checkpoint_score": 68 },
+      { "week": 4, "milestone": "Java OOP + Advanced DSA done", "checkpoint_score": 74 },
+      { "week": 6, "milestone": "Mock tests scoring 70%+", "checkpoint_score": 80 },
+      { "week": 8, "milestone": "Interview-ready, 3 mock interviews cleared", "checkpoint_score": 85 }
+    ],
+    "daily_hours_recommended": 3,
+    "_demo": true
+  },
+  "roadmap_generator": {
+    "title": "TCS Placement Readiness Roadmap",
+    "target_company": "TCS",
+    "tasks": [
+      { "id": 1, "title": "Master Arrays & Strings", "category": "DSA", "week": 1, "hours": 6, "priority": "critical" },
+      { "id": 2, "title": "SQL Fundamentals + Practice", "category": "DBMS", "week": 2, "hours": 8, "priority": "high" },
+      { "id": 3, "title": "Java OOP Core Concepts", "category": "Programming", "week": 3, "hours": 6, "priority": "high" },
+      { "id": 4, "title": "Trees, Graphs & DP", "category": "DSA", "week": 4, "hours": 10, "priority": "high" },
+      { "id": 5, "title": "System Design Basics", "category": "System Design", "week": 5, "hours": 8, "priority": "medium" },
+      { "id": 6, "title": "TCS Mock Tests (Aptitude)", "category": "Aptitude", "week": 6, "hours": 10, "priority": "critical" },
+      { "id": 7, "title": "HR + Technical Mock Interviews", "category": "Interview", "week": 7, "hours": 8, "priority": "critical" },
+      { "id": 8, "title": "Resume Review + Final Prep", "category": "Soft Skills", "week": 8, "hours": 4, "priority": "high" }
+    ],
+    "_demo": true
+  },
+  "performance_comparison": {
+    "current_session": {
+      "technical_score": 72,
+      "communication_score": 68,
+      "problem_solving_score": 75,
+      "confidence_score": 65,
+      "overall_score": 71
+    },
+    "previous_session": {
+      "technical_score": 60,
+      "communication_score": 58,
+      "problem_solving_score": 62,
+      "confidence_score": 55,
+      "overall_score": 59
+    },
+    "improvement": {
+      "technical": "+12 pts",
+      "communication": "+10 pts",
+      "problem_solving": "+13 pts",
+      "confidence": "+10 pts",
+      "overall": "+12 pts"
+    },
+    "trend": "improving",
+    "recommendation": "Great improvement! Focus on communication fluency next. Try the STAR method for behavioral questions.",
+    "_demo": true
+  },
+  "coach_chat": {
+    "response": "Great question! For TCS placement, I'd recommend focusing on three things: First, master the **TCS NQT pattern** — it has Numerical Ability, Verbal, Reasoning, and Coding sections. Second, practice **at least 50 LeetCode Easy + 20 Medium** problems with Java/Python. Third, review **HR questions** like 'Tell me about yourself', 'Why TCS?', and 'Where do you see yourself in 5 years?' — have crisp, honest answers ready. You're already at 62% readiness — with focused 3-hour daily prep, you can reach 85%+ in 6-8 weeks. Want me to generate a day-wise plan?",
+    "follow_up_suggestions": [
+      "Create a day-wise study plan for me",
+      "What are the most common TCS interview questions?",
+      "How should I answer 'Tell me about yourself'?",
+      "Show me my weakest areas from gap analysis"
+    ],
+    "_demo": true
+  },
+  "cover_letter": {
+    "response": "Dear Hiring Manager,\n\nI am excited to apply for the Assistant System Engineer role at TCS. As a final-year B.E. Computer Engineering student (CGPA 8.2/10) with strong proficiency in Data Structures, Algorithms, Java, Python, and SQL, I am eager to contribute to TCS's enterprise engineering teams.\n\nThrough building CareerForge AI (MERN + FastAPI with Sentence-BERT skill matching) and our Campus Placement Portal, I gained hands-on experience designing modular REST APIs, optimizing database schemas, and validating ML pipelines empirically.\n\nI look forward to bringing strong analytical discipline and collaborative energy to TCS. Thank you for your time and consideration.\n\nSincerely,\nAarav Kulkarni",
+    "_demo": true
+  },
+  "company_draft": {
+    "company": "TCS",
+    "dna": {
+      "culture": "Process-driven, stable, hierarchical with emphasis on learning and certifications",
+      "values": ["Integrity", "Respect", "Excellence", "Learning"],
+      "work_style": "Structured project delivery, team collaboration, client-focused delivery",
+      "growth_path": "Trainee → System Engineer → IT Analyst → Assistant Consultant → Consultant",
+      "known_for": "Large-scale enterprise IT, global delivery model, continuous learning (iEvolve, Fresco Play)"
+    },
+    "hiring_process": [
+      { "round": 1, "name": "TCS NQT Online Test", "focus": "Aptitude + Coding (1-2 problems)", "duration": "180 min" },
+      { "round": 2, "name": "Technical Interview", "focus": "CS fundamentals, projects, resume walk-through", "duration": "30-45 min" },
+      { "round": 3, "name": "Managerial Interview", "focus": "Problem-solving, teamwork, situational", "duration": "30 min" },
+      { "round": 4, "name": "HR Interview", "focus": "Fitment, relocation, salary discussion", "duration": "15-20 min" }
+    ],
+    "tips": [
+      "Know your resume cold — every project, every tech choice",
+      "Practice 2 coding problems in 45 min under test conditions",
+      "Be ready to explain OOP concepts with real examples",
+      "Research TCS's recent projects and business divisions",
+      "Have genuine answers for 'Why TCS?' and 'Why not a startup?'"
+    ],
+    "_demo": true
+  },
+  "resume_summary": "Final year B.E. Computer Engineering student at Zeal College of Engineering, Pune (CGPA 8.2/10). Proficient in full-stack development using MERN stack (MongoDB, Express.js, React, Node.js) with solid foundations in Data Structures & Algorithms. Built 3 production-grade web applications including a placement readiness platform with AI-powered features. Seeking SDE/ASE roles where I can apply my problem-solving skills and passion for building scalable software systems.",
+  "resume_bullet_rewrite": {
+    "original": "Built a web app using React and Node",
+    "rewrites": [
+      "Engineered a full-stack placement readiness platform using React 18 + Node.js, reducing manual interview prep time by ~40%",
+      "Developed a MERN-stack web application with JWT authentication, role-based access control, and RESTful APIs serving 50+ endpoints",
+      "Built an AI-powered mock interview system integrating Gemini LLM API, achieving Pearson r=0.96 correlation with human evaluators"
+    ],
+    "_demo": true
+  },
+  "resume_star_project": {
+    "situation": "Campus placement preparation was fragmented — students used 5-6 disconnected tools for resume review, mock interviews, and company research.",
+    "task": "Design and build a unified AI-powered placement readiness platform as final-year capstone project.",
+    "action": "Architected a 3-tier MERN + FastAPI system with 20 feature phases: resume parser (96.7% name accuracy), semantic skill gap analysis (SBERT, Hybrid MAE=8.47), LLM-powered mock interviews (5 dimensions), and readiness score engine.",
+    "result": "Achieved SUS score 78.62/100 (Grade B 'Good'), ATS Pearson r=0.964 vs expert evaluators, and system latency p50=9.03ms for gap analysis. Documented in IEEE paper with reproducible evaluation pipeline.",
+    "_demo": true
+  },
+  "resume_suggest_skills": {
+    "current_skills": ["React", "Node.js", "MongoDB", "Python", "Data Structures", "Algorithms"],
+    "suggested_additions": [
+      { "skill": "Java", "reason": "Required for most TCS/Infosys/Wipro roles", "priority": "high" },
+      { "skill": "SQL/MySQL", "reason": "Databases are tested in every company aptitude test", "priority": "high" },
+      { "skill": "System Design", "reason": "Asked in senior/SDE-2+ rounds but good to know basics", "priority": "medium" },
+      { "skill": "Docker/Kubernetes", "reason": "DevOps exposure increasingly valued by product companies", "priority": "low" },
+      { "skill": "Spring Boot", "reason": "Popular Java backend framework in service companies", "priority": "medium" }
+    ],
     "_demo": true
   },
   "interview_question": [
@@ -53,6 +247,22 @@
       "difficulty": "hard",
       "hints": ["Consider hash functions", "Think about collisions", "What about analytics?"],
       "model_answer": "Use base62 encoding, consistent hashing for distributed storage, Redis for caching hot URLs.",
+      "_demo": true
+    },
+    {
+      "question": "Explain the difference between process and thread. Why are threads lighter than processes?",
+      "type": "technical",
+      "difficulty": "easy",
+      "hints": ["Think about shared memory", "Consider context switching overhead"],
+      "model_answer": "Processes have separate memory space; threads share memory within a process. Threads are lighter because they avoid duplicating address space — context switching only saves CPU registers, not full memory maps.",
+      "_demo": true
+    },
+    {
+      "question": "Tell me about yourself.",
+      "type": "hr",
+      "difficulty": "easy",
+      "hints": ["Structure: education → skills → projects → why this company"],
+      "model_answer": "Start with degree + college, mention 2-3 key technical skills, highlight your best project with one quantifiable impact, end with why you're excited about TCS and what value you bring.",
       "_demo": true
     }
   ]

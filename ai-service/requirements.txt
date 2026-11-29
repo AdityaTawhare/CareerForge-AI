@@ -5,6 +5,7 @@ pydantic-settings==2.6.0
 python-dotenv==1.0.1
 httpx==0.27.2
 psutil==6.1.0
+python-multipart==0.0.12
 
 # ─── IMPORTANT: Requires Python 3.10, 3.11, or 3.12 ─────────────────────────
 # Python 3.13+ is NOT yet supported (pydantic-core has no pre-built wheels).

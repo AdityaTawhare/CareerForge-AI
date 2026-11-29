@@ -1,0 +1,31 @@
+{
+  "topic": "TCS Digital Placement Strategy",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What should I prioritize this week before my TCS Digital technical interview?"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on your Gap Report (72% overall match) and your recent Mock 2 jump (5.9 -> 7.9), your technical depth in SQL indexing and Java HashMap internals is now solid. Over the next 4 days, prioritize: 1) Explaining your CareerForge AI project architecture with concrete Phase 19 numbers (96.7% parser name accuracy, 85% Acc@10 hybrid matching), 2) 3 timed LeetCode Easy/Medium array & string dry runs on paper, and 3) Keeping your speaking cadence around 135 WPM as practiced in Mock 2.",
+      "sources": [
+        { "title": "Your Gap Report", "url": "/app/gap" },
+        { "title": "Your Mock History", "url": "/app/analytics" },
+        { "title": "Your Readiness Report", "url": "/app/readiness" }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Am I ready to apply based on my Readiness Score?"
+    },
+    {
+      "role": "assistant",
+      "content": "Yes — your Readiness Report shows **79/100 (READY)** with every individual round clearing the 60-point floor (Technical 80, HR 78, Aptitude 76). Use the Final Prep checklist at `/app/readiness/plan` to run through day-before documents and top HR STAR stories.",
+      "sources": [
+        { "title": "Your Readiness Report", "url": "/app/readiness" },
+        { "title": "Interview Prep Plan", "url": "/app/readiness/plan" }
+      ]
+    }
+  ]
+}
+

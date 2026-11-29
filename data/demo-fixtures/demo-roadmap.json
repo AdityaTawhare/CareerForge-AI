@@ -1,0 +1,115 @@
+{
+  "roadmap1": {
+    "type": "placement",
+    "version": 1,
+    "tracks": [
+      { "name": "SQL & DBMS Mastery", "topics": ["Joins & Subqueries", "3NF & BCNF", "ACID & Indexing"] },
+      { "name": "Java & DSA Core", "topics": ["Java OOP", "Collections Framework", "Arrays & Trees"] },
+      { "name": "TCS NQT Aptitude", "topics": ["Quantitative Speed", "Logical Puzzles"] },
+      { "name": "HR & Communication", "topics": ["STAR Behavioral Stories", "TCS Company Research"] }
+    ],
+    "totalTasks": 4,
+    "completedTasks": 3,
+    "progressPercent": 75,
+    "dailyHours": 2.5,
+    "strategy": "standard",
+    "loopIteration": 1,
+    "estimatedHours": 24,
+    "isActive": false,
+    "tasks": [
+      {
+        "track": "SQL & DBMS Mastery",
+        "topic": "SQL Joins",
+        "title": "Solve Top 15 SQL Join & Aggregation Queries",
+        "description": "Practice INNER/LEFT JOIN, GROUP BY, HAVING, and window functions on LeetCode SQL 50.",
+        "taskType": "practice",
+        "difficulty": 3,
+        "estimatedMinutes": 90,
+        "status": "completed",
+        "feedback": "just_right",
+        "order": 1
+      },
+      {
+        "track": "Java & DSA Core",
+        "topic": "Java OOP",
+        "title": "Revise Polymorphism, Interfaces & HashMap Internals",
+        "description": "Review equals/hashCode contract, ArrayList vs LinkedList, and exception hierarchy.",
+        "taskType": "learn",
+        "difficulty": 3,
+        "estimatedMinutes": 60,
+        "status": "completed",
+        "feedback": "just_right",
+        "order": 2
+      },
+      {
+        "track": "TCS NQT Aptitude",
+        "topic": "Quantitative Aptitude",
+        "title": "Timed 30-Question NQT Quant + Reasoning Drill",
+        "description": "Complete under 45 minutes focusing on Time & Work, Percentages, and Ratios.",
+        "taskType": "quiz",
+        "difficulty": 2,
+        "estimatedMinutes": 45,
+        "status": "completed",
+        "feedback": "just_right",
+        "order": 3
+      },
+      {
+        "track": "HR & Communication",
+        "topic": "STAR Method",
+        "title": "Prepare 5 STAR Stories & 90-Second Pitch",
+        "description": "Draft concise conflict resolution, leadership, and project failure stories.",
+        "taskType": "review",
+        "difficulty": 2,
+        "estimatedMinutes": 45,
+        "status": "in_progress",
+        "order": 4
+      }
+    ]
+  },
+  "roadmap2": {
+    "type": "improvement",
+    "version": 2,
+    "tracks": [
+      { "name": "Remedial SQL Depth", "topics": ["Window Functions", "Query Execution Plans"] },
+      { "name": "Technical Depth Structuring", "topics": ["Tradeoff Articulation", "Complexity Analysis"] }
+    ],
+    "totalTasks": 2,
+    "completedTasks": 2,
+    "progressPercent": 100,
+    "dailyHours": 2,
+    "strategy": "spaced_repetition",
+    "loopIteration": 2,
+    "weaknesses": [
+      { "topic": "DBMS & SQL", "severity": "critical", "beforeScore": 5.2 },
+      { "topic": "Communication Pacing", "severity": "moderate", "beforeScore": 6.0 }
+    ],
+    "estimatedHours": 8,
+    "isActive": true,
+    "tasks": [
+      {
+        "track": "Remedial SQL Depth",
+        "topic": "Query Optimization",
+        "title": "Rewrite Mock 1 SQL Answers with B-Tree Index Analysis",
+        "description": "Target Mock 1 SQL gap by contrasting full table scan vs indexed lookup.",
+        "taskType": "practice",
+        "difficulty": 4,
+        "estimatedMinutes": 60,
+        "status": "completed",
+        "feedback": "just_right",
+        "order": 1
+      },
+      {
+        "track": "Technical Depth Structuring",
+        "topic": "Interview Delivery",
+        "title": "Practice 135 WPM Paced Explanations Without Filler Words",
+        "description": "Re-record top 3 technical answers targeting < 2 fillers per minute.",
+        "taskType": "review",
+        "difficulty": 3,
+        "estimatedMinutes": 45,
+        "status": "completed",
+        "feedback": "just_right",
+        "order": 2
+      }
+    ]
+  }
+}

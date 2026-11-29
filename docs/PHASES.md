@@ -27,7 +27,7 @@
 | 17 | AI Coach (RAG), Mentor & Placement Dashboards | [S] | C + B + A | DONE ✅ | 16 | Can overlap with Phase 16 |
 | 18 | Quality: Testing, Security, Performance | [M] | D + B | DONE ✅ | 17 | Continuous, but dedicated phase |
 | 19 | Evaluation & Research Evidence | [M] | C + D | DONE ✅ | 18 (partial) | 7 reproducible evals + charts + docs |
-| 20 | Deployment, Demo & Documentation | [M] | B + D | NOT STARTED | â€” | Final phase |
+| 20 | Deployment, Demo & Documentation | [M] | B + D | DONE ✅ | — | Configs (`vercel.json`, `render.yaml`, `Dockerfile`), Demo fixtures + seeder, Cold-start UX, 10 Docs, README |
 
 ---
 

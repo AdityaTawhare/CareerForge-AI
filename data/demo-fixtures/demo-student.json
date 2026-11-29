@@ -1,0 +1,80 @@
+{
+  "user": {
+    "email": "demo@careerforge.ai",
+    "firstName": "Aarav",
+    "lastName": "Kulkarni",
+    "role": "student",
+    "isEmailVerified": true,
+    "isOnboarded": true,
+    "preferences": {
+      "theme": "dark",
+      "language": "en",
+      "reduceMotion": false
+    },
+    "consent": {
+      "termsAccepted": true,
+      "privacyAccepted": true,
+      "aiProcessing": true
+    }
+  },
+  "profile": {
+    "college": "Zeal College of Engineering and Research, Pune",
+    "branch": "Computer Engineering",
+    "year": 4,
+    "cgpa": 8.2,
+    "headline": "Final-Year B.E. Computer Engineering Student | MERN Stack & DSA",
+    "bio": "Preparing for Software Developer / Assistant System Engineer roles with focus on DSA, DBMS, Java, and MERN stack.",
+    "goals": [
+      "Clear TCS Digital / NQT Coding Round",
+      "Reach 80+ Career Readiness Score before campus drive"
+    ],
+    "preferredRoles": ["Software Developer", "Assistant System Engineer", "Full-Stack Developer"],
+    "location": "Pune, Maharashtra",
+    "linkedIn": "https://linkedin.com/in/demo-student-careerforge",
+    "github": "https://github.com/demo-student-careerforge",
+    "targetCompany": "TCS",
+    "onboardingCompleted": true,
+    "skillsWithEvidence": [
+      {
+        "skillName": "Data Structures",
+        "category": "CS Fundamentals",
+        "proficiency": "advanced",
+        "score": 82,
+        "isVerified": true,
+        "evidence": [{ "type": "resume", "source": "resume_v1.pdf", "detail": "200+ LeetCode problems solved" }]
+      },
+      {
+        "skillName": "React",
+        "category": "Frontend",
+        "proficiency": "advanced",
+        "score": 85,
+        "isVerified": true,
+        "evidence": [{ "type": "resume", "source": "resume_v1.pdf", "detail": "Built 3 MERN web apps" }]
+      },
+      {
+        "skillName": "Node.js",
+        "category": "Backend",
+        "proficiency": "intermediate",
+        "score": 78,
+        "isVerified": true,
+        "evidence": [{ "type": "resume", "source": "resume_v1.pdf", "detail": "REST API & JWT auth backend" }]
+      },
+      {
+        "skillName": "Python",
+        "category": "Programming",
+        "proficiency": "intermediate",
+        "score": 76,
+        "isVerified": true,
+        "evidence": [{ "type": "resume", "source": "resume_v1.pdf", "detail": "FastAPI AI microservice scripts" }]
+      },
+      {
+        "skillName": "SQL",
+        "category": "Database",
+        "proficiency": "intermediate",
+        "score": 68,
+        "isVerified": false,
+        "evidence": [{ "type": "mock", "source": "Mock 2", "detail": "Improved SQL JOIN explanations" }]
+      }
+    ]
+  }
+}

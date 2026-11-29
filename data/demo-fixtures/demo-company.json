@@ -1,0 +1,105 @@
+{
+  "company": {
+    "name": "TCS",
+    "slug": "tcs",
+    "industry": "IT Services",
+    "website": "https://ievolve.tcs.com",
+    "description": "Tata Consultancy Services — global IT services, consulting, and business solutions organization hiring engineering graduates via TCS NQT (Ninja / Digital / Prime).",
+    "typicalRoles": ["Assistant System Engineer", "System Engineer", "Digital Developer"],
+    "eligibility": {
+      "minCgpa": 6.0,
+      "branches": ["CSE", "IT", "ECE", "EE", "Mech", "Civil"],
+      "noActiveBacklogs": false
+    },
+    "packageRange": { "min": 3.36, "max": 7.0, "currency": "LPA" },
+    "isVerified": true,
+    "source": "demo-fixture",
+    "confidence": "high"
+  },
+  "rounds": [
+    {
+      "roundNumber": 1,
+      "roundType": "aptitude",
+      "name": "TCS NQT Online Assessment",
+      "format": "Foundation + Advanced Quant, Reasoning, Verbal & 2 Coding Questions",
+      "duration": 180,
+      "description": "Tests numerical speed, logical deduction, reading comprehension, and timed coding accuracy.",
+      "topics": ["Quantitative Aptitude", "Reasoning", "Verbal", "Coding"],
+      "skills": ["Problem Solving", "Algorithms", "Arrays", "Strings"],
+      "difficulty": 2,
+      "tips": [
+        "Solve at least 1 coding problem with all public + private test cases passing",
+        "Budget ~1 minute per quantitative/logical MCQ and mark tough ones for review"
+      ],
+      "commonQuestions": [
+        "Time & Work and Profit/Loss word problems",
+        "Array rotation / string palindrome coding problem"
+      ],
+      "source": "TCS Campus Recruitment Portal",
+      "confidence": "high"
+    },
+    {
+      "roundNumber": 2,
+      "roundType": "technical",
+      "name": "Technical Interview",
+      "format": "1-on-1 Live Technical & Project Deep-Dive",
+      "duration": 45,
+      "description": "Evaluates CS core fundamentals (OOP, DBMS, OS), resume project architecture, and live pseudocode writing.",
+      "topics": ["Java", "Python", "Data Structures", "DBMS", "SQL", "OS", "OOP"],
+      "skills": ["Java", "SQL", "Data Structures", "OOP", "DBMS"],
+      "difficulty": 3,
+      "tips": [
+        "Explain your final-year project clearly using architecture + impact metrics",
+        "Practice SQL JOINs, 3NF normalization, and ACID properties"
+      ],
+      "commonQuestions": [
+        "Explain OOP principles using classes from your project.",
+        "What is database normalization? Why stop at 3NF?",
+        "Reverse a linked list iteratively and explain time/space complexity."
+      ],
+      "source": "Verified Alumni Feedback",
+      "confidence": "high"
+    },
+    {
+      "roundNumber": 3,
+      "roundType": "hr",
+      "name": "Managerial & HR Interview",
+      "format": "Behavioral, Situational & Culture Fit Discussion",
+      "duration": 30,
+      "description": "Assesses communication clarity, teamwork, relocation readiness, and career alignment with TCS.",
+      "topics": ["Communication", "STAR Method", "Teamwork", "Company Knowledge"],
+      "skills": ["Communication", "Problem Solving"],
+      "difficulty": 1,
+      "tips": [
+        "Prepare a crisp 90-second 'Tell me about yourself' pitch",
+        "Research recent TCS cloud/AI transformation initiatives"
+      ],
+      "commonQuestions": [
+        "Tell me about yourself.",
+        "Describe a conflict in a team project and how you resolved it.",
+        "Are you comfortable relocating anywhere in India?"
+      ],
+      "source": "Verified Alumni Feedback",
+      "confidence": "high"
+    }
+  ],
+  "jobDescription": {
+    "role": "Assistant System Engineer (Digital/Ninja)",
+    "rawText": "TCS is hiring final-year B.E./B.Tech Computer Engineering and IT graduates for Assistant System Engineer roles. Must-have skills: Data Structures, Algorithms, Java or Python, SQL/DBMS, OOP, and strong verbal communication. Nice-to-have skills: React, Node.js, REST APIs, Git, Agile/Scrum, and Cloud fundamentals.",
+    "sourceUrl": "https://www.tcs.com/careers/india",
+    "parsed": {
+      "mustHaveSkills": ["Data Structures", "Algorithms", "Java", "Python", "SQL", "DBMS", "OOP", "Communication"],
+      "niceToHaveSkills": ["React", "Node.js", "REST APIs", "Git", "System Design"],
+      "tools": ["Git", "VS Code", "MySQL", "Postman"],
+      "experienceRange": "0-1 years (Fresher)",
+      "responsibilities": [
+        "Design, develop, and test enterprise software modules",
+        "Write SQL queries and optimize relational database schemas",
+        "Collaborate across Agile delivery teams and document codebases"
+      ],
+      "keywords": ["NQT", "Java", "Python", "SQL", "DBMS", "OOP", "DSA"],
+      "educationReq": "B.E./B.Tech in CSE/IT/ECE with minimum 6.0 CGPA",
+      "otherReq": ["Willingness to relocate", "Strong problem-solving skills"]
+    }
+  }
+}

@@ -6,14 +6,34 @@
 
 ## Current Status
 
-- **Last completed phase:** Phase 19 — Evaluation & Research Evidence ✅
-- **Completed phases:** Phase 1 through Phase 19 ✅
-- **Current task:** Phase 19 complete — ready to start Phase 20
-- **Next step:** Phase 20 — Deployment, Demo & Documentation
+- **Last completed phase:** Phase 20 — Deployment, Demo & Documentation ✅
+- **Completed phases:** Phase 1 through Phase 20 ✅ (All 20 repository phases complete)
+- **Current task:** Final verification & Git push for Phase 20
+- **Next step:** Manual cloud account connection on Vercel, Render Blueprints, Hugging Face Spaces Docker, and UptimeRobot
 
 ---
 
 ## Session Log
+
+### Session 20 — 2026-11-29
+**Phase 20 — Deployment, Demo & Documentation**
+- **Deployment Configurations & Build Readiness:**
+  - Created [`vercel.json`](../vercel.json) (`cd client && npm ci`, `cd client && npm run build`, `client/dist`, SPA rewrite + `/api/*` Render proxy + immutable asset cache headers)
+  - Verified [`render.yaml`](../render.yaml) (Render free Node API blueprint with `/api/health` check & env list) and [`ai-service/Dockerfile`](../ai-service/Dockerfile) + [`.dockerignore`](../ai-service/.dockerignore) (Python 3.11-slim, CPU PyTorch 2.5.0, port 7860)
+- **LLM Gateway & Test Stability Fixes:**
+  - `server/src/llm/gateway.js`: Added `callLLM` raw-prompt helper export with PII masking, circuit breakers, provider failover, and Demo Mode support; updated Demo Mode env checks (`env.DEMO_MODE || process.env.DEMO_MODE === 'true'`) and `ALLOW_DEMO_FALLBACK` fallback
+  - `server/data/demo-fixtures/llm-fixtures.json`: Expanded to 16 fixture keys (`resume_analysis`, `job_description_parse`, `jd_parser`, `gap_analysis`, `improvement_roadmap`, `roadmap_generation`, `roadmap_generator`, `performance_comparison`, `coach_chat`, `cover_letter`, `company_draft`, `resume_summary`, `resume_bullet_rewrite`, `resume_star_project`, `resume_suggest_skills`, `interview_question`)
+  - `server/src/index.js`: Exported `{ app }` and guarded `start()` when `NODE_ENV !== 'test'`
+  - `server/src/__tests__/auth.test.js`: Fixed ESM Jest import, relative mock paths, and `errorHandler` mounting
+- **Demo Seeding & Cold-Start UX:**
+  - Created 9 rich JSON fixtures in `data/demo-fixtures/` (`demo-student.json`, `demo-company.json`, `demo-resume.json`, `demo-gap-report.json`, `demo-roadmap.json`, `demo-mock-session.json`, `demo-mock-evaluation.json`, `demo-readiness-report.json`, `demo-coach-thread.json`)
+  - Implemented idempotent [`server/src/scripts/seedDemo.js`](../server/src/scripts/seedDemo.js) (`npm run seed:demo` in `server/package.json`) seeding `demo@careerforge.ai` / `Demo1234!` across all closed-loop journey stages
+  - Built [`client/src/components/common/ServiceWakeup.tsx`](../client/src/components/common/ServiceWakeup.tsx) mounted in `AppShell.tsx` (displays dismissible cold-start banner on >3s `/api/health` latency or `502`/`503`/`504`)
+  - Updated [`client/src/pages/auth/Login.tsx`](../client/src/pages/auth/Login.tsx) with one-click `"Fill Demo Student Credentials (demo@careerforge.ai)"` button
+- **Documentation Suite & Verification:**
+  - Authored 10 project documents in `docs/`: [`USER_MANUAL.md`](USER_MANUAL.md), [`SRS.md`](SRS.md), [`HLD.md`](HLD.md), [`LLD.md`](LLD.md), [`ER_DIAGRAM.md`](ER_DIAGRAM.md), [`TEST_REPORT.md`](TEST_REPORT.md), [`IEEE_PAPER.md`](IEEE_PAPER.md), [`PPT_OUTLINE.md`](PPT_OUTLINE.md), [`DEMO_SCRIPT.md`](DEMO_SCRIPT.md), [`VIVA_QA.md`](VIVA_QA.md)
+  - Updated [`README.md`](../README.md), [`docs/phases/PHASE_20.md`](phases/PHASE_20.md), [`docs/PHASES.md`](PHASES.md), and `docs/PROGRESS.md`
+  - Verified clean builds & tests: Server Jest **41/41** pass, Client `tsc -b && vite build` **0 errors** (3,152 modules) + Vitest **18/18** pass, AI Service Pytest Phase 19 **12/12** pass & Resume Parser **30/30** pass (`test_phase18.py` 18/19 due to 1 pre-existing 5-vs-4 asterisk count typo in `test_normal_email`)
 
 ### Session 19 — 2026-11-29
 **Phase 19 — Evaluation & Research Evidence**

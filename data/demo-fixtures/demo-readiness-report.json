@@ -1,0 +1,70 @@
+{
+  "readinessReport": {
+    "overallScore": 79,
+    "roundScores": [
+      {
+        "roundType": "aptitude",
+        "score": 76,
+        "details": { "sessions": 1, "percentileEstimate": 78 }
+      },
+      {
+        "roundType": "technical",
+        "score": 80,
+        "details": { "sessions": 2, "latestDelta": "+2.3 pts vs Mock 1" }
+      },
+      {
+        "roundType": "hr",
+        "score": 78,
+        "details": { "sessions": 1, "starFraming": "strong" }
+      }
+    ],
+    "formulaBreakdown": {
+      "resumeMatch": 7.8,
+      "technical": 8.0,
+      "aptitude": 7.6,
+      "hr": 7.8,
+      "projects": 8.5,
+      "weights": {
+        "resumeMatch": 0.20,
+        "technical": 0.35,
+        "aptitude": 0.20,
+        "hr": 0.10,
+        "projects": 0.15
+      }
+    },
+    "decision": "ready",
+    "reasons": [
+      "Overall readiness score 79/100 meets the >= 75 target threshold.",
+      "Every round exceeds the >= 60 per-round minimum (Aptitude 76, Technical 80, HR 78).",
+      "Closed-loop remedial gain confirmed (+2.0 overall delta between Mock 1 and Mock 2)."
+    ],
+    "nextSteps": [
+      "Review the TCS Final Preparation cheat sheet and top questions.",
+      "Complete the day-before logistics & document checklist.",
+      "Track active applications in the Job Tracker Kanban board."
+    ],
+    "threshold": 75,
+    "overridden": false
+  },
+  "applications": [
+    {
+      "role": "Assistant System Engineer (Digital)",
+      "status": "interview",
+      "notes": "TCS NQT cleared; Technical interview scheduled next week. Readiness Score: 79/100.",
+      "source": "Campus Placement Cell"
+    },
+    {
+      "role": "Systems Engineer",
+      "status": "applied",
+      "notes": "Infosys InfyTQ shortlist pending.",
+      "source": "Campus Portal"
+    },
+    {
+      "role": "Associate Software Engineer",
+      "status": "wishlist",
+      "notes": "Accenture off-campus drive opens next month.",
+      "source": "CareerForge Tracker"
+    }
+  ]
+}
+

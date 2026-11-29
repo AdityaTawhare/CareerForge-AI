@@ -1,0 +1,56 @@
+{
+  "gapReport": {
+    "overallMatch": 72,
+    "sectionScores": {
+      "resume": 78,
+      "technical": 70,
+      "aptitude": 68,
+      "hr": 74,
+      "projects": 80
+    },
+    "roundWiseGaps": [
+      {
+        "roundType": "aptitude",
+        "gaps": [
+          { "skill": "Quantitative Aptitude (Time & Work)", "required": 80, "current": 65, "severity": "moderate" },
+          { "skill": "Timed NQT Coding Speed", "required": 75, "current": 70, "severity": "minor" }
+        ]
+      },
+      {
+        "roundType": "technical",
+        "gaps": [
+          { "skill": "SQL Queries & Joins", "required": 85, "current": 58, "severity": "critical" },
+          { "skill": "Java OOP & Collections", "required": 80, "current": 60, "severity": "moderate" },
+          { "skill": "DBMS Normalization (3NF/ACID)", "required": 80, "current": 66, "severity": "moderate" }
+        ]
+      },
+      {
+        "roundType": "hr",
+        "gaps": [
+          { "skill": "Concise STAR Behavioral Framing", "required": 80, "current": 72, "severity": "minor" }
+        ]
+      }
+    ],
+    "strengths": [
+      "Strong MERN stack project portfolio with quantified outcomes",
+      "Solid Data Structures & Algorithms problem-solving foundation (200+ solved)",
+      "Meets TCS eligibility threshold easily (CGPA 8.2 >= 6.0)"
+    ],
+    "weaknesses": [
+      "SQL complex join & subquery fluency below TCS Digital benchmark",
+      "Java OOP runtime polymorphism & Collections depth needs revision",
+      "Speaking pace slightly rushed under interview time pressure (168 WPM in Mock 1)"
+    ],
+    "recommendations": [
+      "Complete 15 medium SQL join/aggregation problems on LeetCode",
+      "Revise Java OOP + Collections core questions before Round 2 mock",
+      "Use explicit STAR framing to trim filler words in HR answers"
+    ],
+    "graphData": {
+      "method": "hybrid_alias_plus_sbert",
+      "matchedSkills": ["Data Structures", "Algorithms", "Python", "React", "Node.js", "JavaScript", "Git"],
+      "partialSkills": ["SQL", "DBMS", "Java", "OOP"],
+      "missingSkills": ["Spring Boot", "System Design"]
+    }
+  }
+}

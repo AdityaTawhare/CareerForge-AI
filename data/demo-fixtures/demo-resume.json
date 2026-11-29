@@ -1,0 +1,97 @@
+{
+  "resume": {
+    "version": 1,
+    "label": "TCS Placement Resume (Demo)",
+    "fileType": "pdf",
+    "isActive": true,
+    "rawText": "AARAV KULKARNI\nPune, India | demo@careerforge.ai | +91 9876543210 | linkedin.com/in/demo-student | github.com/demo-student\n\nEDUCATION\nB.E. Computer Engineering, Zeal College of Engineering and Research, Pune (2022–2026) | CGPA: 8.2/10\n\nSKILLS\nLanguages: Python, JavaScript, TypeScript, Java, SQL\nFrameworks: React, Node.js, Express.js, FastAPI\nDatabases & Tools: MongoDB, MySQL, Git, Docker\nCore CS: Data Structures, Algorithms, OOP, DBMS, Operating Systems\n\nPROJECTS\nCareerForge AI — Placement Readiness Platform\n- Engineered MERN + FastAPI platform reducing interview prep scatter across 7 workflow stages.\n- Implemented Sentence-BERT semantic gap analysis achieving 85% Acc@10 alignment.\n\nCampus Placement Portal (MERN)\n- Built role-based dashboard for 300+ students with automated mock test analytics.\n\nACHIEVEMENTS\n- Finalist, Smart India Hackathon 2025\n- Solved 200+ DSA problems on LeetCode\n",
+    "parsedData": {
+      "contact": {
+        "name": "Aarav Kulkarni",
+        "email": "demo@careerforge.ai",
+        "phone": "+91 9876543210",
+        "location": "Pune, Maharashtra",
+        "linkedin": "https://linkedin.com/in/demo-student-careerforge",
+        "github": "https://github.com/demo-student-careerforge",
+        "portfolio": ""
+      },
+      "summary": "Final-year Computer Engineering student (CGPA 8.2/10) with strong foundations in DSA, MERN stack, Python, and SQL seeking Software Developer roles.",
+      "education": [
+        {
+          "institution": "Zeal College of Engineering and Research, Pune",
+          "degree": "B.E.",
+          "field": "Computer Engineering",
+          "year": 2026,
+          "cgpa": 8.2
+        }
+      ],
+      "skills": [
+        { "name": "Data Structures", "category": "CS Fundamentals", "level": "advanced" },
+        { "name": "Algorithms", "category": "CS Fundamentals", "level": "advanced" },
+        { "name": "Python", "category": "Programming", "level": "intermediate" },
+        { "name": "JavaScript", "category": "Programming", "level": "advanced" },
+        { "name": "Java", "category": "Programming", "level": "intermediate" },
+        { "name": "React", "category": "Frontend", "level": "advanced" },
+        { "name": "Node.js", "category": "Backend", "level": "intermediate" },
+        { "name": "MongoDB", "category": "Database", "level": "intermediate" },
+        { "name": "SQL", "category": "Database", "level": "intermediate" },
+        { "name": "OOP", "category": "CS Fundamentals", "level": "intermediate" }
+      ],
+      "experience": [],
+      "projects": [
+        {
+          "name": "CareerForge AI — Placement Readiness Platform",
+          "description": "Closed-loop MERN + FastAPI placement readiness and mock interview platform.",
+          "tech": ["React", "Node.js", "MongoDB", "Python", "FastAPI", "SBERT"],
+          "github": "https://github.com/demo-student-careerforge/careerforge-ai",
+          "highlights": [
+            "Achieved 85% Acc@10 hybrid semantic skill matching",
+            "Built 5-dimension AI mock interview engine with edge speech telemetry"
+          ]
+        },
+        {
+          "name": "Campus Placement Portal",
+          "description": "Role-based student tracking portal built using MERN stack.",
+          "tech": ["React", "Express", "MongoDB", "JWT"],
+          "highlights": ["Tracked 300+ mock test submissions with automated feedback"]
+        }
+      ],
+      "certifications": [
+        { "name": "NPTEL DBMS Certification", "issuer": "IIT / NPTEL", "date": "2025", "url": "" }
+      ],
+      "achievements": [
+        "Smart India Hackathon 2025 Finalist",
+        "200+ LeetCode problems solved"
+      ]
+    },
+    "parseConfidence": {
+      "overall": 0.96,
+      "perField": { "name": 1.0, "email": 1.0, "phone": 1.0, "cgpa": 1.0, "skills": 0.92 }
+    },
+    "atsScore": 78,
+    "atsAnalysis": {
+      "overallScore": 78,
+      "sectionScores": {
+        "format": 18,
+        "keywords": 16,
+        "impact": 14,
+        "clarity": 16,
+        "completeness": 14
+      },
+      "issues": [
+        {
+          "section": "projects",
+          "severity": "warning",
+          "message": "Campus Placement Portal bullets can include latency or uptime quantification.",
+          "fix": "Add concrete percentage or user-scale impact metrics."
+        },
+        {
+          "section": "skills",
+          "severity": "info",
+          "message": "Highlight Spring Boot or DBMS indexing if targeting TCS Digital tier.",
+          "fix": "Group SQL/DBMS keywords alongside relational database projects."
+        }
+      ]
+    }
+  }
+}

@@ -14,7 +14,8 @@
     "seed:skills": "node src/scripts/seedSkills.js",
     "seed:companies": "node src/scripts/seedCompanies.js",
     "seed:questions": "node src/scripts/seedQuestions.js",
-    "seed:resources": "node src/scripts/seedResources.js"
+    "seed:resources": "node src/scripts/seedResources.js",
+    "seed:demo": "node src/scripts/seedDemo.js"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

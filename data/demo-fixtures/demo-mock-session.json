@@ -1,0 +1,145 @@
+{
+  "sessions": [
+    {
+      "label": "mock1_baseline",
+      "roundType": "technical",
+      "difficulty": 3,
+      "duration": 30,
+      "questionCount": 3,
+      "status": "completed",
+      "isFirstMock": true,
+      "daysAgo": 14,
+      "overallScore": 5.9,
+      "overallFeedback": "Solid basic intuition, but SQL indexing depth and OOP tradeoff explanations lacked concrete examples.",
+      "metrics": {
+        "technical": 5.7,
+        "communication": 6.0,
+        "confidence": 6.1,
+        "relevance": 6.2
+      },
+      "speechMetrics": {
+        "wpm": 168,
+        "fillerCount": 9,
+        "pauseCount": 4,
+        "avgPauseDuration": 1.8
+      },
+      "cameraMetrics": {
+        "facePresencePercent": 92,
+        "gazeScore": 74,
+        "postureScore": 80
+      },
+      "answers": [
+        {
+          "questionIndex": 0,
+          "question": "Explain database normalization (1NF, 2NF, 3NF) and when you might denormalize.",
+          "answer": "Normalization removes duplicate data. 1NF has atomic values, 2NF removes partial dependency, 3NF removes transitive dependency. Sometimes we denormalize for faster reads.",
+          "transcript": "Um normalization removes duplicate data so basically 1NF has atomic values and 2NF removes partial dependency...",
+          "score": 5.4,
+          "rubricScores": { "correctness": 6, "depth": 4, "structure": 5, "communication": 6, "relevance": 6 },
+          "feedback": "Definitions are accurate, but missing concrete schema example and read-vs-write tradeoff explanation.",
+          "improvementTip": "Walk through an Orders(orderId, customerId, customerCity) example to make 3NF concrete.",
+          "modelAnswer": "1NF ensures atomic columns; 2NF removes partial dependencies on composite keys; 3NF eliminates transitive non-key dependencies. Denormalize selectively in read-heavy analytics schemas to reduce costly multi-table JOINs.",
+          "evidenceQuotes": ["3NF removes transitive dependency", "denormalize for faster reads"],
+          "timeTaken": 95
+        },
+        {
+          "questionIndex": 1,
+          "question": "How does HashMap work internally in Java, and what happens on hash collisions?",
+          "answer": "HashMap stores key-value pairs using hashCode. If two keys collide they go in the same bucket as a linked list.",
+          "transcript": "Like HashMap stores key value pairs using hashCode and um on collision they form a linked list.",
+          "score": 5.8,
+          "rubricScores": { "correctness": 6, "depth": 5, "structure": 6, "communication": 6, "relevance": 6 },
+          "feedback": "Missed Java 8 balanced-tree optimization and load-factor resizing.",
+          "improvementTip": "Mention load factor 0.75 rehashing and O(log n) Red-Black Tree conversion beyond bucket size 8.",
+          "modelAnswer": "HashMap computes bucket index via (n-1) & hash(key). Collisions chain entries in a bucket and treeify into a Red-Black Tree in Java 8+ once bucket size exceeds TREEIFY_THRESHOLD (8), maintaining worst-case O(log n) lookup.",
+          "evidenceQuotes": ["same bucket as a linked list"],
+          "timeTaken": 82
+        },
+        {
+          "questionIndex": 2,
+          "question": "Walk me through your CareerForge AI project architecture.",
+          "answer": "We built a React frontend, Node Express backend, Python FastAPI service, and MongoDB database.",
+          "transcript": "So we built React frontend, Node Express backend, Python AI service and MongoDB.",
+          "score": 6.5,
+          "rubricScores": { "correctness": 7, "depth": 6, "structure": 6, "communication": 6, "relevance": 7 },
+          "feedback": "Clear stack summary; quantify evaluation outcomes to stand out.",
+          "improvementTip": "Cite SBERT latency (9ms p50) and 85% Acc@10 hybrid matching.",
+          "modelAnswer": "5-tier decoupled architecture: React+TS SPA on Vercel, Express gateway managing JWT/RBAC and multi-LLM failover on Render, FastAPI+SBERT on Hugging Face Spaces for parsing/gap analysis, and MongoDB Atlas.",
+          "evidenceQuotes": ["React frontend, Node Express backend, Python FastAPI service"],
+          "timeTaken": 105
+        }
+      ]
+    },
+    {
+      "label": "mock2_remedial",
+      "roundType": "technical",
+      "difficulty": 3,
+      "duration": 30,
+      "questionCount": 3,
+      "status": "completed",
+      "isFirstMock": false,
+      "daysAgo": 2,
+      "overallScore": 7.9,
+      "overallFeedback": "Clear improvement (+2.0 pts vs Mock 1) across SQL depth, HashMap internals, and vocal pacing.",
+      "metrics": {
+        "technical": 8.0,
+        "communication": 7.9,
+        "confidence": 7.8,
+        "relevance": 8.1
+      },
+      "speechMetrics": {
+        "wpm": 136,
+        "fillerCount": 2,
+        "pauseCount": 3,
+        "avgPauseDuration": 1.1
+      },
+      "cameraMetrics": {
+        "facePresencePercent": 97,
+        "gazeScore": 86,
+        "postureScore": 88
+      },
+      "answers": [
+        {
+          "questionIndex": 0,
+          "question": "Compare clustered vs non-clustered B-Tree indexes and explain when an index hurts write throughput.",
+          "answer": "A clustered index dictates physical row ordering on disk (one per table, usually primary key), while a non-clustered index holds sorted pointers to data pages. Over-indexing slows INSERT/UPDATE/DELETE because every B-Tree index must rebalance on write.",
+          "transcript": "A clustered index orders rows physically on disk while non-clustered stores pointers. Extra indexes add write amplification because each B-Tree updates on insert.",
+          "score": 8.1,
+          "rubricScores": { "correctness": 8, "depth": 8, "structure": 8, "communication": 8, "relevance": 8 },
+          "feedback": "Crisp tradeoff explanation covering storage layout and write amplification.",
+          "improvementTip": "Mention covering indexes to avoid extra bookmark lookups.",
+          "modelAnswer": "Clustered index defines physical B-Tree leaf row storage; non-clustered stores key+row locator. Writes incur overhead updating and rebalancing each auxiliary index.",
+          "evidenceQuotes": ["clustered index dictates physical row ordering", "B-Tree index must rebalance on write"],
+          "timeTaken": 88
+        },
+        {
+          "questionIndex": 1,
+          "question": "Explain HashMap collision handling, Java 8 treeification, and why keys should be immutable.",
+          "answer": "HashMap maps hash(key) to buckets. Collisions link nodes and convert to Red-Black Trees at threshold 8 for O(log n) worst-case lookup. Immutable keys ensure hashCode does not mutate after insertion, preventing orphaned unreachable entries.",
+          "transcript": "HashMap converts linked buckets into Red-Black Trees at threshold 8 for O(log n) lookup. Mutable keys corrupt bucket lookup if fields change.",
+          "score": 7.9,
+          "rubricScores": { "correctness": 8, "depth": 8, "structure": 8, "communication": 8, "relevance": 8 },
+          "feedback": "Strong mastery of internals and mutability edge case.",
+          "improvementTip": "Brief note on UNTREEIFY_THRESHOLD=6 completes the lifecycle.",
+          "modelAnswer": "Uses bucket chaining -> Red-Black Tree at 8 -> untreeify at 6, load factor 0.75, and immutable String/Integer keys guarantee hash stability.",
+          "evidenceQuotes": ["convert to Red-Black Trees at threshold 8", "Immutable keys ensure hashCode does not mutate"],
+          "timeTaken": 79
+        },
+        {
+          "questionIndex": 2,
+          "question": "Describe CareerForge AI's latency, privacy guarantees, and closed-loop improvement mechanism.",
+          "answer": "CareerForge separates FastAPI SBERT inference from Node CRUD orchestration. Speech WPM and MediaPipe gaze stay purely in-browser so no raw audio/video leaves the device. After Mock 1 exposes weak topics, Roadmap 2 targets just those deficits before Mock 2 measures objective delta.",
+          "transcript": "Speech and camera metrics run locally in browser for privacy, and Roadmap 2 targets exact Mock 1 weaknesses before Mock 2 measures objective score delta.",
+          "score": 7.7,
+          "rubricScores": { "correctness": 8, "depth": 7, "structure": 8, "communication": 8, "relevance": 8 },
+          "feedback": "Well-structured answer integrating architecture, privacy, and measurable outcomes.",
+          "improvementTip": "Keep citing exact empirical benchmarks (9.03ms gap p50, SUS 78.62).",
+          "modelAnswer": "Edge perception eliminates cloud media storage; LLM gateway enforces PII masking + circuit breakers; closed-loop comparison checks +/-1pt significance between mocks.",
+          "evidenceQuotes": ["Speech WPM and MediaPipe gaze stay purely in-browser", "Roadmap 2 targets just those deficits"],
+          "timeTaken": 94
+        }
+      ]
+    }
+  ]
+}
+

@@ -167,7 +167,11 @@ const start = async () => {
   process.on('SIGINT',  () => shutdown('SIGINT'));
 };
 
-start().catch((err) => {
-  console.error('Failed to start server:', err);
-  process.exit(1);
-});
+if (env.NODE_ENV !== 'test') {
+  start().catch((err) => {
+    console.error('Failed to start server:', err);
+    process.exit(1);
+  });
+}
+
+export { app };
