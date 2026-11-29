@@ -1,0 +1,611 @@
+{
+  "mode": "real_code_execution",
+  "semantic_backend": "sentence-transformers/all-MiniLM-L6-v2 (local)",
+  "test_set_size": 20,
+  "summary": {
+    "rules_exact": {
+      "mae": 38.85,
+      "rmse": 45.06,
+      "accuracy_at_10": 0.15,
+      "pearson_r": 0.471,
+      "n": 20
+    },
+    "rules_aliases": {
+      "mae": 8.8,
+      "rmse": 11.37,
+      "accuracy_at_10": 0.75,
+      "pearson_r": 0.8869,
+      "n": 20
+    },
+    "sbert_only": {
+      "mae": 10.2,
+      "rmse": 13.2,
+      "accuracy_at_10": 0.6,
+      "pearson_r": 0.8945,
+      "n": 20
+    },
+    "full_hybrid": {
+      "mae": 8.47,
+      "rmse": 11.7,
+      "accuracy_at_10": 0.85,
+      "pearson_r": 0.8845,
+      "n": 20
+    }
+  },
+  "improvement": {
+    "mae_reduction_exact_to_full": 30.38,
+    "alias_contribution_mae": 30.05,
+    "hybrid_over_aliases_mae": 0.33,
+    "accuracy_gain_exact_to_full": 0.7
+  },
+  "per_variant": {
+    "rules_exact": [
+      {
+        "id": "pair_01",
+        "pair": "SWE Intern <-> Amazon SDE-1",
+        "gt_match": 90.0,
+        "predicted": 57.1,
+        "error": 32.9
+      },
+      {
+        "id": "pair_02",
+        "pair": "DS Fresher <-> Swiggy Data Scientist",
+        "gt_match": 68.0,
+        "predicted": 16.7,
+        "error": 51.3
+      },
+      {
+        "id": "pair_03",
+        "pair": "Full-stack Dev <-> Atlassian Full Stack",
+        "gt_match": 92.0,
+        "predicted": 16.7,
+        "error": 75.3
+      },
+      {
+        "id": "pair_04",
+        "pair": "ML Researcher <-> Google ML Engineer",
+        "gt_match": 78.0,
+        "predicted": 50.0,
+        "error": 28.0
+      },
+      {
+        "id": "pair_05",
+        "pair": "Cloud DevOps <-> PhonePe DevOps",
+        "gt_match": 82.0,
+        "predicted": 20.0,
+        "error": 62.0
+      },
+      {
+        "id": "pair_06",
+        "pair": "Android Dev <-> Zomato Android",
+        "gt_match": 83.0,
+        "predicted": 50.0,
+        "error": 33.0
+      },
+      {
+        "id": "pair_07",
+        "pair": "Cybersec Fresher <-> Microsoft Cloud Security",
+        "gt_match": 66.0,
+        "predicted": 50.0,
+        "error": 16.0
+      },
+      {
+        "id": "pair_08",
+        "pair": "UI Engineer <-> Flipkart Frontend",
+        "gt_match": 75.0,
+        "predicted": 0.0,
+        "error": 75.0
+      },
+      {
+        "id": "pair_09",
+        "pair": "Embedded IoT <-> Qualcomm Firmware",
+        "gt_match": 65.0,
+        "predicted": 40.0,
+        "error": 25.0
+      },
+      {
+        "id": "pair_10",
+        "pair": "Backend Java <-> Razorpay Backend",
+        "gt_match": 38.0,
+        "predicted": 16.7,
+        "error": 21.3
+      },
+      {
+        "id": "pair_11",
+        "pair": "MERN Fresher <-> Startup MERN",
+        "gt_match": 95.0,
+        "predicted": 16.7,
+        "error": 78.3
+      },
+      {
+        "id": "pair_12",
+        "pair": "QA Engineer <-> BrowserStack QA",
+        "gt_match": 78.0,
+        "predicted": 57.1,
+        "error": 20.9
+      },
+      {
+        "id": "pair_13",
+        "pair": "GenAI Intern <-> SAP GenAI",
+        "gt_match": 92.0,
+        "predicted": 66.7,
+        "error": 25.3
+      },
+      {
+        "id": "pair_14",
+        "pair": "Mechanical Grad <-> Google ML Engineer",
+        "gt_match": 8.0,
+        "predicted": 0.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_15",
+        "pair": "Systems Rust <-> Juspay Platform",
+        "gt_match": 96.0,
+        "predicted": 28.6,
+        "error": 67.4
+      },
+      {
+        "id": "pair_16",
+        "pair": "Python Django <-> TCS Digital",
+        "gt_match": 68.0,
+        "predicted": 16.7,
+        "error": 51.3
+      },
+      {
+        "id": "pair_17",
+        "pair": "Data Analyst <-> Barclays Data Engineer",
+        "gt_match": 75.0,
+        "predicted": 66.7,
+        "error": 8.3
+      },
+      {
+        "id": "pair_18",
+        "pair": "Design Frontend <-> CRED UI Engineer",
+        "gt_match": 95.0,
+        "predicted": 50.0,
+        "error": 45.0
+      },
+      {
+        "id": "pair_19",
+        "pair": "Cloud Support <-> Accenture Cloud",
+        "gt_match": 92.0,
+        "predicted": 83.3,
+        "error": 8.7
+      },
+      {
+        "id": "pair_20",
+        "pair": "Java Trainee <-> Persistent Java",
+        "gt_match": 94.0,
+        "predicted": 50.0,
+        "error": 44.0
+      }
+    ],
+    "rules_aliases": [
+      {
+        "id": "pair_01",
+        "pair": "SWE Intern <-> Amazon SDE-1",
+        "gt_match": 90.0,
+        "predicted": 100.0,
+        "error": 10.0
+      },
+      {
+        "id": "pair_02",
+        "pair": "DS Fresher <-> Swiggy Data Scientist",
+        "gt_match": 68.0,
+        "predicted": 83.0,
+        "error": 15.0
+      },
+      {
+        "id": "pair_03",
+        "pair": "Full-stack Dev <-> Atlassian Full Stack",
+        "gt_match": 92.0,
+        "predicted": 100.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_04",
+        "pair": "ML Researcher <-> Google ML Engineer",
+        "gt_match": 78.0,
+        "predicted": 83.0,
+        "error": 5.0
+      },
+      {
+        "id": "pair_05",
+        "pair": "Cloud DevOps <-> PhonePe DevOps",
+        "gt_match": 82.0,
+        "predicted": 80.0,
+        "error": 2.0
+      },
+      {
+        "id": "pair_06",
+        "pair": "Android Dev <-> Zomato Android",
+        "gt_match": 83.0,
+        "predicted": 83.0,
+        "error": 0.0
+      },
+      {
+        "id": "pair_07",
+        "pair": "Cybersec Fresher <-> Microsoft Cloud Security",
+        "gt_match": 66.0,
+        "predicted": 67.0,
+        "error": 1.0
+      },
+      {
+        "id": "pair_08",
+        "pair": "UI Engineer <-> Flipkart Frontend",
+        "gt_match": 75.0,
+        "predicted": 67.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_09",
+        "pair": "Embedded IoT <-> Qualcomm Firmware",
+        "gt_match": 65.0,
+        "predicted": 100.0,
+        "error": 35.0
+      },
+      {
+        "id": "pair_10",
+        "pair": "Backend Java <-> Razorpay Backend",
+        "gt_match": 38.0,
+        "predicted": 33.0,
+        "error": 5.0
+      },
+      {
+        "id": "pair_11",
+        "pair": "MERN Fresher <-> Startup MERN",
+        "gt_match": 95.0,
+        "predicted": 100.0,
+        "error": 5.0
+      },
+      {
+        "id": "pair_12",
+        "pair": "QA Engineer <-> BrowserStack QA",
+        "gt_match": 78.0,
+        "predicted": 71.0,
+        "error": 7.0
+      },
+      {
+        "id": "pair_13",
+        "pair": "GenAI Intern <-> SAP GenAI",
+        "gt_match": 92.0,
+        "predicted": 83.0,
+        "error": 9.0
+      },
+      {
+        "id": "pair_14",
+        "pair": "Mechanical Grad <-> Google ML Engineer",
+        "gt_match": 8.0,
+        "predicted": 0.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_15",
+        "pair": "Systems Rust <-> Juspay Platform",
+        "gt_match": 96.0,
+        "predicted": 100.0,
+        "error": 4.0
+      },
+      {
+        "id": "pair_16",
+        "pair": "Python Django <-> TCS Digital",
+        "gt_match": 68.0,
+        "predicted": 83.0,
+        "error": 15.0
+      },
+      {
+        "id": "pair_17",
+        "pair": "Data Analyst <-> Barclays Data Engineer",
+        "gt_match": 75.0,
+        "predicted": 83.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_18",
+        "pair": "Design Frontend <-> CRED UI Engineer",
+        "gt_match": 95.0,
+        "predicted": 83.0,
+        "error": 12.0
+      },
+      {
+        "id": "pair_19",
+        "pair": "Cloud Support <-> Accenture Cloud",
+        "gt_match": 92.0,
+        "predicted": 100.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_20",
+        "pair": "Java Trainee <-> Persistent Java",
+        "gt_match": 94.0,
+        "predicted": 83.0,
+        "error": 11.0
+      }
+    ],
+    "sbert_only": [
+      {
+        "id": "pair_01",
+        "pair": "SWE Intern <-> Amazon SDE-1",
+        "gt_match": 90.0,
+        "predicted": 65.6,
+        "error": 24.4
+      },
+      {
+        "id": "pair_02",
+        "pair": "DS Fresher <-> Swiggy Data Scientist",
+        "gt_match": 68.0,
+        "predicted": 50.3,
+        "error": 17.7
+      },
+      {
+        "id": "pair_03",
+        "pair": "Full-stack Dev <-> Atlassian Full Stack",
+        "gt_match": 92.0,
+        "predicted": 76.4,
+        "error": 15.6
+      },
+      {
+        "id": "pair_04",
+        "pair": "ML Researcher <-> Google ML Engineer",
+        "gt_match": 78.0,
+        "predicted": 75.9,
+        "error": 2.1
+      },
+      {
+        "id": "pair_05",
+        "pair": "Cloud DevOps <-> PhonePe DevOps",
+        "gt_match": 82.0,
+        "predicted": 62.4,
+        "error": 19.6
+      },
+      {
+        "id": "pair_06",
+        "pair": "Android Dev <-> Zomato Android",
+        "gt_match": 83.0,
+        "predicted": 84.3,
+        "error": 1.3
+      },
+      {
+        "id": "pair_07",
+        "pair": "Cybersec Fresher <-> Microsoft Cloud Security",
+        "gt_match": 66.0,
+        "predicted": 69.9,
+        "error": 3.9
+      },
+      {
+        "id": "pair_08",
+        "pair": "UI Engineer <-> Flipkart Frontend",
+        "gt_match": 75.0,
+        "predicted": 58.4,
+        "error": 16.6
+      },
+      {
+        "id": "pair_09",
+        "pair": "Embedded IoT <-> Qualcomm Firmware",
+        "gt_match": 65.0,
+        "predicted": 61.4,
+        "error": 3.6
+      },
+      {
+        "id": "pair_10",
+        "pair": "Backend Java <-> Razorpay Backend",
+        "gt_match": 38.0,
+        "predicted": 31.4,
+        "error": 6.6
+      },
+      {
+        "id": "pair_11",
+        "pair": "MERN Fresher <-> Startup MERN",
+        "gt_match": 95.0,
+        "predicted": 100.0,
+        "error": 5.0
+      },
+      {
+        "id": "pair_12",
+        "pair": "QA Engineer <-> BrowserStack QA",
+        "gt_match": 78.0,
+        "predicted": 65.7,
+        "error": 12.3
+      },
+      {
+        "id": "pair_13",
+        "pair": "GenAI Intern <-> SAP GenAI",
+        "gt_match": 92.0,
+        "predicted": 84.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_14",
+        "pair": "Mechanical Grad <-> Google ML Engineer",
+        "gt_match": 8.0,
+        "predicted": 8.8,
+        "error": 0.8
+      },
+      {
+        "id": "pair_15",
+        "pair": "Systems Rust <-> Juspay Platform",
+        "gt_match": 96.0,
+        "predicted": 66.7,
+        "error": 29.3
+      },
+      {
+        "id": "pair_16",
+        "pair": "Python Django <-> TCS Digital",
+        "gt_match": 68.0,
+        "predicted": 47.9,
+        "error": 20.1
+      },
+      {
+        "id": "pair_17",
+        "pair": "Data Analyst <-> Barclays Data Engineer",
+        "gt_match": 75.0,
+        "predicted": 76.0,
+        "error": 1.0
+      },
+      {
+        "id": "pair_18",
+        "pair": "Design Frontend <-> CRED UI Engineer",
+        "gt_match": 95.0,
+        "predicted": 90.5,
+        "error": 4.5
+      },
+      {
+        "id": "pair_19",
+        "pair": "Cloud Support <-> Accenture Cloud",
+        "gt_match": 92.0,
+        "predicted": 85.1,
+        "error": 6.9
+      },
+      {
+        "id": "pair_20",
+        "pair": "Java Trainee <-> Persistent Java",
+        "gt_match": 94.0,
+        "predicted": 89.3,
+        "error": 4.7
+      }
+    ],
+    "full_hybrid": [
+      {
+        "id": "pair_01",
+        "pair": "SWE Intern <-> Amazon SDE-1",
+        "gt_match": 90.0,
+        "predicted": 100.0,
+        "error": 10.0
+      },
+      {
+        "id": "pair_02",
+        "pair": "DS Fresher <-> Swiggy Data Scientist",
+        "gt_match": 68.0,
+        "predicted": 84.4,
+        "error": 16.4
+      },
+      {
+        "id": "pair_03",
+        "pair": "Full-stack Dev <-> Atlassian Full Stack",
+        "gt_match": 92.0,
+        "predicted": 100.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_04",
+        "pair": "ML Researcher <-> Google ML Engineer",
+        "gt_match": 78.0,
+        "predicted": 84.2,
+        "error": 6.2
+      },
+      {
+        "id": "pair_05",
+        "pair": "Cloud DevOps <-> PhonePe DevOps",
+        "gt_match": 82.0,
+        "predicted": 80.9,
+        "error": 1.1
+      },
+      {
+        "id": "pair_06",
+        "pair": "Android Dev <-> Zomato Android",
+        "gt_match": 83.0,
+        "predicted": 84.1,
+        "error": 1.1
+      },
+      {
+        "id": "pair_07",
+        "pair": "Cybersec Fresher <-> Microsoft Cloud Security",
+        "gt_match": 66.0,
+        "predicted": 69.2,
+        "error": 3.2
+      },
+      {
+        "id": "pair_08",
+        "pair": "UI Engineer <-> Flipkart Frontend",
+        "gt_match": 75.0,
+        "predicted": 68.5,
+        "error": 6.5
+      },
+      {
+        "id": "pair_09",
+        "pair": "Embedded IoT <-> Qualcomm Firmware",
+        "gt_match": 65.0,
+        "predicted": 100.0,
+        "error": 35.0
+      },
+      {
+        "id": "pair_10",
+        "pair": "Backend Java <-> Razorpay Backend",
+        "gt_match": 38.0,
+        "predicted": 44.9,
+        "error": 6.9
+      },
+      {
+        "id": "pair_11",
+        "pair": "MERN Fresher <-> Startup MERN",
+        "gt_match": 95.0,
+        "predicted": 100.0,
+        "error": 5.0
+      },
+      {
+        "id": "pair_12",
+        "pair": "QA Engineer <-> BrowserStack QA",
+        "gt_match": 78.0,
+        "predicted": 72.6,
+        "error": 5.4
+      },
+      {
+        "id": "pair_13",
+        "pair": "GenAI Intern <-> SAP GenAI",
+        "gt_match": 92.0,
+        "predicted": 83.9,
+        "error": 8.1
+      },
+      {
+        "id": "pair_14",
+        "pair": "Mechanical Grad <-> Google ML Engineer",
+        "gt_match": 8.0,
+        "predicted": 14.8,
+        "error": 6.8
+      },
+      {
+        "id": "pair_15",
+        "pair": "Systems Rust <-> Juspay Platform",
+        "gt_match": 96.0,
+        "predicted": 100.0,
+        "error": 4.0
+      },
+      {
+        "id": "pair_16",
+        "pair": "Python Django <-> TCS Digital",
+        "gt_match": 68.0,
+        "predicted": 92.5,
+        "error": 24.5
+      },
+      {
+        "id": "pair_17",
+        "pair": "Data Analyst <-> Barclays Data Engineer",
+        "gt_match": 75.0,
+        "predicted": 84.2,
+        "error": 9.2
+      },
+      {
+        "id": "pair_18",
+        "pair": "Design Frontend <-> CRED UI Engineer",
+        "gt_match": 95.0,
+        "predicted": 92.5,
+        "error": 2.5
+      },
+      {
+        "id": "pair_19",
+        "pair": "Cloud Support <-> Accenture Cloud",
+        "gt_match": 92.0,
+        "predicted": 100.0,
+        "error": 8.0
+      },
+      {
+        "id": "pair_20",
+        "pair": "Java Trainee <-> Persistent Java",
+        "gt_match": 94.0,
+        "predicted": 92.5,
+        "error": 1.5
+      }
+    ]
+  }
+}

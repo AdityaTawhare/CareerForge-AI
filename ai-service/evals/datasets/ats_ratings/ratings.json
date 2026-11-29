@@ -1,0 +1,357 @@
+[
+  {
+    "id": "ats_01",
+    "resume_id": "resume_01",
+    "human_score": 8.0,
+    "notes": "Complete contact info, quantified experience bullet, 10 skills, 2 projects, good summary",
+    "resume_data": {
+      "contact": {"name": "Rahul Sharma", "email": "rahul@gmail.com", "phone": "+919876543210", "linkedin": "https://linkedin.com/in/rahul"},
+      "summary": "Final-year Computer Science student focused on scalable full-stack web engineering and backend APIs.",
+      "education": [{"degree": "B.Tech CS", "institution": "PICT Pune"}],
+      "skills": ["Python", "JavaScript", "React", "Node.js", "MongoDB", "Git", "Docker", "SQL", "HTML", "CSS"],
+      "experience": [{"title": "SDE Intern", "company": "TCS", "description": "Built REST APIs reducing latency by 35% for 10k users.", "tech": ["Node.js", "MongoDB"]}],
+      "projects": [
+        {"name": "E-Commerce Platform", "description": "Engineered full-stack cart and payments flow handling 500 daily requests.", "tech": ["React", "Node.js"]},
+        {"name": "Chat Application", "description": "Developed real-time WebSocket rooms supporting 200 concurrent users.", "tech": ["Socket.io", "Express"]}
+      ],
+      "certifications": ["AWS Cloud Practitioner"]
+    }
+  },
+  {
+    "id": "ats_02",
+    "resume_id": "resume_02",
+    "human_score": 8.5,
+    "notes": "Strong DS metrics (87% accuracy), action verbs, clean sections, certifications present",
+    "resume_data": {
+      "contact": {"name": "Priya Patel", "email": "priya@outlook.com", "phone": "+919123456780", "github": "https://github.com/priya"},
+      "summary": "Data Science undergraduate experienced in predictive modeling, NLP pipelines, and BI dashboards.",
+      "education": [{"degree": "B.E. IT", "institution": "VIT Pune"}],
+      "skills": ["Python", "R", "TensorFlow", "Pandas", "NumPy", "SQL", "Tableau", "Machine Learning", "Deep Learning", "Scikit-Learn", "NLP", "Git"],
+      "experience": [{"title": "DS Intern", "company": "Infosys", "description": "Engineered churn prediction pipeline achieving 87% accuracy across 50k records.\nAutomated weekly ETL reporting reducing manual effort by 60%.", "tech": ["Python", "SQL"]}],
+      "projects": [
+        {"name": "Sentiment Analysis Dashboard", "description": "Built transformer classifier processing 5k reviews/min.", "tech": ["Python", "Streamlit"]},
+        {"name": "Sales Forecasting", "description": "Reduced forecast RMSE by 18% using XGBoost feature engineering.", "tech": ["Pandas", "Scikit-Learn"]}
+      ],
+      "certifications": ["DeepLearning.AI Specialization"]
+    }
+  },
+  {
+    "id": "ats_03",
+    "resume_id": "resume_03",
+    "human_score": 9.0,
+    "notes": "Excellent action verbs, 12+ keywords, strong metrics, portfolio + LinkedIn",
+    "resume_data": {
+      "contact": {"name": "Amit Deshmukh", "email": "amit@gmail.com", "phone": "8765432109", "linkedin": "https://linkedin.com/in/amit", "portfolio": "https://amit.dev"},
+      "summary": "Full-stack and cloud-native engineer experienced in Spring Boot microservices and React/TypeScript UIs.",
+      "education": [{"degree": "B.Tech CE", "institution": "COEP Pune"}],
+      "skills": ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Redis", "Git", "Kafka", "Linux"],
+      "experience": [{"title": "Full Stack Intern", "company": "Persistent", "description": "Architected microservice gateway decreasing response time by 42%.\nImplemented Redis caching cutting DB queries by 65%.", "tech": ["Java", "Spring Boot", "Redis"]}],
+      "projects": [
+        {"name": "Task Manager", "description": "Deployed containerized React + Spring app handling 1k req/s.", "tech": ["React", "Docker", "PostgreSQL"]},
+        {"name": "Order Pipeline", "description": "Orchestrated async Kafka consumers with 99.9% delivery reliability.", "tech": ["Kafka", "Kubernetes"]}
+      ],
+      "certifications": ["Oracle Java Certified"]
+    }
+  },
+  {
+    "id": "ats_04",
+    "resume_id": "resume_04",
+    "human_score": 9.5,
+    "notes": "Top-tier academic CV + multiple internships + publications + strong metrics",
+    "resume_data": {
+      "contact": {"name": "Sneha Kulkarni", "email": "sneha@email.com", "phone": "+917654321098", "github": "https://github.com/sneha", "linkedin": "https://linkedin.com/in/sneha"},
+      "summary": "M.Tech AI/ML Researcher specializing in computer vision, efficient LLM inference, and MLOps pipelines.",
+      "education": [{"degree": "M.Tech AI & ML", "institution": "IIT Bombay"}],
+      "skills": ["Python", "PyTorch", "TensorFlow", "NLP", "Computer Vision", "MLOps", "Docker", "AWS", "SQL", "FastAPI", "Kubernetes", "Transformers", "Git"],
+      "experience": [
+        {"title": "ML Research Intern", "company": "Google", "description": "Optimized quantization pipeline reducing model latency by 38%.\nImproved benchmark F1 score by 4.2% on downstream NER tasks.", "tech": ["PyTorch", "MLOps"]},
+        {"title": "AI Intern", "company": "Microsoft", "description": "Engineered multimodal retrieval service serving 2k qps.", "tech": ["FastAPI", "Docker"]}
+      ],
+      "projects": [
+        {"name": "Object Detection", "description": "Trained real-time YOLO detector hitting 60 fps on edge GPU.", "tech": ["PyTorch", "OpenCV"]},
+        {"name": "Summarizer", "description": "Built FastAPI summarization endpoint reducing token cost by 30%.", "tech": ["HuggingFace", "FastAPI"]}
+      ],
+      "achievements": ["Published IEEE paper on quantized transformers"]
+    }
+  },
+  {
+    "id": "ats_05",
+    "resume_id": "resume_05",
+    "human_score": 5.5,
+    "notes": "No experience, weak short summary, project bullets lack metrics and action verbs",
+    "resume_data": {
+      "contact": {"name": "Vikram Singh", "email": "vikram@proton.me", "phone": "6543210987"},
+      "summary": "Looking for job.",
+      "education": [{"degree": "B.Tech IT", "institution": "MIT WPU"}],
+      "skills": ["Linux", "Docker", "Kubernetes", "Terraform", "AWS"],
+      "experience": [],
+      "projects": [
+        {"name": "CI/CD Pipeline", "description": "Responsible for setting up Jenkins and Docker for build.", "tech": ["Jenkins", "Docker"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_06",
+    "resume_id": "resume_06",
+    "human_score": 7.0,
+    "notes": "Good Android experience, some quantified bullets, lacks certs/summary",
+    "resume_data": {
+      "contact": {"name": "Neha Joshi", "email": "neha@gmail.com", "phone": "+919988776655", "linkedin": "https://linkedin.com/in/neha"},
+      "summary": "",
+      "education": [{"degree": "B.E. CS", "institution": "SCOE Pune"}],
+      "skills": ["Kotlin", "Java", "Android", "Jetpack Compose", "Firebase", "REST API", "Git", "SQLite", "MVVM"],
+      "experience": [{"title": "Android Intern", "company": "Flipkart", "description": "Implemented checkout UI components reducing screen load by 20%.", "tech": ["Kotlin", "MVVM"]}],
+      "projects": [
+        {"name": "Food App", "description": "Built order tracking screens with Firebase updates.", "tech": ["Kotlin", "Firebase"]},
+        {"name": "Expense Tracker", "description": "Designed local Room persistence and charts.", "tech": ["Jetpack Compose"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_07",
+    "resume_id": "resume_07",
+    "human_score": 6.5,
+    "notes": "Decent security skills, only 1 internship bullet with passive wording, missing summary",
+    "resume_data": {
+      "contact": {"name": "Rohan Mehta", "email": "rohan@secure.com", "phone": "8877665544", "github": "https://github.com/rohan"},
+      "summary": "",
+      "education": [{"degree": "B.Tech Cybersec", "institution": "Symbiosis"}],
+      "skills": ["Python", "Wireshark", "Nmap", "Metasploit", "Burp Suite", "Linux", "Networking", "OWASP"],
+      "experience": [{"title": "Security Intern", "company": "Quick Heal", "description": "Worked on vulnerability scanning scripts and audit checks.", "tech": ["Python", "Nmap"]}],
+      "projects": [
+        {"name": "Port Scanner", "description": "Helped create a scanner script for local subnet audit.", "tech": ["Python"]}
+      ],
+      "certifications": ["CEH Prep"]
+    }
+  },
+  {
+    "id": "ats_08",
+    "resume_id": "resume_08",
+    "human_score": 8.0,
+    "notes": "Strong frontend portfolio + action verbs + good metrics",
+    "resume_data": {
+      "contact": {"name": "Ananya Reddy", "email": "ananya@design.io", "phone": "+917766554433", "portfolio": "https://ananya.dev"},
+      "summary": "Frontend Engineer and UI specialist crafting accessible React/TypeScript design systems.",
+      "education": [{"degree": "B.Tech CS", "institution": "IIIT Hyderabad"}],
+      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Figma", "Framer Motion", "HTML5", "CSS3", "JavaScript", "Storybook"],
+      "experience": [{"title": "Frontend Intern", "company": "Swiggy", "description": "Refactored menu bundle cutting Lighthouse LCP by 32%.", "tech": ["React", "TypeScript"]}],
+      "projects": [
+        {"name": "Design System", "description": "Engineered 40+ accessible primitives tested across 3 browsers.", "tech": ["React", "Storybook"]},
+        {"name": "Portfolio", "description": "Built static Next.js portfolio hitting 98 Lighthouse score.", "tech": ["Next.js"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_09",
+    "resume_id": "resume_09",
+    "human_score": 7.5,
+    "notes": "Good embedded background, 9 skills, missing LinkedIn, mixed metric usage",
+    "resume_data": {
+      "contact": {"name": "Karthik Nair", "email": "karthik@iot.dev", "phone": "9655443322"},
+      "summary": "Embedded firmware engineer passionate about RTOS, microcontroller interfaces, and IoT edge telemetry.",
+      "education": [{"degree": "B.Tech E&CS", "institution": "BITS Pilani"}],
+      "skills": ["C", "C++", "Python", "Arduino", "Raspberry Pi", "RTOS", "MQTT", "I2C", "SPI"],
+      "experience": [{"title": "Embedded Intern", "company": "Texas Instruments", "description": "Developed C firmware drivers reducing power draw by 15%.", "tech": ["C", "RTOS"]}],
+      "projects": [
+        {"name": "Smart Home", "description": "Connected 12 MQTT sensors to local broker.", "tech": ["Arduino", "MQTT"]},
+        {"name": "Telemetry Hub", "description": "Logged sensor streams to InfluxDB.", "tech": ["Python", "Raspberry Pi"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_10",
+    "resume_id": "resume_10",
+    "human_score": 8.5,
+    "notes": "Strong Java backend skills, crisp action verbs and metrics",
+    "resume_data": {
+      "contact": {"name": "Deepak Gupta", "email": "deepak@java.dev", "phone": "+919544332211", "github": "https://github.com/deepak"},
+      "summary": "Backend Software Engineer experienced in high-throughput Java/Spring Boot payment microservices.",
+      "education": [{"degree": "B.Tech CS", "institution": "NIT Warangal"}],
+      "skills": ["Java", "Spring Boot", "Hibernate", "MySQL", "Redis", "Kafka", "Docker", "Git", "JUnit", "REST API", "Linux", "SQL"],
+      "experience": [{"title": "Backend Intern", "company": "PhonePe", "description": "Engineered idempotent payment retries handling 5k req/min.\nReduced p99 latency by 28% through Redis pipelining.", "tech": ["Java", "Spring Boot", "Redis"]}],
+      "projects": [
+        {"name": "Banking Microservices", "description": "Implemented event-driven ledger over Kafka.", "tech": ["Java", "Kafka"]},
+        {"name": "URL Shortener", "description": "Delivered 10k redirects/sec with Redis caching.", "tech": ["Java", "Redis"]}
+      ],
+      "certifications": ["Spring Professional"]
+    }
+  },
+  {
+    "id": "ats_11",
+    "resume_id": "resume_11",
+    "human_score": 4.0,
+    "notes": "Very sparse resume: missing phone, no experience, only 1 unquantified project, 4 skills",
+    "resume_data": {
+      "contact": {"name": "Ritu Chauhan", "email": "ritu@college.ac.in"},
+      "summary": "",
+      "education": [{"degree": "B.Sc CS", "institution": "Fergusson College"}],
+      "skills": ["C", "Python", "SQL", "HTML"],
+      "experience": [],
+      "projects": [
+        {"name": "Student Marks DB", "description": "Made a database for student marks.", "tech": ["SQL"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_12",
+    "resume_id": "resume_12",
+    "human_score": 2.5,
+    "notes": "Severely incomplete: missing email, phone, education, no bullets or skills",
+    "resume_data": {
+      "contact": {"name": "Incomplete Candidate"},
+      "summary": "",
+      "education": [],
+      "skills": ["Python"],
+      "experience": [],
+      "projects": [],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_13",
+    "resume_id": "resume_13",
+    "human_score": 6.0,
+    "notes": "Average fresher: decent skills list, 2 projects, no internship, weak impact metrics",
+    "resume_data": {
+      "contact": {"name": "Arjun Rao", "email": "arjun@gmail.com", "phone": "9199887766"},
+      "summary": "Computer science student interested in software development and competitive coding.",
+      "education": [{"degree": "B.Tech CSE", "institution": "IIIT Pune"}],
+      "skills": ["C++", "Python", "Data Structures", "Algorithms", "SQL", "Docker", "Git", "React"],
+      "experience": [],
+      "projects": [
+        {"name": "Pathfinding Visualizer", "description": "Created BFS and Dijkstra visualizers in browser.", "tech": ["React", "TypeScript"]},
+        {"name": "Expense Manager", "description": "Built CRUD web app for tracking daily expenses.", "tech": ["Python", "SQL"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_14",
+    "resume_id": "resume_14",
+    "human_score": 8.0,
+    "notes": "Strong GenAI projects, quantified accuracy/latency, complete sections",
+    "resume_data": {
+      "contact": {"name": "Divya Menon", "email": "divya@ml.org", "phone": "9845012345", "linkedin": "https://linkedin.com/in/divya"},
+      "summary": "AI & Data Science undergraduate building RAG systems, FastAPI services, and NLP evaluators.",
+      "education": [{"degree": "B.Tech AI&DS", "institution": "PES University"}],
+      "skills": ["Python", "PyTorch", "LangChain", "NLP", "FastAPI", "Docker", "SQL", "Git", "FAISS", "HuggingFace", "Pandas", "Redis"],
+      "experience": [{"title": "GenAI Intern", "company": "SAP Labs", "description": "Architected hybrid RAG pipeline improving retrieval recall by 22%.", "tech": ["Python", "LangChain"]}],
+      "projects": [
+        {"name": "RAG Assistant", "description": "Indexed 5k docs with sub-200ms semantic retrieval latency.", "tech": ["FastAPI", "FAISS"]},
+        {"name": "NER Tagger", "description": "Trained token classifier achieving 91% F1 on custom corpus.", "tech": ["PyTorch"]}
+      ],
+      "certifications": ["DeepLearning.AI RAG"]
+    }
+  },
+  {
+    "id": "ats_15",
+    "resume_id": "resume_15",
+    "human_score": 5.0,
+    "notes": "Fresher with minimal bullets, no links, no metrics, passive descriptions",
+    "resume_data": {
+      "contact": {"name": "Omkar Bhosale", "email": "omkar@mech.in", "phone": "9850998877"},
+      "summary": "",
+      "education": [{"degree": "B.E. Mechanical", "institution": "MIT Pune"}],
+      "skills": ["Python", "SQL", "Data Structures", "OOP", "Git"],
+      "experience": [],
+      "projects": [
+        {"name": "Thermal Simulation", "description": "Did heat transfer simulation in Python scripts.", "tech": ["Python", "NumPy"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_16",
+    "resume_id": "resume_16",
+    "human_score": 8.5,
+    "notes": "Final-year project lead, clean full-stack architecture metrics, strong skills",
+    "resume_data": {
+      "contact": {"name": "Aditya Tawhare", "email": "aditya@zeal.edu.in", "phone": "9822334455", "github": "https://github.com/AdityaTawhare", "linkedin": "https://linkedin.com/in/aditya"},
+      "summary": "Full-stack software engineer building AI-powered placement readiness and distributed backend architectures.",
+      "education": [{"degree": "B.E. CE", "institution": "ZCOER Pune"}],
+      "skills": ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Python", "FastAPI", "Docker", "Git", "Redis", "PostgreSQL", "PyTorch"],
+      "experience": [{"title": "Software Lead", "company": "CareerForge AI", "description": "Architected 3-tier microservices with failover cutting LLM latency by 40%.", "tech": ["TypeScript", "Node.js", "FastAPI"]}],
+      "projects": [
+        {"name": "CareerForge AI", "description": "Engineered 20-phase placement platform supporting 100+ API routes.", "tech": ["React", "MongoDB"]},
+        {"name": "Mock Engine", "description": "Implemented real-time speech analytics and rubric scoring pipeline.", "tech": ["Python", "FastAPI"]}
+      ],
+      "achievements": ["IEEE Research Paper Author"]
+    }
+  },
+  {
+    "id": "ats_17",
+    "resume_id": "resume_17",
+    "human_score": 7.5,
+    "notes": "Solid QA automation experience, metrics present, good tooling coverage",
+    "resume_data": {
+      "contact": {"name": "Shreya Kulkarni", "email": "shreya@qa.dev", "phone": "+919823456789", "linkedin": "https://linkedin.com/in/shreya"},
+      "summary": "QA Automation Engineer focused on Playwright E2E frameworks, API contract tests, and CI reliability.",
+      "education": [{"degree": "B.E. IT", "institution": "Cummins College"}],
+      "skills": ["Java", "Selenium", "Playwright", "JUnit", "SQL", "Git", "Postman", "CI/CD", "TypeScript"],
+      "experience": [{"title": "QA Intern", "company": "PubMatic", "description": "Automated 120 regression flows cutting release sign-off time by 50%.", "tech": ["Playwright", "CI/CD"]}],
+      "projects": [
+        {"name": "E2E Test Harness", "description": "Reduced flaky CI failures by 35% with deterministic fixtures.", "tech": ["Playwright", "TypeScript"]},
+        {"name": "API Contract Suite", "description": "Validated 45 REST endpoints automatically on PRs.", "tech": ["Postman", "Git"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_18",
+    "resume_id": "resume_18",
+    "human_score": 6.5,
+    "notes": "Fresher with strong hackathon achievement, lacks internship & metrics in bullets",
+    "resume_data": {
+      "contact": {"name": "Meera Iyer", "email": "meera@gmail.com", "phone": "+919811223344", "github": "https://github.com/meera"},
+      "summary": "Software developer passionate about backend engineering and problem solving.",
+      "education": [{"degree": "B.Tech CS", "institution": "VJTI Mumbai"}],
+      "skills": ["Python", "Java", "C++", "SQL", "React", "Node.js", "FastAPI", "Git"],
+      "experience": [],
+      "projects": [
+        {"name": "Grading Engine", "description": "Built automated quiz grader with FastAPI backend.", "tech": ["Python", "FastAPI"]},
+        {"name": "Portal App", "description": "Developed UI dashboard for student submissions.", "tech": ["React"]}
+      ],
+      "achievements": ["Smart India Hackathon Finalist"]
+    }
+  },
+  {
+    "id": "ats_19",
+    "resume_id": "resume_19",
+    "human_score": 7.0,
+    "notes": "Systems intern experience with metrics, concise summary missing certifications",
+    "resume_data": {
+      "contact": {"name": "Nikhil Jadhav", "email": "nikhil@systems.io", "phone": "9860123456", "github": "https://github.com/nikhil"},
+      "summary": "Systems programmer interested in high-concurrency networking, Rust, and Linux internals.",
+      "education": [{"degree": "B.Tech CS", "institution": "NIT Nagpur"}],
+      "skills": ["Rust", "Go", "C++", "Linux", "Docker", "Networking", "PostgreSQL", "Git"],
+      "experience": [{"title": "Systems Intern", "company": "BrowserStack", "description": "Optimized proxy connection pool increasing throughput by 25%.", "tech": ["Go", "Linux"]}],
+      "projects": [
+        {"name": "Async TCP Proxy", "description": "Handled 5k concurrent sockets with Tokio runtime.", "tech": ["Rust"]},
+        {"name": "KV Store", "description": "Implemented log-structured storage engine in C++.", "tech": ["C++"]}
+      ],
+      "certifications": []
+    }
+  },
+  {
+    "id": "ats_20",
+    "resume_id": "resume_20",
+    "human_score": 4.5,
+    "notes": "Sparse resume without metrics, no links, 1 tiny project, missing summary",
+    "resume_data": {
+      "contact": {"name": "Siddharth Verma", "email": "sid@yahoo.in"},
+      "summary": "",
+      "education": [{"degree": "B.E. CE", "institution": "Zeal College"}],
+      "skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+      "experience": [],
+      "projects": [
+        {"name": "Todo App", "description": "Built a simple todo app using React hooks.", "tech": ["React"]}
+      ],
+      "certifications": []
+    }
+  }
+]

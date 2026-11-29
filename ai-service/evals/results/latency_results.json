@@ -1,0 +1,96 @@
+{
+  "mode": "real_fastapi_testclient_benchmark",
+  "note": "In-process ASGI benchmark over FastAPI router + Pydantic + service computation (excludes external network/LLM RTT).",
+  "endpoints": [
+    {
+      "endpoint": "GET /health",
+      "requests": 50,
+      "concurrency": 1,
+      "p50_ms": 3.54,
+      "p95_ms": 5.52,
+      "p99_ms": 6.42,
+      "mean_ms": 3.82,
+      "throughput_rps": 261.6,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "FN parse_resume(offline)",
+      "requests": 50,
+      "concurrency": 1,
+      "p50_ms": 369.44,
+      "p95_ms": 491.57,
+      "p99_ms": 656.43,
+      "mean_ms": 391.93,
+      "throughput_rps": 2.6,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "POST /analyze/resume",
+      "requests": 50,
+      "concurrency": 1,
+      "p50_ms": 4.61,
+      "p95_ms": 5.79,
+      "p99_ms": 6.25,
+      "mean_ms": 4.79,
+      "throughput_rps": 208.7,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "POST /analyze/skills",
+      "requests": 50,
+      "concurrency": 1,
+      "p50_ms": 4.81,
+      "p95_ms": 6.07,
+      "p99_ms": 6.45,
+      "mean_ms": 4.96,
+      "throughput_rps": 201.4,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "POST /gap/analyze",
+      "requests": 50,
+      "concurrency": 1,
+      "p50_ms": 9.03,
+      "p95_ms": 10.55,
+      "p99_ms": 11.1,
+      "mean_ms": 9.14,
+      "throughput_rps": 109.4,
+      "error_rate_pct": 0.0
+    }
+  ],
+  "concurrency_sweep": [
+    {
+      "endpoint": "POST /gap/analyze",
+      "requests": 40,
+      "concurrency": 5,
+      "p50_ms": 40.9,
+      "p95_ms": 50.19,
+      "p99_ms": 58.8,
+      "mean_ms": 41.85,
+      "throughput_rps": 116.3,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "POST /gap/analyze",
+      "requests": 80,
+      "concurrency": 10,
+      "p50_ms": 74.17,
+      "p95_ms": 92.5,
+      "p99_ms": 98.89,
+      "mean_ms": 74.64,
+      "throughput_rps": 130.4,
+      "error_rate_pct": 0.0
+    },
+    {
+      "endpoint": "POST /gap/analyze",
+      "requests": 160,
+      "concurrency": 20,
+      "p50_ms": 153.11,
+      "p95_ms": 197.41,
+      "p99_ms": 204.65,
+      "mean_ms": 151.09,
+      "throughput_rps": 127.7,
+      "error_rate_pct": 0.0
+    }
+  ]
+}

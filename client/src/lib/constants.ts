@@ -46,6 +46,7 @@ export const ROUTES = {
 
   MENTOR_DASHBOARD: '/mentor',
   ADMIN_DASHBOARD: '/admin',
+  EVALUATION: '/app/evaluation',
 } as const;
 
 /** Sidebar navigation items */

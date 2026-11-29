@@ -2,7 +2,7 @@ import { NavLink, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   LayoutDashboard, FileText, User, Target, BarChart2, Map,
-  Mic, Briefcase, MessageSquare, Settings, ChevronLeft, Zap, LogOut,
+  Mic, Briefcase, MessageSquare, Settings, ChevronLeft, Zap, LogOut, FlaskConical,
 } from 'lucide-react';
 import { ROUTES } from '@/lib/constants';
 import { useAuthStore } from '@/stores/authStore';
@@ -87,6 +87,30 @@ export default function Sidebar({ collapsed, onToggle }: SidebarProps) {
             </AnimatePresence>
           </NavLink>
         ))}
+        {(user?.role === 'admin' || user?.role === 'mentor') && (
+          <NavLink
+            to={ROUTES.EVALUATION}
+            className={({ isActive }) =>
+              [styles.navItem, isActive ? styles.active : ''].join(' ')
+            }
+            title={collapsed ? 'Evaluation' : undefined}
+          >
+            <FlaskConical size={20} strokeWidth={1.75} className={styles.navIcon} aria-hidden="true" />
+            <AnimatePresence>
+              {!collapsed && (
+                <motion.span
+                  className={styles.navLabel}
+                  initial={{ opacity: 0, x: -6 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -6 }}
+                  transition={{ duration: 0.15 }}
+                >
+                  Evaluation
+                </motion.span>
+              )}
+            </AnimatePresence>
+          </NavLink>
+        )}
       </nav>
 
       {/* Bottom — Settings + Logout + Collapse toggle */}

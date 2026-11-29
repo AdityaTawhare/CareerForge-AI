@@ -21,3 +21,10 @@ export const getWeakTopics = async (req, res, next) => {
   } catch (err) { next(err); }
 };
 
+export const getEvaluationReport = async (req, res, next) => {
+  try {
+    const data = await svc.getEvaluationReport();
+    res.json({ success: true, data });
+  } catch (err) { next(err); }
+};
+

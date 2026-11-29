@@ -1,0 +1,638 @@
+{
+  "mode": "real_code_execution",
+  "dataset_size": 30,
+  "total_dimension_pairs": 150,
+  "summary": {
+    "overall": {
+      "cohens_kappa": 0.0517,
+      "weighted_kappa": 0.3403,
+      "pearson_r": 0.6002,
+      "mae": 1.2267,
+      "interpretation": "slight",
+      "weighted_interpretation": "fair"
+    },
+    "human_inter_rater": {
+      "cohens_kappa": 0.4234,
+      "weighted_kappa": 0.7339,
+      "pearson_r": 0.9228,
+      "mae": 0.3733,
+      "interpretation": "moderate",
+      "weighted_interpretation": "substantial"
+    },
+    "per_dimension": {
+      "relevance": {
+        "cohens_kappa": 0.1329,
+        "weighted_kappa": 0.4406,
+        "pearson_r": 0.6932,
+        "mae": 1.0667,
+        "interpretation": "slight",
+        "weighted_interpretation": "moderate"
+      },
+      "depth": {
+        "cohens_kappa": -0.052,
+        "weighted_kappa": 0.2174,
+        "pearson_r": 0.7448,
+        "mae": 1.8,
+        "interpretation": "poor",
+        "weighted_interpretation": "fair"
+      },
+      "communication": {
+        "cohens_kappa": 0.0636,
+        "weighted_kappa": 0.2554,
+        "pearson_r": 0.471,
+        "mae": 1.3667,
+        "interpretation": "slight",
+        "weighted_interpretation": "fair"
+      },
+      "structure": {
+        "cohens_kappa": 0.0393,
+        "weighted_kappa": 0.2984,
+        "pearson_r": 0.5131,
+        "mae": 1.2333,
+        "interpretation": "slight",
+        "weighted_interpretation": "fair"
+      },
+      "confidence": {
+        "cohens_kappa": 0.0895,
+        "weighted_kappa": 0.469,
+        "pearson_r": 0.7943,
+        "mae": 0.6667,
+        "interpretation": "slight",
+        "weighted_interpretation": "moderate"
+      }
+    },
+    "scorer_mode": "deterministic_fallback_rubric (offline mode without external LLM calls)"
+  },
+  "per_sample": [
+    {
+      "id": "ans_01",
+      "round_type": "hr",
+      "question": "Tell me about yourself and why you want to join our company.",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 7,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_02",
+      "round_type": "technical",
+      "question": "Explain the difference between TCP and UDP.",
+      "deterministic_ai": {
+        "relevance": 10,
+        "depth": 7,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_03",
+      "round_type": "technical",
+      "question": "What is the time complexity of QuickSort and when does it pe",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 7,
+        "communication": 9,
+        "structure": 9,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 10,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_04",
+      "round_type": "technical",
+      "question": "What is REST API and what are its principles?",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 6,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 7,
+        "structure": 7,
+        "confidence": 7
+      }
+    },
+    {
+      "id": "ans_05",
+      "round_type": "project",
+      "question": "Describe a challenging project you worked on.",
+      "deterministic_ai": {
+        "relevance": 6,
+        "depth": 7,
+        "communication": 9,
+        "structure": 9,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_06",
+      "round_type": "technical",
+      "question": "What is DBMS normalization? Explain up to 3NF.",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 7,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_07",
+      "round_type": "technical",
+      "question": "What are design patterns? Name a few you have used.",
+      "deterministic_ai": {
+        "relevance": 7,
+        "depth": 5,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 7,
+        "communication": 8,
+        "structure": 7,
+        "confidence": 7
+      }
+    },
+    {
+      "id": "ans_08",
+      "round_type": "hr",
+      "question": "How would you handle a conflict with a team member?",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 9,
+        "structure": 9,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_09",
+      "round_type": "technical",
+      "question": "Explain virtual memory in operating systems.",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_10",
+      "round_type": "hr",
+      "question": "Where do you see yourself in 5 years?",
+      "deterministic_ai": {
+        "relevance": 6,
+        "depth": 3,
+        "communication": 6,
+        "structure": 4,
+        "confidence": 6
+      },
+      "human_avg": {
+        "relevance": 6,
+        "depth": 5,
+        "communication": 6,
+        "structure": 6,
+        "confidence": 6
+      }
+    },
+    {
+      "id": "ans_11",
+      "round_type": "technical",
+      "question": "What is a deadlock in OS and what are its four Coffman condi",
+      "deterministic_ai": {
+        "relevance": 10,
+        "depth": 8,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 9
+      },
+      "human_avg": {
+        "relevance": 10,
+        "depth": 9,
+        "communication": 9,
+        "structure": 9,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_12",
+      "round_type": "technical",
+      "question": "Explain the difference between a process and a thread.",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_13",
+      "round_type": "technical",
+      "question": "How does a Hash Table work and how are collisions resolved?",
+      "deterministic_ai": {
+        "relevance": 10,
+        "depth": 7,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_14",
+      "round_type": "technical",
+      "question": "What are ACID properties in databases?",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 5,
+        "communication": 4,
+        "structure": 4,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_15",
+      "round_type": "technical",
+      "question": "What is CAP Theorem in distributed systems?",
+      "deterministic_ai": {
+        "relevance": 6,
+        "depth": 3,
+        "communication": 4,
+        "structure": 5,
+        "confidence": 5
+      },
+      "human_avg": {
+        "relevance": 4,
+        "depth": 2,
+        "communication": 4,
+        "structure": 3,
+        "confidence": 4
+      }
+    },
+    {
+      "id": "ans_16",
+      "round_type": "technical",
+      "question": "Explain SOLID principles in Object-Oriented Design.",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 5,
+        "communication": 4,
+        "structure": 4,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_17",
+      "round_type": "technical",
+      "question": "Compare SQL and NoSQL databases. When do you choose each?",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 6,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_18",
+      "round_type": "hr",
+      "question": "Describe a situation where you failed and what you learned.",
+      "deterministic_ai": {
+        "relevance": 2,
+        "depth": 6,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_19",
+      "round_type": "project",
+      "question": "How did you secure authentication in your web application?",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 5,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 9
+      }
+    },
+    {
+      "id": "ans_20",
+      "round_type": "technical",
+      "question": "What happens when you type a URL in your browser and press E",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 6,
+        "communication": 9,
+        "structure": 10,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_21",
+      "round_type": "technical",
+      "question": "What is Dynamic Programming and when should you use it?",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_22",
+      "round_type": "technical",
+      "question": "Explain database indexing and its trade-offs.",
+      "deterministic_ai": {
+        "relevance": 4,
+        "depth": 3,
+        "communication": 6,
+        "structure": 4,
+        "confidence": 4
+      },
+      "human_avg": {
+        "relevance": 5,
+        "depth": 4,
+        "communication": 5,
+        "structure": 4,
+        "confidence": 5
+      }
+    },
+    {
+      "id": "ans_23",
+      "round_type": "hr",
+      "question": "Tell me about a time you had to learn a new technology quick",
+      "deterministic_ai": {
+        "relevance": 4,
+        "depth": 5,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_24",
+      "round_type": "project",
+      "question": "How would you scale your project to handle 10x more traffic?",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 6,
+        "communication": 4,
+        "structure": 4,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_25",
+      "round_type": "technical",
+      "question": "What is the difference between BFS and DFS?",
+      "deterministic_ai": {
+        "relevance": 10,
+        "depth": 6,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 8
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_26",
+      "round_type": "technical",
+      "question": "Explain Cosine Similarity and why it is used in NLP embeddin",
+      "deterministic_ai": {
+        "relevance": 6,
+        "depth": 5,
+        "communication": 9,
+        "structure": 7,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_27",
+      "round_type": "hr",
+      "question": "Why should we hire you over other candidates?",
+      "deterministic_ai": {
+        "relevance": 2,
+        "depth": 3,
+        "communication": 6,
+        "structure": 4,
+        "confidence": 4
+      },
+      "human_avg": {
+        "relevance": 4,
+        "depth": 2,
+        "communication": 4,
+        "structure": 3,
+        "confidence": 4
+      }
+    },
+    {
+      "id": "ans_28",
+      "round_type": "technical",
+      "question": "What is CORS and why do browsers enforce it?",
+      "deterministic_ai": {
+        "relevance": 9,
+        "depth": 6,
+        "communication": 9,
+        "structure": 8,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_29",
+      "round_type": "project",
+      "question": "What testing strategies did you follow in your final-year pr",
+      "deterministic_ai": {
+        "relevance": 7,
+        "depth": 5,
+        "communication": 4,
+        "structure": 4,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 8,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    },
+    {
+      "id": "ans_30",
+      "round_type": "technical",
+      "question": "Explain the difference between synchronous and asynchronous ",
+      "deterministic_ai": {
+        "relevance": 8,
+        "depth": 6,
+        "communication": 9,
+        "structure": 9,
+        "confidence": 7
+      },
+      "human_avg": {
+        "relevance": 9,
+        "depth": 8,
+        "communication": 8,
+        "structure": 8,
+        "confidence": 8
+      }
+    }
+  ]
+}

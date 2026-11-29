@@ -1,0 +1,332 @@
+[
+  {
+    "id": "ans_01",
+    "round_type": "hr",
+    "question": "Tell me about yourself and why you want to join our company.",
+    "expected_keywords": ["experience", "projects", "skills", "react", "node", "improved", "internship"],
+    "answer": "I am a final year B.Tech student from PICT Pune with 8.5 GPA.\nI have strong skills in React and Node.js, built 3 full-stack projects, and completed a 3-month internship at TCS where I improved API response times by 40%.\nI want to join your company because of the technical challenges and engineering growth opportunities.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 7, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 7, "communication": 7, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_02",
+    "round_type": "technical",
+    "question": "Explain the difference between TCP and UDP.",
+    "expected_keywords": ["connection", "handshake", "reliable", "ordering", "connectionless", "faster", "http", "streaming", "dns"],
+    "answer": "TCP is connection-oriented and establishes a three-way handshake before data transfer.\nIt guarantees reliable delivery, ordering, and error checking.\nUDP is connectionless and faster, with no delivery guarantee.\nTCP is used for HTTP, FTP, and email, while UDP is used for video streaming, DNS, and real-time gaming where low latency matters.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 8, "structure": 9, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_03",
+    "round_type": "technical",
+    "question": "What is the time complexity of QuickSort and when does it perform worst?",
+    "expected_keywords": ["n log n", "n^2", "pivot", "sorted", "random", "partition", "complexity"],
+    "answer": "QuickSort has average case O(n log n) and worst case O(n^2).\nThe worst case occurs when the pivot is consistently the smallest or largest element, such as an already sorted array when picking the first element.\nWe can mitigate this using random pivot selection or median-of-three partitioning.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 9, "communication": 8, "structure": 8, "confidence": 9},
+      "rater_2": {"relevance": 10, "depth": 8, "communication": 9, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_04",
+    "round_type": "technical",
+    "question": "What is REST API and what are its principles?",
+    "expected_keywords": ["http", "stateless", "resources", "get", "post", "put", "delete", "url", "uniform"],
+    "answer": "REST is an architectural style for web services.\nIt uses standard HTTP methods: GET for reading, POST for creating, PUT for updating, and DELETE for removing.\nIt is stateless so each request carries all needed context, and resources are identified by URLs.",
+    "human_scores": {
+      "rater_1": {"relevance": 7, "depth": 6, "communication": 7, "structure": 7, "confidence": 7},
+      "rater_2": {"relevance": 8, "depth": 6, "communication": 7, "structure": 7, "confidence": 7}
+    }
+  },
+  {
+    "id": "ans_05",
+    "round_type": "project",
+    "question": "Describe a challenging project you worked on.",
+    "expected_keywords": ["challenge", "architecture", "redis", "locking", "queue", "reduced", "metrics", "solution"],
+    "answer": "I built an e-commerce platform using the MERN stack.\nThe main challenge was handling concurrent inventory updates when multiple users checked out the same item simultaneously.\nI implemented Redis caching, optimistic locking in MongoDB, and an async order queue.\nAs a result, checkout race failures dropped by 60%.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 9, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_06",
+    "round_type": "technical",
+    "question": "What is DBMS normalization? Explain up to 3NF.",
+    "expected_keywords": ["redundancy", "1nf", "atomic", "2nf", "partial", "3nf", "transitive", "dependency", "key"],
+    "answer": "Normalization reduces data redundancy and anomalies.\n1NF enforces atomic column values with no repeating groups.\n2NF removes partial dependencies on composite primary keys.\n3NF eliminates transitive dependencies — for instance, keeping department HOD in a separate department table rather than duplicating it per student.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 9, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_07",
+    "round_type": "technical",
+    "question": "What are design patterns? Name a few you have used.",
+    "expected_keywords": ["singleton", "observer", "factory", "reusable", "mvc", "strategy", "object"],
+    "answer": "Design patterns are proven reusable solutions to common software design problems.\nI have applied Singleton for database connection pooling, Observer for event listeners in a chat server, and Factory for building notification handlers.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 7, "communication": 7, "structure": 7, "confidence": 7},
+      "rater_2": {"relevance": 7, "depth": 7, "communication": 8, "structure": 7, "confidence": 7}
+    }
+  },
+  {
+    "id": "ans_08",
+    "round_type": "hr",
+    "question": "How would you handle a conflict with a team member?",
+    "expected_keywords": ["perspective", "communication", "listen", "pros", "cons", "resolve", "team"],
+    "answer": "First, I listen to their perspective in a private conversation while focusing on the technical problem rather than ego.\nDuring my internship, a teammate and I disagreed on API schema nesting.\nWe listed pros and cons for performance and maintainability, tested both, and agreed on the cleaner design.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 7, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 8, "communication": 9, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_09",
+    "round_type": "technical",
+    "question": "Explain virtual memory in operating systems.",
+    "expected_keywords": ["page", "ram", "disk", "address", "fault", "lru", "mapping", "memory"],
+    "answer": "Virtual memory decouples logical program addresses from physical RAM so processes can exceed installed memory.\nThe OS and MMU use page tables for address translation.\nWhen a required page is absent in RAM, a page fault loads it from swap space using replacement policies like LRU or Clock.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 9, "communication": 8, "structure": 8, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_10",
+    "round_type": "hr",
+    "question": "Where do you see yourself in 5 years?",
+    "expected_keywords": ["senior", "distributed", "mentor", "impact", "leadership", "growth"],
+    "answer": "In five years I want to be a senior engineer leading distributed backend services and mentoring junior developers.",
+    "human_scores": {
+      "rater_1": {"relevance": 6, "depth": 5, "communication": 6, "structure": 5, "confidence": 6},
+      "rater_2": {"relevance": 7, "depth": 5, "communication": 6, "structure": 6, "confidence": 6}
+    }
+  },
+  {
+    "id": "ans_11",
+    "round_type": "technical",
+    "question": "What is a deadlock in OS and what are its four Coffman conditions?",
+    "expected_keywords": ["mutual exclusion", "hold and wait", "no preemption", "circular wait", "resource", "lock"],
+    "answer": "Deadlock is a blocked state where two or more threads wait forever for resources held by each other.\nThe four necessary conditions are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.\nBreaking any one — such as enforcing strict global lock ordering to break Circular Wait — prevents deadlocks.",
+    "human_scores": {
+      "rater_1": {"relevance": 10, "depth": 9, "communication": 9, "structure": 9, "confidence": 9},
+      "rater_2": {"relevance": 9, "depth": 9, "communication": 9, "structure": 9, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_12",
+    "round_type": "technical",
+    "question": "Explain the difference between a process and a thread.",
+    "expected_keywords": ["memory", "address space", "lightweight", "shared", "context switch", "ipc"],
+    "answer": "A process is an independent execution unit with its own isolated virtual address space.\nA thread is a lightweight execution unit within a process that shares heap memory and file descriptors with sibling threads, enabling faster context switches but requiring synchronization.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_13",
+    "round_type": "technical",
+    "question": "How does a Hash Table work and how are collisions resolved?",
+    "expected_keywords": ["hash function", "o(1)", "chaining", "probing", "collision", "bucket", "load factor"],
+    "answer": "A hash table maps keys to array indices using a hash function for average O(1) lookup.\nCollisions occur when distinct keys map to the same bucket and are resolved via Separate Chaining using linked lists/trees or Open Addressing like linear probing.\nRehashing keeps the load factor bounded.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 9, "communication": 8, "structure": 9, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_14",
+    "round_type": "technical",
+    "question": "What are ACID properties in databases?",
+    "expected_keywords": ["atomicity", "consistency", "isolation", "durability", "transaction", "rollback"],
+    "answer": "ACID guarantees reliable database transactions: Atomicity ensures all-or-nothing execution; Consistency preserves schema invariants; Isolation prevents concurrent transaction interference; Durability guarantees committed writes survive crashes via write-ahead logs.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 9, "communication": 8, "structure": 8, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_15",
+    "round_type": "technical",
+    "question": "What is CAP Theorem in distributed systems?",
+    "expected_keywords": ["consistency", "availability", "partition tolerance", "network", "cp", "ap"],
+    "answer": "It means consistency and availability. When network fails you pick one.",
+    "human_scores": {
+      "rater_1": {"relevance": 4, "depth": 2, "communication": 4, "structure": 3, "confidence": 4},
+      "rater_2": {"relevance": 4, "depth": 3, "communication": 4, "structure": 3, "confidence": 3}
+    }
+  },
+  {
+    "id": "ans_16",
+    "round_type": "technical",
+    "question": "Explain SOLID principles in Object-Oriented Design.",
+    "expected_keywords": ["single responsibility", "open closed", "liskov", "interface segregation", "dependency inversion"],
+    "answer": "SOLID stands for Single Responsibility (one reason to change), Open-Closed (open for extension, closed for modification), Liskov Substitution (subtypes preserve parent contracts), Interface Segregation (small focused interfaces), and Dependency Inversion (depend on abstractions).",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 9},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_17",
+    "round_type": "technical",
+    "question": "Compare SQL and NoSQL databases. When do you choose each?",
+    "expected_keywords": ["relational", "schema", "acid", "horizontal", "document", "joins", "scaling"],
+    "answer": "SQL databases use fixed schemas, support complex joins, and provide strong ACID transactions — ideal for banking and relational integrity.\nNoSQL stores like MongoDB offer flexible schemas and horizontal sharding — useful for hierarchical documents, event streams, and rapid iteration.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_18",
+    "round_type": "hr",
+    "question": "Describe a situation where you failed and what you learned.",
+    "expected_keywords": ["situation", "mistake", "learned", "testing", "outcome", "process", "improved"],
+    "answer": "In my sophomore hackathon, I pushed code to main without integration tests an hour before judging, breaking our login screen.\nAfter losing precious demo time fixing it, I adopted strict branch protection, local smoke tests, and CI checks for every subsequent team project.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 7, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_19",
+    "round_type": "project",
+    "question": "How did you secure authentication in your web application?",
+    "expected_keywords": ["jwt", "bcrypt", "httponly", "cookie", "refresh", "rbac", "cors", "validation"],
+    "answer": "We hashed passwords using bcrypt with 10 salt rounds and issued short-lived JWT access tokens stored in httpOnly cookies alongside refresh token rotation.\nWe also applied Zod validation, Helmet security headers, and role-based middleware on admin endpoints.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 9, "communication": 8, "structure": 8, "confidence": 9},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_20",
+    "round_type": "technical",
+    "question": "What happens when you type a URL in your browser and press Enter?",
+    "expected_keywords": ["dns", "tcp", "tls", "http", "server", "html", "dom", "render"],
+    "answer": "First the browser checks DNS cache or queries DNS to get the server IP.\nThen it does a TCP three-way handshake and TLS handshake for HTTPS.\nNext it sends an HTTP GET request, receives HTML/CSS/JS, parses the DOM and CSSOM, and paints the page.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 9, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_21",
+    "round_type": "technical",
+    "question": "What is Dynamic Programming and when should you use it?",
+    "expected_keywords": ["overlapping subproblems", "optimal substructure", "memoization", "tabulation", "state"],
+    "answer": "Dynamic Programming optimizes recursive problems having overlapping subproblems and optimal substructure.\nInstead of recomputing states, we cache results via top-down memoization or build bottom-up tables — like in knapsack or Fibonacci.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 8, "communication": 8, "structure": 7, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_22",
+    "round_type": "technical",
+    "question": "Explain database indexing and its trade-offs.",
+    "expected_keywords": ["b-tree", "lookup", "read", "write", "overhead", "space", "cardinality"],
+    "answer": "Indexes use B-Tree structures so queries avoid full table scans.",
+    "human_scores": {
+      "rater_1": {"relevance": 5, "depth": 3, "communication": 5, "structure": 4, "confidence": 5},
+      "rater_2": {"relevance": 5, "depth": 4, "communication": 5, "structure": 4, "confidence": 5}
+    }
+  },
+  {
+    "id": "ans_23",
+    "round_type": "hr",
+    "question": "Tell me about a time you had to learn a new technology quickly.",
+    "expected_keywords": ["deadline", "documentation", "prototype", "result", "learned", "delivered"],
+    "answer": "During an internship sprint we needed FastAPI for a microservice inside 5 days while I only knew Flask.\nI studied Pydantic validation docs, built a small benchmark prototype, and shipped the production endpoint on schedule with clean unit tests.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 7, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_24",
+    "round_type": "project",
+    "question": "How would you scale your project to handle 10x more traffic?",
+    "expected_keywords": ["load balancer", "cache", "redis", "stateless", "read replica", "queue", "cdn"],
+    "answer": "I would add Nginx load balancing across stateless Node instances, cache hot reads in Redis, move heavy AI evaluations to async worker queues, serve static assets via CDN, and add MongoDB read replicas.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 9, "communication": 8, "structure": 8, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_25",
+    "round_type": "technical",
+    "question": "What is the difference between BFS and DFS?",
+    "expected_keywords": ["queue", "stack", "shortest path", "level", "recursion", "memory", "graph"],
+    "answer": "BFS traverses level by level using a queue and guarantees the shortest path in unweighted graphs.\nDFS goes deep along a branch using a stack or recursion, often using less memory for deep narrow trees and aiding cycle detection and topological sort.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 8, "structure": 9, "confidence": 9}
+    }
+  },
+  {
+    "id": "ans_26",
+    "round_type": "technical",
+    "question": "Explain Cosine Similarity and why it is used in NLP embeddings.",
+    "expected_keywords": ["angle", "dot product", "magnitude", "normalized", "semantic", "length"],
+    "answer": "Cosine similarity measures the cosine of the angle between two embedding vectors regardless of vector magnitude.\nIn NLP this prevents longer documents from dominating solely due to word count, focusing on semantic orientation.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 8, "communication": 8, "structure": 7, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_27",
+    "round_type": "hr",
+    "question": "Why should we hire you over other candidates?",
+    "expected_keywords": ["full-stack", "ownership", "production", "metrics", "adaptable", "team"],
+    "answer": "Because I work hard and I am a fast learner.",
+    "human_scores": {
+      "rater_1": {"relevance": 3, "depth": 2, "communication": 4, "structure": 3, "confidence": 4},
+      "rater_2": {"relevance": 4, "depth": 2, "communication": 3, "structure": 3, "confidence": 4}
+    }
+  },
+  {
+    "id": "ans_28",
+    "round_type": "technical",
+    "question": "What is CORS and why do browsers enforce it?",
+    "expected_keywords": ["cross-origin", "same-origin policy", "headers", "preflight", "options", "security"],
+    "answer": "CORS stands for Cross-Origin Resource Sharing.\nBrowsers enforce the Same-Origin Policy to stop malicious scripts from calling third-party APIs with a user's cookies.\nServers explicitly opt in via Access-Control-Allow-Origin headers and preflight OPTIONS responses.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_29",
+    "round_type": "project",
+    "question": "What testing strategies did you follow in your final-year project?",
+    "expected_keywords": ["unit", "integration", "vitest", "jest", "playwright", "mock", "ci"],
+    "answer": "We wrote unit tests for React components with Vitest, backend API and middleware tests with Jest, Pytest suites for the Python AI parsers, and Playwright smoke specs for critical auth journeys.",
+    "human_scores": {
+      "rater_1": {"relevance": 8, "depth": 7, "communication": 8, "structure": 7, "confidence": 8},
+      "rater_2": {"relevance": 8, "depth": 8, "communication": 8, "structure": 8, "confidence": 8}
+    }
+  },
+  {
+    "id": "ans_30",
+    "round_type": "technical",
+    "question": "Explain the difference between synchronous and asynchronous programming in Node.js.",
+    "expected_keywords": ["event loop", "non-blocking", "async", "await", "promise", "single thread", "io"],
+    "answer": "Node.js runs JavaScript on a single main thread.\nSynchronous calls block the event loop until finished, whereas asynchronous I/O offloads operations to libuv and resumes via callbacks, Promises, or async/await without stalling concurrent requests.",
+    "human_scores": {
+      "rater_1": {"relevance": 9, "depth": 8, "communication": 8, "structure": 8, "confidence": 8},
+      "rater_2": {"relevance": 9, "depth": 8, "communication": 9, "structure": 8, "confidence": 9}
+    }
+  }
+]

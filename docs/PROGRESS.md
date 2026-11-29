@@ -1,19 +1,39 @@
 # CareerForge AI — Progress Log
 
-> **Last updated:** 2026-11-09
+> **Last updated:** 2026-11-29
 
 ---
 
 ## Current Status
 
-- **Last completed phase:** Phase 18 — Quality: Testing, Security, Performance, Accessibility, Privacy ✅
-- **Completed phases:** Phase 1 through Phase 18 ✅
-- **Current task:** Phase 18 complete — awaiting user confirmation to start Phase 19
-- **Next step:** Phase 19 — Evaluation & Research Evidence
+- **Last completed phase:** Phase 19 — Evaluation & Research Evidence ✅
+- **Completed phases:** Phase 1 through Phase 19 ✅
+- **Current task:** Phase 19 complete — ready to start Phase 20
+- **Next step:** Phase 20 — Deployment, Demo & Documentation
 
 ---
 
 ## Session Log
+
+### Session 19 — 2026-11-29
+**Phase 19 — Evaluation & Research Evidence**
+- **7 Reproducible AI-Service Evaluation Pipelines (`ai-service/evals/`):**
+  - `eval_parser.py` (n=30 labeled resumes, `use_llm_fallback=False`): Name 96.7% (29/30), Email/Phone/CGPA 100% (30/30), Sections F1=1.000, Skills F1=0.692 (P=0.566, R=0.905), Overall Exact=98.9%, Mean Latency=799.5 ms
+  - `eval_jd.py` (n=20 labeled JDs via `TAXONOMY_MAP` + `SKILL_ALIASES`): All Skills F1=0.920, Must-Have F1=0.911, Nice-to-Have F1=0.917
+  - `eval_ats.py` (n=20 rated resumes via `analyze_resume_ats`): Pearson $r=0.9640$, Spearman $\rho=0.9602$, MAE=8.50 pts, RMSE=9.63 pts (+7.30 pt upward bias vs human mean)
+  - `eval_scoring.py` (n=30 answers × 5 dims = 150 pairs, deterministic fallback rubric): Unweighted $\kappa=0.0517$ (slight), Linear Weighted $\kappa=0.3403$ (fair), $r=0.6002$, MAE=1.23/10; Human Inter-Rater Baseline $\kappa=0.4234$, Weighted $\kappa=0.7339$
+  - `eval_ablation.py` (n=20 pairs, local `all-MiniLM-L6-v2`): MAE dropped from 38.85 (`rules_exact`, Acc@10 15%) $\to$ 8.80 (`rules_aliases`, Acc@10 75%) $\to$ 8.47 (`full_hybrid`, Acc@10 85%); `sbert_only` MAE=10.20 (Acc@10 60%)
+  - `eval_user_study.py` (pilot benchmark n=20 SUS + n=12 roadmap ratings): Mean SUS=78.62/100 (Median=77.5, SD=9.3, Grade B Good), Roadmap Usefulness=4.23/5 (Relevance 4.42, Resource Quality 4.33)
+  - `eval_latency.py` & `scripts/load_test_k6.js` (FastAPI ASGI TestClient + k6 script): `/health` p50=3.54 ms, `/gap/analyze` p50=9.03 ms ($c=1$) and 153.11 ms ($c=20$) with 0.0% error rate
+- **Artifacts & Charts (`ai-service/evals/scripts/generate_report.py`):**
+  - Fixed `CLIENT_DATA` sync path to write directly to `client/src/data/evaluationReport.json` alongside `ai-service/evals/results/combined_report.json`
+  - Generated 4 SVG charts in `ai-service/evals/results/charts/`: `parser_metrics.svg`, `ablation_mae.svg`, `ats_scatter.svg`, `scoring_kappa.svg`
+- **Backend & Frontend Integration:**
+  - `server/src/modules/mentor/adminService.js`, `adminController.js`, `adminRoutes.js`: `GET /api/admin/evaluation` endpoint serving `combined_report.json` to admin/mentor roles
+  - `client/src/pages/evaluation/EvaluationDashboard.tsx` & `Evaluation.module.css`: 7-tab interactive evaluation dashboard with live server refresh & inline ATS scatter visualization, wired at `/app/evaluation` (`router.tsx`, `constants.ts`, role-gated `Sidebar.tsx` link, `CommandPalette.tsx`)
+- **Documentation & Verification:**
+  - `docs/EVALUATION.md` and `docs/LIMITATIONS.md` written with full empirical tables and honest scope/failure notes
+  - `ai-service/tests/test_phase19.py`: 12/12 passed; `client/src/test/phase19.test.tsx`: 3/3 passed (18/18 total Vitest tests passed); TypeScript `tsc -b` + Vite production build verified
 
 ### Session 18 — 2026-11-09
 **Phase 18 — Quality: Testing, Security, Performance, Accessibility, Privacy**

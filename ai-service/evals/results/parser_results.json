@@ -1,0 +1,1500 @@
+{
+  "mode": "real_code_execution",
+  "dataset_size": 30,
+  "summary": {
+    "name": {
+      "accuracy": 0.9667,
+      "correct": 29,
+      "total": 30
+    },
+    "email": {
+      "accuracy": 1.0,
+      "correct": 30,
+      "total": 30
+    },
+    "phone": {
+      "accuracy": 1.0,
+      "correct": 30,
+      "total": 30
+    },
+    "cgpa": {
+      "accuracy": 1.0,
+      "correct": 30,
+      "total": 30
+    },
+    "skills": {
+      "precision": 0.5664,
+      "recall": 0.9045,
+      "f1": 0.6922
+    },
+    "sections": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "is_resume_detection_rate": 1.0,
+    "overall_exact_accuracy": 0.9889,
+    "overall_f1": 0.8461,
+    "avg_latency_ms": 799.521,
+    "llm_fallback_used": false,
+    "notes": "Evaluated deterministic regex/heuristic stage (use_llm_fallback=False). Structured arrays (education, experience, projects) depend on LLM fallback in production."
+  },
+  "confusion_cases": [
+    {
+      "id": "resume_01",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['chat application', 'commerce platform', 'experience', 'express', 'projects', 'socket.io', 'software engineering intern', 'tcs (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_02",
+      "format": "clean_single_column",
+      "reasons": [
+        "missed skills: ['r']",
+        "extra false-positive skills: ['data science intern at infosys (6 months)', 'experience', 'learn', 'nltk', 'projects', 'sales forecasting model', 'scikit', 'sentiment analysis dashboard', 'streamlit']"
+      ]
+    },
+    {
+      "id": "resume_03",
+      "format": "bullet_skills",
+      "reasons": [
+        "extra false-positive skills: ['full stack developer intern', 'kubernetes)', 'microservices demo (java', 'persistent systems (4 months)', 'postgresql)', 'projects', 'task management app (react', 'work history']"
+      ]
+    },
+    {
+      "id": "resume_04",
+      "format": "academic_cv",
+      "reasons": [
+        "extra false-positive skills: ['ai intern', 'experience', 'fastapi)', 'google (3 months)', 'huggingface', 'microsoft (2 months)', 'ml research intern', 'object detection pipeline (pytorch', 'opencv)', 'projects', 'text summarization system (transformers', 'yolo']"
+      ]
+    },
+    {
+      "id": "resume_05",
+      "format": "fresher_no_experience",
+      "reasons": [
+        "missed skills: ['ansible', 'aws', 'bash', 'ci/cd', 'docker', 'jenkins', 'kubernetes', 'linux', 'python', 'terraform']"
+      ]
+    },
+    {
+      "id": "resume_06",
+      "format": "pipe_separated_skills",
+      "reasons": [
+        "extra false-positive skills: ['android developer intern', 'expense tracker', 'experience', 'flipkart (3 months)', 'food delivery app', 'portfolio', 'room']"
+      ]
+    },
+    {
+      "id": "resume_07",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['aes', 'experience', 'projects', 'quick heal (3 months)', 'rsa', 'scapy', 'secure chat app', 'security analyst intern', 'vulnerability scanner']"
+      ]
+    },
+    {
+      "id": "resume_08",
+      "format": "portfolio_url_header",
+      "reasons": [
+        "extra false-positive skills: ['design system library', 'developer portfolio', 'frontend intern at swiggy (4 months)', 'internship', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_09",
+      "format": "clean_single_column",
+      "reasons": [
+        "missed skills: ['arduino', 'c', 'c++', 'i2c', 'mqtt', 'python', 'raspberry pi', 'rtos', 'spi']"
+      ]
+    },
+    {
+      "id": "resume_10",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['backend intern', 'banking microservices', 'experience', 'phonepe (5 months)', 'projects', 'url shortener']"
+      ]
+    },
+    {
+      "id": "resume_11",
+      "format": "missing_phone_edge_case",
+      "reasons": [
+        "extra false-positive skills: ['placement portal clone', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_12",
+      "format": "grouped_skills_colon",
+      "reasons": [
+        "extra false-positive skills: ['achievements', 'automated grading engine', 'experience', 'postgresql', 'projects', 'sde intern at barclays (2 months)', 'smart india hackathon 2025 finalist']"
+      ]
+    },
+    {
+      "id": "resume_13",
+      "format": "uppercase_name_edge_case",
+      "reasons": [
+        "extra false-positive skills: ['pathfinding visualizer', 'projects', 'react', 'typescript']"
+      ]
+    },
+    {
+      "id": "resume_14",
+      "format": "title_prefix_noise",
+      "reasons": [
+        "name mismatch (got '', expected 'kavita shinde')",
+        "extra false-positive skills: ['aws certified cloud practitioner', 'certifications', 'library management system', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_15",
+      "format": "clean_single_column",
+      "reasons": [
+        "missed skills: ['go']",
+        "extra false-positive skills: ['backend intern at juspay (6 months)', 'distributed rate limiter', 'experience', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_16",
+      "format": "multiname_edge_case",
+      "reasons": [
+        "extra false-positive skills: ['careerforge ai', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_17",
+      "format": "compact_fresher",
+      "reasons": [
+        "missed skills: ['scikit-learn']",
+        "extra false-positive skills: ['learn', 'nlp', 'projects', 'resume screening engine', 'scikit']"
+      ]
+    },
+    {
+      "id": "resume_18",
+      "format": "compact_fresher",
+      "reasons": [
+        "extra false-positive skills: ['hospital appointment portal', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_19",
+      "format": "compact_fresher",
+      "reasons": [
+        "extra false-positive skills: ['campus event tracker', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_20",
+      "format": "minimal_sparse_resume",
+      "reasons": [
+        "missed skills: ['c']",
+        "extra false-positive skills: ['projects', 'student marks database']"
+      ]
+    },
+    {
+      "id": "resume_21",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['backend intern at razorpay (3 months)', 'experience', 'invoice reconciliation engine', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_22",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['experience', 'faiss', 'genai intern at sap labs (4 months)', 'projects', 'rag document assistant']"
+      ]
+    },
+    {
+      "id": "resume_23",
+      "format": "pipe_header_trap",
+      "reasons": [
+        "extra false-positive skills: ['experience', 'frontend intern', 'live order dashboard', 'projects', 'zomato (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_24",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['accenture (4 months)', 'cloud intern', 'experience', 'multi', 'projects', 'region terraform cluster']"
+      ]
+    },
+    {
+      "id": "resume_25",
+      "format": "clean_single_column",
+      "reasons": [
+        "extra false-positive skills: ['e2e test harness', 'experience', 'projects', 'pubmatic (6 months)', 'qa automation intern', 'typescript']"
+      ]
+    },
+    {
+      "id": "resume_26",
+      "format": "two_column_flattened_noise",
+      "reasons": [
+        "extra false-positive skills: ['2026', 'b+ trees', 'b.tech cs', 'cgpa: 8.6', 'education', 'mini sql engine', 'projects', 'walchand college sangli']"
+      ]
+    },
+    {
+      "id": "resume_27",
+      "format": "clean_single_column",
+      "reasons": [
+        "missed skills: ['scikit-learn']",
+        "extra false-positive skills: ['data analyst intern', 'experience', 'healthcare readmission analysis', 'learn', 'projects', 'scikit', 'zs associates (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_28",
+      "format": "clean_single_column",
+      "reasons": [
+        "missed skills: ['go']",
+        "extra false-positive skills: ['async tcp proxy', 'browserstack (4 months)', 'experience', 'projects', 'systems intern', 'tokio']"
+      ]
+    },
+    {
+      "id": "resume_29",
+      "format": "categorized_skills_noise",
+      "reasons": [
+        "extra false-positive skills: ['certifications', 'end developer certificate', 'meta front', 'projects', 'real estate marketplace']"
+      ]
+    },
+    {
+      "id": "resume_30",
+      "format": "non_tech_minimal",
+      "reasons": [
+        "extra false-positive skills: ['numpy', 'projects', 'thermal simulation script']"
+      ]
+    }
+  ],
+  "per_sample": [
+    {
+      "id": "resume_01",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 13120.237,
+      "name": {
+        "match": true,
+        "gt": "rahul sharma",
+        "predicted": "rahul sharma"
+      },
+      "email": {
+        "match": true,
+        "gt": "rahul.sharma@gmail.com",
+        "predicted": "rahul.sharma@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9876543210",
+        "predicted": "9876543210"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.5,
+        "predicted": 8.5
+      },
+      "skills": {
+        "precision": 0.5556,
+        "recall": 1.0,
+        "f1": 0.7143,
+        "gt_count": 10,
+        "predicted_count": 18
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['chat application', 'commerce platform', 'experience', 'express', 'projects', 'socket.io', 'software engineering intern', 'tcs (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_02",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 401.225,
+      "name": {
+        "match": true,
+        "gt": "priya patel",
+        "predicted": "priya patel"
+      },
+      "email": {
+        "match": true,
+        "gt": "priya.patel@outlook.com",
+        "predicted": "priya.patel@outlook.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9123456780",
+        "predicted": "9123456780"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 9.1,
+        "predicted": 9.1
+      },
+      "skills": {
+        "precision": 0.4706,
+        "recall": 0.8889,
+        "f1": 0.6154,
+        "gt_count": 9,
+        "predicted_count": 17
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['r']",
+        "extra false-positive skills: ['data science intern at infosys (6 months)', 'experience', 'learn', 'nltk', 'projects', 'sales forecasting model', 'scikit', 'sentiment analysis dashboard', 'streamlit']"
+      ]
+    },
+    {
+      "id": "resume_03",
+      "format": "bullet_skills",
+      "is_resume_detected": true,
+      "latency_ms": 322.8,
+      "name": {
+        "match": true,
+        "gt": "amit deshmukh",
+        "predicted": "amit deshmukh"
+      },
+      "email": {
+        "match": true,
+        "gt": "amit.d@gmail.com",
+        "predicted": "amit.d@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "8765432109",
+        "predicted": "8765432109"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.8,
+        "predicted": 8.8
+      },
+      "skills": {
+        "precision": 0.5556,
+        "recall": 1.0,
+        "f1": 0.7143,
+        "gt_count": 10,
+        "predicted_count": 18
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['full stack developer intern', 'kubernetes)', 'microservices demo (java', 'persistent systems (4 months)', 'postgresql)', 'projects', 'task management app (react', 'work history']"
+      ]
+    },
+    {
+      "id": "resume_04",
+      "format": "academic_cv",
+      "is_resume_detected": true,
+      "latency_ms": 332.423,
+      "name": {
+        "match": true,
+        "gt": "sneha kulkarni",
+        "predicted": "sneha kulkarni"
+      },
+      "email": {
+        "match": true,
+        "gt": "sneha.k@email.com",
+        "predicted": "sneha.k@email.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "7654321098",
+        "predicted": "7654321098"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 9.3,
+        "predicted": 9.3
+      },
+      "skills": {
+        "precision": 0.4286,
+        "recall": 1.0,
+        "f1": 0.6,
+        "gt_count": 9,
+        "predicted_count": 21
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['ai intern', 'experience', 'fastapi)', 'google (3 months)', 'huggingface', 'microsoft (2 months)', 'ml research intern', 'object detection pipeline (pytorch', 'opencv)', 'projects', 'text summarization system (transformers', 'yolo']"
+      ]
+    },
+    {
+      "id": "resume_05",
+      "format": "fresher_no_experience",
+      "is_resume_detected": true,
+      "latency_ms": 343.076,
+      "name": {
+        "match": true,
+        "gt": "vikram singh",
+        "predicted": "vikram singh"
+      },
+      "email": {
+        "match": true,
+        "gt": "vikram.singh@proton.me",
+        "predicted": "vikram.singh@proton.me"
+      },
+      "phone": {
+        "match": true,
+        "gt": "6543210987",
+        "predicted": "6543210987"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 7.9,
+        "predicted": 7.9
+      },
+      "skills": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gt_count": 10,
+        "predicted_count": 0
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['ansible', 'aws', 'bash', 'ci/cd', 'docker', 'jenkins', 'kubernetes', 'linux', 'python', 'terraform']"
+      ]
+    },
+    {
+      "id": "resume_06",
+      "format": "pipe_separated_skills",
+      "is_resume_detected": true,
+      "latency_ms": 376.794,
+      "name": {
+        "match": true,
+        "gt": "neha joshi",
+        "predicted": "neha joshi"
+      },
+      "email": {
+        "match": true,
+        "gt": "neha.j@gmail.com",
+        "predicted": "neha.j@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9988776655",
+        "predicted": "9988776655"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.2,
+        "predicted": 8.2
+      },
+      "skills": {
+        "precision": 0.5625,
+        "recall": 1.0,
+        "f1": 0.72,
+        "gt_count": 9,
+        "predicted_count": 16
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['android developer intern', 'expense tracker', 'experience', 'flipkart (3 months)', 'food delivery app', 'portfolio', 'room']"
+      ]
+    },
+    {
+      "id": "resume_07",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 413.825,
+      "name": {
+        "match": true,
+        "gt": "rohan mehta",
+        "predicted": "rohan mehta"
+      },
+      "email": {
+        "match": true,
+        "gt": "rohan.m@secure.com",
+        "predicted": "rohan.m@secure.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "8877665544",
+        "predicted": "8877665544"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.0,
+        "predicted": 8.0
+      },
+      "skills": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "gt_count": 9,
+        "predicted_count": 18
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['aes', 'experience', 'projects', 'quick heal (3 months)', 'rsa', 'scapy', 'secure chat app', 'security analyst intern', 'vulnerability scanner']"
+      ]
+    },
+    {
+      "id": "resume_08",
+      "format": "portfolio_url_header",
+      "is_resume_detected": true,
+      "latency_ms": 323.731,
+      "name": {
+        "match": true,
+        "gt": "ananya reddy",
+        "predicted": "ananya reddy"
+      },
+      "email": {
+        "match": true,
+        "gt": "ananya.r@design.io",
+        "predicted": "ananya.r@design.io"
+      },
+      "phone": {
+        "match": true,
+        "gt": "7766554433",
+        "predicted": "7766554433"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.7,
+        "predicted": 8.7
+      },
+      "skills": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "gt_count": 10,
+        "predicted_count": 15
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['design system library', 'developer portfolio', 'frontend intern at swiggy (4 months)', 'internship', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_09",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 324.018,
+      "name": {
+        "match": true,
+        "gt": "karthik nair",
+        "predicted": "karthik nair"
+      },
+      "email": {
+        "match": true,
+        "gt": "karthik.n@iot.dev",
+        "predicted": "karthik.n@iot.dev"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9655443322",
+        "predicted": "9655443322"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 9.0,
+        "predicted": 9.0
+      },
+      "skills": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gt_count": 9,
+        "predicted_count": 0
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['arduino', 'c', 'c++', 'i2c', 'mqtt', 'python', 'raspberry pi', 'rtos', 'spi']"
+      ]
+    },
+    {
+      "id": "resume_10",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 346.824,
+      "name": {
+        "match": true,
+        "gt": "deepak gupta",
+        "predicted": "deepak gupta"
+      },
+      "email": {
+        "match": true,
+        "gt": "deepak.g@java.dev",
+        "predicted": "deepak.g@java.dev"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9544332211",
+        "predicted": "9544332211"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.6,
+        "predicted": 8.6
+      },
+      "skills": {
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692,
+        "gt_count": 10,
+        "predicted_count": 16
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['backend intern', 'banking microservices', 'experience', 'phonepe (5 months)', 'projects', 'url shortener']"
+      ]
+    },
+    {
+      "id": "resume_11",
+      "format": "missing_phone_edge_case",
+      "is_resume_detected": true,
+      "latency_ms": 342.837,
+      "name": {
+        "match": true,
+        "gt": "siddharth verma",
+        "predicted": "siddharth verma"
+      },
+      "email": {
+        "match": true,
+        "gt": "siddharth.verma@yahoo.in",
+        "predicted": "siddharth.verma@yahoo.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "",
+        "predicted": ""
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.1,
+        "predicted": 8.1
+      },
+      "skills": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "gt_count": 8,
+        "predicted_count": 10
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['placement portal clone', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_12",
+      "format": "grouped_skills_colon",
+      "is_resume_detected": true,
+      "latency_ms": 342.576,
+      "name": {
+        "match": true,
+        "gt": "meera iyer",
+        "predicted": "meera iyer"
+      },
+      "email": {
+        "match": true,
+        "gt": "meera.iyer@gmail.com",
+        "predicted": "meera.iyer@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9811223344",
+        "predicted": "9811223344"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.9,
+        "predicted": 8.9
+      },
+      "skills": {
+        "precision": 0.5625,
+        "recall": 1.0,
+        "f1": 0.72,
+        "gt_count": 9,
+        "predicted_count": 16
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['achievements', 'automated grading engine', 'experience', 'postgresql', 'projects', 'sde intern at barclays (2 months)', 'smart india hackathon 2025 finalist']"
+      ]
+    },
+    {
+      "id": "resume_13",
+      "format": "uppercase_name_edge_case",
+      "is_resume_detected": true,
+      "latency_ms": 500.68,
+      "name": {
+        "match": true,
+        "gt": "arjun rao",
+        "predicted": "arjun rao"
+      },
+      "email": {
+        "match": true,
+        "gt": "arjun.rao99@gmail.com",
+        "predicted": "arjun.rao99@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9199887766",
+        "predicted": "9199887766"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.4,
+        "predicted": 8.4
+      },
+      "skills": {
+        "precision": 0.6364,
+        "recall": 1.0,
+        "f1": 0.7778,
+        "gt_count": 7,
+        "predicted_count": 11
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['pathfinding visualizer', 'projects', 'react', 'typescript']"
+      ]
+    },
+    {
+      "id": "resume_14",
+      "format": "title_prefix_noise",
+      "is_resume_detected": true,
+      "latency_ms": 336.058,
+      "name": {
+        "match": false,
+        "gt": "kavita shinde",
+        "predicted": ""
+      },
+      "email": {
+        "match": true,
+        "gt": "kavita.shinde@hotmail.com",
+        "predicted": "kavita.shinde@hotmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "8899776655",
+        "predicted": "8899776655"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.65,
+        "predicted": 8.65
+      },
+      "skills": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "gt_count": 8,
+        "predicted_count": 12
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "name mismatch (got '', expected 'kavita shinde')",
+        "extra false-positive skills: ['aws certified cloud practitioner', 'certifications', 'library management system', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_15",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 352.038,
+      "name": {
+        "match": true,
+        "gt": "pranav kulkarni",
+        "predicted": "pranav kulkarni"
+      },
+      "email": {
+        "match": true,
+        "gt": "pranav.k@techmail.in",
+        "predicted": "pranav.k@techmail.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9765432198",
+        "predicted": "9765432198"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 7.8,
+        "predicted": 7.8
+      },
+      "skills": {
+        "precision": 0.6667,
+        "recall": 0.8889,
+        "f1": 0.7619,
+        "gt_count": 9,
+        "predicted_count": 12
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['go']",
+        "extra false-positive skills: ['backend intern at juspay (6 months)', 'distributed rate limiter', 'experience', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_16",
+      "format": "multiname_edge_case",
+      "is_resume_detected": true,
+      "latency_ms": 347.998,
+      "name": {
+        "match": true,
+        "gt": "aditya ramdas tawhare",
+        "predicted": "aditya ramdas tawhare"
+      },
+      "email": {
+        "match": true,
+        "gt": "aditya.tawhare@zeal.edu.in",
+        "predicted": "aditya.tawhare@zeal.edu.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9822334455",
+        "predicted": "9822334455"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.92,
+        "predicted": 8.92
+      },
+      "skills": {
+        "precision": 0.8182,
+        "recall": 1.0,
+        "f1": 0.9,
+        "gt_count": 9,
+        "predicted_count": 11
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['careerforge ai', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_17",
+      "format": "compact_fresher",
+      "is_resume_detected": true,
+      "latency_ms": 342.896,
+      "name": {
+        "match": true,
+        "gt": "abhishek darade",
+        "predicted": "abhishek darade"
+      },
+      "email": {
+        "match": true,
+        "gt": "abhishek.darade@gmail.com",
+        "predicted": "abhishek.darade@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9876012345",
+        "predicted": "9876012345"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.4,
+        "predicted": 8.4
+      },
+      "skills": {
+        "precision": 0.5833,
+        "recall": 0.875,
+        "f1": 0.7,
+        "gt_count": 8,
+        "predicted_count": 12
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['scikit-learn']",
+        "extra false-positive skills: ['learn', 'nlp', 'projects', 'resume screening engine', 'scikit']"
+      ]
+    },
+    {
+      "id": "resume_18",
+      "format": "compact_fresher",
+      "is_resume_detected": true,
+      "latency_ms": 356.313,
+      "name": {
+        "match": true,
+        "gt": "atharv bobe",
+        "predicted": "atharv bobe"
+      },
+      "email": {
+        "match": true,
+        "gt": "atharv.bobe@gmail.com",
+        "predicted": "atharv.bobe@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9765012345",
+        "predicted": "9765012345"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.2,
+        "predicted": 8.2
+      },
+      "skills": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "gt_count": 8,
+        "predicted_count": 10
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['hospital appointment portal', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_19",
+      "format": "compact_fresher",
+      "is_resume_detected": true,
+      "latency_ms": 323.492,
+      "name": {
+        "match": true,
+        "gt": "bargali bansode",
+        "predicted": "bargali bansode"
+      },
+      "email": {
+        "match": true,
+        "gt": "bargali.bansode@gmail.com",
+        "predicted": "bargali.bansode@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9654012345",
+        "predicted": "9654012345"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.3,
+        "predicted": 8.3
+      },
+      "skills": {
+        "precision": 0.7778,
+        "recall": 1.0,
+        "f1": 0.875,
+        "gt_count": 7,
+        "predicted_count": 9
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['campus event tracker', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_20",
+      "format": "minimal_sparse_resume",
+      "is_resume_detected": true,
+      "latency_ms": 356.995,
+      "name": {
+        "match": true,
+        "gt": "ritu chauhan",
+        "predicted": "ritu chauhan"
+      },
+      "email": {
+        "match": true,
+        "gt": "ritu.c@college.ac.in",
+        "predicted": "ritu.c@college.ac.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "",
+        "predicted": ""
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 7.4,
+        "predicted": 7.4
+      },
+      "skills": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6667,
+        "gt_count": 4,
+        "predicted_count": 5
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['c']",
+        "extra false-positive skills: ['projects', 'student marks database']"
+      ]
+    },
+    {
+      "id": "resume_21",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 395.24,
+      "name": {
+        "match": true,
+        "gt": "karan malhotra",
+        "predicted": "karan malhotra"
+      },
+      "email": {
+        "match": true,
+        "gt": "karan.m@fintech.co",
+        "predicted": "karan.m@fintech.co"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9911223300",
+        "predicted": "9911223300"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.75,
+        "predicted": 8.75
+      },
+      "skills": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "gt_count": 8,
+        "predicted_count": 12
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['backend intern at razorpay (3 months)', 'experience', 'invoice reconciliation engine', 'projects']"
+      ]
+    },
+    {
+      "id": "resume_22",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 406.759,
+      "name": {
+        "match": true,
+        "gt": "divya menon",
+        "predicted": "divya menon"
+      },
+      "email": {
+        "match": true,
+        "gt": "divya.menon@ml.org",
+        "predicted": "divya.menon@ml.org"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9845012345",
+        "predicted": "9845012345"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 9.05,
+        "predicted": 9.05
+      },
+      "skills": {
+        "precision": 0.6154,
+        "recall": 1.0,
+        "f1": 0.7619,
+        "gt_count": 8,
+        "predicted_count": 13
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['experience', 'faiss', 'genai intern at sap labs (4 months)', 'projects', 'rag document assistant']"
+      ]
+    },
+    {
+      "id": "resume_23",
+      "format": "pipe_header_trap",
+      "is_resume_detected": true,
+      "latency_ms": 387.949,
+      "name": {
+        "match": true,
+        "gt": "tanya kapoor",
+        "predicted": "tanya kapoor"
+      },
+      "email": {
+        "match": true,
+        "gt": "tanya.kapoor@gmail.com",
+        "predicted": "tanya.kapoor@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9870011223",
+        "predicted": "9870011223"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.35,
+        "predicted": 8.35
+      },
+      "skills": {
+        "precision": 0.5833,
+        "recall": 1.0,
+        "f1": 0.7368,
+        "gt_count": 7,
+        "predicted_count": 12
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['experience', 'frontend intern', 'live order dashboard', 'projects', 'zomato (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_24",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 346.873,
+      "name": {
+        "match": true,
+        "gt": "manish tiwari",
+        "predicted": "manish tiwari"
+      },
+      "email": {
+        "match": true,
+        "gt": "manish.tiwari@cloud.io",
+        "predicted": "manish.tiwari@cloud.io"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9123098765",
+        "predicted": "9123098765"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.15,
+        "predicted": 8.15
+      },
+      "skills": {
+        "precision": 0.5714,
+        "recall": 1.0,
+        "f1": 0.7273,
+        "gt_count": 8,
+        "predicted_count": 14
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['accenture (4 months)', 'cloud intern', 'experience', 'multi', 'projects', 'region terraform cluster']"
+      ]
+    },
+    {
+      "id": "resume_25",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 397.318,
+      "name": {
+        "match": true,
+        "gt": "shreya kulkarni",
+        "predicted": "shreya kulkarni"
+      },
+      "email": {
+        "match": true,
+        "gt": "shreya.k@qa.dev",
+        "predicted": "shreya.k@qa.dev"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9823456789",
+        "predicted": "9823456789"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.45,
+        "predicted": 8.45
+      },
+      "skills": {
+        "precision": 0.5714,
+        "recall": 1.0,
+        "f1": 0.7273,
+        "gt_count": 8,
+        "predicted_count": 14
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['e2e test harness', 'experience', 'projects', 'pubmatic (6 months)', 'qa automation intern', 'typescript']"
+      ]
+    },
+    {
+      "id": "resume_26",
+      "format": "two_column_flattened_noise",
+      "is_resume_detected": true,
+      "latency_ms": 366.871,
+      "name": {
+        "match": true,
+        "gt": "varun joshi",
+        "predicted": "varun joshi"
+      },
+      "email": {
+        "match": true,
+        "gt": "varun.joshi@gmail.com",
+        "predicted": "varun.joshi@gmail.com"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9812345670",
+        "predicted": "9812345670"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.6,
+        "predicted": 8.6
+      },
+      "skills": {
+        "precision": 0.4667,
+        "recall": 1.0,
+        "f1": 0.6364,
+        "gt_count": 7,
+        "predicted_count": 15
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['2026', 'b+ trees', 'b.tech cs', 'cgpa: 8.6', 'education', 'mini sql engine', 'projects', 'walchand college sangli']"
+      ]
+    },
+    {
+      "id": "resume_27",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 574.903,
+      "name": {
+        "match": true,
+        "gt": "pooja pawar",
+        "predicted": "pooja pawar"
+      },
+      "email": {
+        "match": true,
+        "gt": "pooja.pawar@data.in",
+        "predicted": "pooja.pawar@data.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9730112233",
+        "predicted": "9730112233"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.85,
+        "predicted": 8.85
+      },
+      "skills": {
+        "precision": 0.4615,
+        "recall": 0.8571,
+        "f1": 0.6,
+        "gt_count": 7,
+        "predicted_count": 13
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['scikit-learn']",
+        "extra false-positive skills: ['data analyst intern', 'experience', 'healthcare readmission analysis', 'learn', 'projects', 'scikit', 'zs associates (3 months)']"
+      ]
+    },
+    {
+      "id": "resume_28",
+      "format": "clean_single_column",
+      "is_resume_detected": true,
+      "latency_ms": 482.708,
+      "name": {
+        "match": true,
+        "gt": "nikhil jadhav",
+        "predicted": "nikhil jadhav"
+      },
+      "email": {
+        "match": true,
+        "gt": "nikhil.j@systems.io",
+        "predicted": "nikhil.j@systems.io"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9860123456",
+        "predicted": "9860123456"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.55,
+        "predicted": 8.55
+      },
+      "skills": {
+        "precision": 0.5385,
+        "recall": 0.875,
+        "f1": 0.6667,
+        "gt_count": 8,
+        "predicted_count": 13
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "missed skills: ['go']",
+        "extra false-positive skills: ['async tcp proxy', 'browserstack (4 months)', 'experience', 'projects', 'systems intern', 'tokio']"
+      ]
+    },
+    {
+      "id": "resume_29",
+      "format": "categorized_skills_noise",
+      "is_resume_detected": true,
+      "latency_ms": 329.496,
+      "name": {
+        "match": true,
+        "gt": "snehal more",
+        "predicted": "snehal more"
+      },
+      "email": {
+        "match": true,
+        "gt": "snehal.more@web.dev",
+        "predicted": "snehal.more@web.dev"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9762112233",
+        "predicted": "9762112233"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 8.1,
+        "predicted": 8.1
+      },
+      "skills": {
+        "precision": 0.6154,
+        "recall": 1.0,
+        "f1": 0.7619,
+        "gt_count": 8,
+        "predicted_count": 13
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['certifications', 'end developer certificate', 'meta front', 'projects', 'real estate marketplace']"
+      ]
+    },
+    {
+      "id": "resume_30",
+      "format": "non_tech_minimal",
+      "is_resume_detected": true,
+      "latency_ms": 390.676,
+      "name": {
+        "match": true,
+        "gt": "omkar bhosale",
+        "predicted": "omkar bhosale"
+      },
+      "email": {
+        "match": true,
+        "gt": "omkar.bhosale@mech.in",
+        "predicted": "omkar.bhosale@mech.in"
+      },
+      "phone": {
+        "match": true,
+        "gt": "9850998877",
+        "predicted": "9850998877"
+      },
+      "cgpa": {
+        "match": true,
+        "gt": 7.6,
+        "predicted": 7.6
+      },
+      "skills": {
+        "precision": 0.625,
+        "recall": 1.0,
+        "f1": 0.7692,
+        "gt_count": 5,
+        "predicted_count": 8
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "failure_reasons": [
+        "extra false-positive skills: ['numpy', 'projects', 'thermal simulation script']"
+      ]
+    }
+  ]
+}

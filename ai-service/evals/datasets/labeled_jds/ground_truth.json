@@ -1,0 +1,182 @@
+[
+  {
+    "id": "jd_01",
+    "title": "Software Development Engineer - Amazon",
+    "raw_text": "Amazon is hiring Software Development Engineers (SDE-1). Required Qualifications: Proficiency in Java or C++, strong foundation in Data Structures and Algorithms, System Design, OOP, and SQL databases. Preferred Qualifications: Experience with AWS cloud services, Distributed Systems, Python, Linux, and CI/CD pipelines.",
+    "ground_truth_skills": {
+      "must_have": ["Java", "C++", "Data Structures", "Algorithms", "System Design", "OOP", "SQL"],
+      "nice_to_have": ["AWS", "Distributed Systems", "Python", "Linux", "CI/CD"]
+    }
+  },
+  {
+    "id": "jd_02",
+    "title": "Frontend Engineer - Flipkart",
+    "raw_text": "Frontend Engineer at Flipkart. Must Have: Strong command over JavaScript, TypeScript, React, HTML5, CSS3, and integrating REST API endpoints. Good to Have: Experience with Next.js, GraphQL, Webpack, Jest unit testing, and web performance optimization.",
+    "ground_truth_skills": {
+      "must_have": ["JavaScript", "TypeScript", "React", "HTML5", "CSS3", "REST API"],
+      "nice_to_have": ["Next.js", "GraphQL", "Webpack", "Jest", "Performance Optimization"]
+    }
+  },
+  {
+    "id": "jd_03",
+    "title": "Data Scientist - Swiggy",
+    "raw_text": "Data Scientist - Swiggy Marketplace. Required Skills: Python programming, Machine Learning algorithms, SQL querying, Statistics, and Pandas/NumPy data manipulation. Nice to Have: Deep Learning with PyTorch, Apache Spark, Tableau visualization, A/B Testing, and NLP.",
+    "ground_truth_skills": {
+      "must_have": ["Python", "Machine Learning", "SQL", "Statistics", "Pandas", "NumPy"],
+      "nice_to_have": ["Deep Learning", "PyTorch", "Spark", "Tableau", "A/B Testing", "NLP"]
+    }
+  },
+  {
+    "id": "jd_04",
+    "title": "Backend Engineer - Razorpay",
+    "raw_text": "Backend Engineer (Payments Core) at Razorpay. Requirements: Production expertise in Go or Python, PostgreSQL / SQL optimization, designing REST API services, and Microservices architecture. Bonus Skills: Kubernetes, Docker, Redis caching, Kafka event streaming.",
+    "ground_truth_skills": {
+      "must_have": ["Go", "Python", "PostgreSQL", "SQL", "REST API", "Microservices"],
+      "nice_to_have": ["Kubernetes", "Docker", "Redis", "Kafka"]
+    }
+  },
+  {
+    "id": "jd_05",
+    "title": "DevOps Engineer - PhonePe",
+    "raw_text": "DevOps / SRE Engineer - PhonePe. Mandatory Skills: Containerization with Docker and Kubernetes, CI/CD automation, Linux administration, and AWS infrastructure. Preferred: Terraform IaC, Ansible, Python scripting, Prometheus monitoring, and Jenkins.",
+    "ground_truth_skills": {
+      "must_have": ["Docker", "Kubernetes", "CI/CD", "Linux", "AWS"],
+      "nice_to_have": ["Terraform", "Ansible", "Python", "Monitoring", "Jenkins"]
+    }
+  },
+  {
+    "id": "jd_06",
+    "title": "ML Engineer - Google",
+    "raw_text": "Machine Learning Engineer - Google Research. Required: Python expertise, Machine Learning, Deep Learning fundamentals, TensorFlow or PyTorch, and Linear Algebra. Nice to Have: NLP, Computer Vision, MLOps, Distributed Training, and published research papers.",
+    "ground_truth_skills": {
+      "must_have": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Linear Algebra"],
+      "nice_to_have": ["NLP", "Computer Vision", "MLOps", "Distributed Training", "Research Papers"]
+    }
+  },
+  {
+    "id": "jd_07",
+    "title": "Full Stack Developer - Atlassian",
+    "raw_text": "Full Stack Software Engineer - Atlassian. Required: Java backend development, React and TypeScript on the frontend, SQL, REST API design, and Git workflows. Preferred: Spring Boot, GraphQL, Docker, Agile practices, and automated testing.",
+    "ground_truth_skills": {
+      "must_have": ["Java", "React", "TypeScript", "SQL", "REST API", "Git"],
+      "nice_to_have": ["Spring Boot", "GraphQL", "Docker", "Agile", "Testing"]
+    }
+  },
+  {
+    "id": "jd_08",
+    "title": "Android Developer - Zomato",
+    "raw_text": "Android Engineer - Zomato Consumer App. Must Have: Kotlin programming, Android SDK, MVVM architecture, REST API integration, and Git. Nice to Have: Jetpack Compose, Firebase, CI/CD, unit testing, and Kotlin Coroutines.",
+    "ground_truth_skills": {
+      "must_have": ["Kotlin", "Android", "MVVM", "REST API", "Git"],
+      "nice_to_have": ["Jetpack Compose", "Firebase", "CI/CD", "Testing", "Coroutines"]
+    }
+  },
+  {
+    "id": "jd_09",
+    "title": "Security Engineer - Microsoft",
+    "raw_text": "Security Engineer - Microsoft Cloud Security. Minimum Qualifications: Computer Networks, Linux internals, Python scripting, Application Security, and OWASP Top 10. Preferred Qualifications: Azure Cloud Security, Penetration Testing, Cryptography, and SIEM.",
+    "ground_truth_skills": {
+      "must_have": ["Computer Networks", "Linux", "Python", "Security", "OWASP"],
+      "nice_to_have": ["Azure", "Penetration Testing", "Cryptography", "SIEM"]
+    }
+  },
+  {
+    "id": "jd_10",
+    "title": "SDE Intern - Infosys",
+    "raw_text": "Systems Engineer / SDE Trainee - Infosys. Required: Java or Python programming, SQL, Data Structures, and OOP principles. Optional: Spring Boot, React, Git, Agile, and Cloud basics.",
+    "ground_truth_skills": {
+      "must_have": ["Java", "Python", "SQL", "Data Structures", "OOP"],
+      "nice_to_have": ["Spring Boot", "React", "Git", "Agile", "AWS"]
+    }
+  },
+  {
+    "id": "jd_11",
+    "title": "Systems Engineer - TCS Digital",
+    "raw_text": "TCS Digital Software Engineer. Core Requirements: Python, Java, SQL, DBMS, Operating Systems, and Data Structures. Desirable Skills: React, Node.js, AWS, Docker, and Git.",
+    "ground_truth_skills": {
+      "must_have": ["Python", "Java", "SQL", "DBMS", "Operating Systems", "Data Structures"],
+      "nice_to_have": ["React", "Node.js", "AWS", "Docker", "Git"]
+    }
+  },
+  {
+    "id": "jd_12",
+    "title": "GenAI Engineer - SAP Labs",
+    "raw_text": "Generative AI Engineer - SAP Labs India. Required Qualifications: Python, FastAPI, LangChain, NLP, and Vector Databases. Preferred: PyTorch, Docker, Kubernetes, Azure, and MLOps.",
+    "ground_truth_skills": {
+      "must_have": ["Python", "FastAPI", "LangChain", "NLP", "Vector Databases"],
+      "nice_to_have": ["PyTorch", "Docker", "Kubernetes", "Azure", "MLOps"]
+    }
+  },
+  {
+    "id": "jd_13",
+    "title": "QA Automation Engineer - BrowserStack",
+    "raw_text": "QA Automation Engineer - BrowserStack. Must Have: Java or TypeScript, Playwright or Selenium WebDriver, REST API testing, SQL, and Git. Nice to Have: CI/CD, Jenkins, Docker, and Performance Testing.",
+    "ground_truth_skills": {
+      "must_have": ["Java", "TypeScript", "Playwright", "Selenium", "REST API", "SQL", "Git"],
+      "nice_to_have": ["CI/CD", "Jenkins", "Docker", "Performance Testing"]
+    }
+  },
+  {
+    "id": "jd_14",
+    "title": "Platform Engineer - Juspay",
+    "raw_text": "Backend Platform Engineer - Juspay. Required: Strong Systems skills in Go, Rust, or C++, PostgreSQL, Redis, Linux, and Computer Networks. Preferred: Kubernetes, gRPC, Kafka, and Distributed Systems.",
+    "ground_truth_skills": {
+      "must_have": ["Go", "Rust", "C++", "PostgreSQL", "Redis", "Linux", "Computer Networks"],
+      "nice_to_have": ["Kubernetes", "gRPC", "Kafka", "Distributed Systems"]
+    }
+  },
+  {
+    "id": "jd_15",
+    "title": "MERN Stack Developer - Startup",
+    "raw_text": "MERN Stack Engineer. Mandatory: MongoDB, Express.js, React, Node.js, JavaScript, and Git. Good to Have: TypeScript, Tailwind CSS, Redis, Docker, and AWS.",
+    "ground_truth_skills": {
+      "must_have": ["MongoDB", "Express.js", "React", "Node.js", "JavaScript", "Git"],
+      "nice_to_have": ["TypeScript", "Tailwind CSS", "Redis", "Docker", "AWS"]
+    }
+  },
+  {
+    "id": "jd_16",
+    "title": "Cloud Engineer - Accenture",
+    "raw_text": "Cloud Infrastructure Analyst - Accenture. Required: AWS or Azure, Linux administration, Python scripting, Docker, and Computer Networks. Preferred: Terraform, Kubernetes, CI/CD, and Nginx.",
+    "ground_truth_skills": {
+      "must_have": ["AWS", "Azure", "Linux", "Python", "Docker", "Computer Networks"],
+      "nice_to_have": ["Terraform", "Kubernetes", "CI/CD", "Nginx"]
+    }
+  },
+  {
+    "id": "jd_17",
+    "title": "Data Engineer - Barclays",
+    "raw_text": "Data Platform Engineer - Barclays. Required Qualifications: Python, SQL, PostgreSQL, Pandas, and Linux. Preferred: Spark, Kafka, Airflow, AWS, and Docker.",
+    "ground_truth_skills": {
+      "must_have": ["Python", "SQL", "PostgreSQL", "Pandas", "Linux"],
+      "nice_to_have": ["Spark", "Kafka", "Airflow", "AWS", "Docker"]
+    }
+  },
+  {
+    "id": "jd_18",
+    "title": "Java Backend Developer - Persistent Systems",
+    "raw_text": "Java Microservices Developer - Persistent Systems. Must Have: Java, Spring Boot, MySQL, REST API, OOP, and Git. Nice to Have: Docker, Kubernetes, Redis, Kafka, and JUnit.",
+    "ground_truth_skills": {
+      "must_have": ["Java", "Spring Boot", "MySQL", "REST API", "OOP", "Git"],
+      "nice_to_have": ["Docker", "Kubernetes", "Redis", "Kafka", "JUnit"]
+    }
+  },
+  {
+    "id": "jd_19",
+    "title": "UI/UX Frontend Engineer - Cred",
+    "raw_text": "Frontend UI Engineer - CRED. Required: React, TypeScript, Next.js, HTML5, CSS3, and Tailwind CSS. Bonus: Framer Motion, Figma collaboration, Storybook, and Redux.",
+    "ground_truth_skills": {
+      "must_have": ["React", "TypeScript", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
+      "nice_to_have": ["Framer Motion", "Figma", "Storybook", "Redux"]
+    }
+  },
+  {
+    "id": "jd_20",
+    "title": "Embedded Software Engineer - Qualcomm",
+    "raw_text": "Embedded Firmware Engineer - Qualcomm. Required: C, C++, RTOS, Operating Systems, and Computer Networks. Preferred: Python, Linux kernel, Git, and SPI/I2C protocols.",
+    "ground_truth_skills": {
+      "must_have": ["C", "C++", "RTOS", "Operating Systems", "Computer Networks"],
+      "nice_to_have": ["Python", "Linux", "Git", "SPI", "I2C"]
+    }
+  }
+]

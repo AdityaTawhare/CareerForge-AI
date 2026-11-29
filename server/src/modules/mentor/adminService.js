@@ -101,6 +101,13 @@ export async function getStudentList({ branch, year, targetCompany, minReadiness
   return result;
 }
 
+import fs   from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const REPORT_PATH = path.resolve(__dirname, '../../../../ai-service/evals/results/combined_report.json');
+
 /** Most common weak topics across all students */
 export async function getWeakTopics() {
   const gaps = await GapReport.find().lean();
@@ -117,5 +124,11 @@ export async function getWeakTopics() {
     .map(([topic, count]) => ({ topic, count }))
     .sort((a, b) => b.count - a.count)
     .slice(0, 15);
+}
+
+/** Phase 19: Load reproducible evaluation evidence JSON from AI service evals */
+export async function getEvaluationReport() {
+  const raw = await fs.readFile(REPORT_PATH, 'utf-8');
+  return JSON.parse(raw);
 }
 

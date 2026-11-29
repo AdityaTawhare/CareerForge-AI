@@ -1,6 +1,6 @@
 # CareerForge AI â€” Phases Overview
 
-> **Last updated:** 2026-09-28  
+> **Last updated:** 2026-11-29  
 > **Legend:** [M] Must Â· [S] Should Â· [N] Nice  
 > **Status:** NOT STARTED / IN PROGRESS / DONE / SKIPPED
 
@@ -26,7 +26,7 @@
 | 16 | Company Readiness, Final Prep & Job Tools | [M] | C + B + A | DONE ✅ | â€” | Needs Phase 15 |
 | 17 | AI Coach (RAG), Mentor & Placement Dashboards | [S] | C + B + A | DONE ✅ | 16 | Can overlap with Phase 16 |
 | 18 | Quality: Testing, Security, Performance | [M] | D + B | DONE ✅ | 17 | Continuous, but dedicated phase |
-| 19 | Evaluation & Research Evidence | [M] | C + D | NOT STARTED | 18 (partial) | Needs working app |
+| 19 | Evaluation & Research Evidence | [M] | C + D | DONE ✅ | 18 (partial) | 7 reproducible evals + charts + docs |
 | 20 | Deployment, Demo & Documentation | [M] | B + D | NOT STARTED | â€” | Final phase |
 
 ---

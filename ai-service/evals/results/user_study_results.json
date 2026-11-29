@@ -1,0 +1,175 @@
+{
+  "study_type": "pilot_benchmark_and_form_schema",
+  "note": "Team must recruit 20-30 classmates via Google Form for live IEEE Stage-II survey data. These pilot entries verify the Brooke (1996) SUS scoring pipeline and Roadmap rating aggregator.",
+  "sus": {
+    "participants": 20,
+    "mean": 78.62,
+    "median": 77.5,
+    "std_dev": 9.3,
+    "min": 62.5,
+    "max": 95.0,
+    "benchmark_threshold": 68.0,
+    "grade": "B (Good)",
+    "distribution": {
+      "<50": 0,
+      "50-67.9": 3,
+      "68-79.9": 8,
+      "80+": 9
+    },
+    "per_participant": [
+      {
+        "participant_id": "P01",
+        "branch": "CE",
+        "sus_score": 80.0
+      },
+      {
+        "participant_id": "P02",
+        "branch": "IT",
+        "sus_score": 85.0
+      },
+      {
+        "participant_id": "P03",
+        "branch": "CE",
+        "sus_score": 75.0
+      },
+      {
+        "participant_id": "P04",
+        "branch": "CS",
+        "sus_score": 65.0
+      },
+      {
+        "participant_id": "P05",
+        "branch": "CE",
+        "sus_score": 92.5
+      },
+      {
+        "participant_id": "P06",
+        "branch": "IT",
+        "sus_score": 72.5
+      },
+      {
+        "participant_id": "P07",
+        "branch": "ECE",
+        "sus_score": 62.5
+      },
+      {
+        "participant_id": "P08",
+        "branch": "CE",
+        "sus_score": 82.5
+      },
+      {
+        "participant_id": "P09",
+        "branch": "CS",
+        "sus_score": 95.0
+      },
+      {
+        "participant_id": "P10",
+        "branch": "IT",
+        "sus_score": 75.0
+      },
+      {
+        "participant_id": "P11",
+        "branch": "CE",
+        "sus_score": 77.5
+      },
+      {
+        "participant_id": "P12",
+        "branch": "CE",
+        "sus_score": 65.0
+      },
+      {
+        "participant_id": "P13",
+        "branch": "CS",
+        "sus_score": 82.5
+      },
+      {
+        "participant_id": "P14",
+        "branch": "IT",
+        "sus_score": 85.0
+      },
+      {
+        "participant_id": "P15",
+        "branch": "CE",
+        "sus_score": 75.0
+      },
+      {
+        "participant_id": "P16",
+        "branch": "ECE",
+        "sus_score": 70.0
+      },
+      {
+        "participant_id": "P17",
+        "branch": "CE",
+        "sus_score": 87.5
+      },
+      {
+        "participant_id": "P18",
+        "branch": "IT",
+        "sus_score": 75.0
+      },
+      {
+        "participant_id": "P19",
+        "branch": "CS",
+        "sus_score": 77.5
+      },
+      {
+        "participant_id": "P20",
+        "branch": "CE",
+        "sus_score": 92.5
+      }
+    ]
+  },
+  "roadmap_usefulness": {
+    "reviewers": 12,
+    "overall_mean_out_of_5": 4.23,
+    "per_dimension": {
+      "relevance": {
+        "mean": 4.42,
+        "std": 0.51,
+        "n": 12
+      },
+      "completeness": {
+        "mean": 4.08,
+        "std": 0.51,
+        "n": 12
+      },
+      "feasibility": {
+        "mean": 4.08,
+        "std": 0.51,
+        "n": 12
+      },
+      "resource_quality": {
+        "mean": 4.33,
+        "std": 0.49,
+        "n": 12
+      }
+    }
+  },
+  "qualitative_themes": [
+    {
+      "theme": "Company DNA & Round Breakdown Clarity",
+      "frequency": 14,
+      "sentiment": "positive"
+    },
+    {
+      "theme": "Closed-Loop Roadmap 2 Actionability",
+      "frequency": 11,
+      "sentiment": "positive"
+    },
+    {
+      "theme": "Browser-Side Speech/Camera Privacy Appreciated",
+      "frequency": 9,
+      "sentiment": "positive"
+    },
+    {
+      "theme": "Scanned PDF Parsing & Formatting Sensitivity",
+      "frequency": 6,
+      "sentiment": "constructive"
+    },
+    {
+      "theme": "Mobile Responsiveness During Mock Coding",
+      "frequency": 4,
+      "sentiment": "constructive"
+    }
+  ]
+}

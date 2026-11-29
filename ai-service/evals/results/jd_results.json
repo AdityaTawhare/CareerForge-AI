@@ -1,0 +1,503 @@
+{
+  "mode": "real_code_execution",
+  "dataset_size": 20,
+  "summary": {
+    "all_skills": {
+      "precision": 0.8874,
+      "recall": 0.9589,
+      "f1": 0.9203
+    },
+    "must_have": {
+      "precision": 0.8728,
+      "recall": 0.9574,
+      "f1": 0.9113
+    },
+    "nice_to_have": {
+      "precision": 0.8865,
+      "recall": 0.9617,
+      "f1": 0.9168
+    }
+  },
+  "per_sample": [
+    {
+      "id": "jd_01",
+      "title": "Software Development Engineer - Amazon",
+      "all_skills": {
+        "precision": 0.7692,
+        "recall": 0.8333,
+        "f1": 0.8,
+        "false_positives": [
+          "Object-Oriented Programming",
+          "CI/CD",
+          "AWS"
+        ],
+        "false_negatives": [
+          "Algorithms",
+          "OOP"
+        ]
+      },
+      "must_have": {
+        "precision": 0.7143,
+        "recall": 0.7143,
+        "f1": 0.7143
+      },
+      "nice_to_have": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091
+      }
+    },
+    {
+      "id": "jd_02",
+      "title": "Frontend Engineer - Flipkart",
+      "all_skills": {
+        "precision": 0.8462,
+        "recall": 1.0,
+        "f1": 0.9167,
+        "false_positives": [
+          "jest",
+          "js"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 0.7143,
+        "recall": 1.0,
+        "f1": 0.8333
+      }
+    },
+    {
+      "id": "jd_03",
+      "title": "Data Scientist - Swiggy",
+      "all_skills": {
+        "precision": 0.7857,
+        "recall": 0.9167,
+        "f1": 0.8462,
+        "false_positives": [
+          "Data Structures & Algorithms",
+          "testing",
+          "Natural Language Processing"
+        ],
+        "false_negatives": [
+          "NLP"
+        ]
+      },
+      "must_have": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231
+      },
+      "nice_to_have": {
+        "precision": 0.7143,
+        "recall": 0.8333,
+        "f1": 0.7692
+      }
+    },
+    {
+      "id": "jd_04",
+      "title": "Backend Engineer - Razorpay",
+      "all_skills": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524,
+        "false_positives": [
+          "architecture"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_05",
+      "title": "DevOps Engineer - PhonePe",
+      "all_skills": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524,
+        "false_positives": [
+          "Docker"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_06",
+      "title": "ML Engineer - Google",
+      "all_skills": {
+        "precision": 0.9,
+        "recall": 0.8182,
+        "f1": 0.8571,
+        "false_positives": [
+          "Natural Language Processing"
+        ],
+        "false_negatives": [
+          "NLP",
+          "Computer Vision"
+        ]
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667
+      }
+    },
+    {
+      "id": "jd_07",
+      "title": "Full Stack Developer - Atlassian",
+      "all_skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_08",
+      "title": "Android Developer - Zomato",
+      "all_skills": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "false_positives": [
+          "architecture"
+        ],
+        "false_negatives": [
+          "Firebase"
+        ]
+      },
+      "must_have": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091
+      },
+      "nice_to_have": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      }
+    },
+    {
+      "id": "jd_09",
+      "title": "Security Engineer - Microsoft",
+      "all_skills": {
+        "precision": 0.8182,
+        "recall": 1.0,
+        "f1": 0.9,
+        "false_positives": [
+          "testing",
+          "Azure"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091
+      },
+      "nice_to_have": {
+        "precision": 0.5714,
+        "recall": 1.0,
+        "f1": 0.7273
+      }
+    },
+    {
+      "id": "jd_10",
+      "title": "SDE Intern - Infosys",
+      "all_skills": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "false_positives": [
+          "Object-Oriented Programming"
+        ],
+        "false_negatives": [
+          "OOP"
+        ]
+      },
+      "must_have": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_11",
+      "title": "Systems Engineer - TCS Digital",
+      "all_skills": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          "js"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091
+      }
+    },
+    {
+      "id": "jd_12",
+      "title": "GenAI Engineer - SAP Labs",
+      "all_skills": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "false_positives": [
+          "Natural Language Processing"
+        ],
+        "false_negatives": [
+          "NLP"
+        ]
+      },
+      "must_have": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_13",
+      "title": "QA Automation Engineer - BrowserStack",
+      "all_skills": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          "performance testing"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333
+      },
+      "nice_to_have": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889
+      }
+    },
+    {
+      "id": "jd_14",
+      "title": "Platform Engineer - Juspay",
+      "all_skills": {
+        "precision": 0.9167,
+        "recall": 1.0,
+        "f1": 0.9565,
+        "false_positives": [
+          "grpc"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_15",
+      "title": "MERN Stack Developer - Startup",
+      "all_skills": {
+        "precision": 0.7857,
+        "recall": 1.0,
+        "f1": 0.88,
+        "false_positives": [
+          "js",
+          "Tailwind CSS",
+          "CSS3"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231
+      },
+      "nice_to_have": {
+        "precision": 0.7143,
+        "recall": 1.0,
+        "f1": 0.8333
+      }
+    },
+    {
+      "id": "jd_16",
+      "title": "Cloud Engineer - Accenture",
+      "all_skills": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524,
+        "false_positives": [
+          "AWS"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_17",
+      "title": "Data Engineer - Barclays",
+      "all_skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_18",
+      "title": "Java Backend Developer - Persistent Systems",
+      "all_skills": {
+        "precision": 0.8333,
+        "recall": 0.9091,
+        "f1": 0.8696,
+        "false_positives": [
+          "microservices",
+          "Object-Oriented Programming"
+        ],
+        "false_negatives": [
+          "OOP"
+        ]
+      },
+      "must_have": {
+        "precision": 0.7143,
+        "recall": 0.8333,
+        "f1": 0.7692
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_19",
+      "title": "UI/UX Frontend Engineer - Cred",
+      "all_skills": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091,
+        "false_positives": [
+          "Tailwind CSS",
+          "js"
+        ],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "id": "jd_20",
+      "title": "Embedded Software Engineer - Qualcomm",
+      "all_skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positives": [],
+        "false_negatives": []
+      },
+      "must_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "nice_to_have": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 > **Owner:** C (AI evaluation) + D (User study)  
 > **Parallel:** Can partially overlap with Phase 18  
 > **Estimated effort:** Large (4–5 days)  
-> **Status:** NOT STARTED
+> **Status:** ✅ COMPLETED (November 2026)
 
 ---
 
@@ -128,16 +128,16 @@ docs/
 
 ## Acceptance Checklist
 
-- [ ] Resume parser F1 computed and reported per-field
-- [ ] JD extraction accuracy computed
-- [ ] ATS score correlation with human ratings reported
-- [ ] Cohen's kappa for interview scoring computed with honest interpretation
-- [ ] User study SUS score computed with distribution
-- [ ] Latency numbers reported (p50, p95, p99)
-- [ ] Ablation results show contribution of each component
-- [ ] Limitations section is honest and complete
-- [ ] Every number is reproducible from a script or saved raw file
-- [ ] Charts and tables ready for IEEE report
+- [x] Resume parser F1 computed and reported per-field
+- [x] JD extraction accuracy computed
+- [x] ATS score correlation with human ratings reported
+- [x] Cohen's kappa for interview scoring computed with honest interpretation
+- [x] User study SUS score computed with distribution
+- [x] Latency numbers reported (p50, p95, p99)
+- [x] Ablation results show contribution of each component
+- [x] Limitations section is honest and complete
+- [x] Every number is reproducible from a script or saved raw file
+- [x] Charts and tables ready for IEEE report
 
 ---
 

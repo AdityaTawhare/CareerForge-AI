@@ -1,0 +1,322 @@
+{
+  "mode": "real_code_execution",
+  "dataset_size": 20,
+  "summary": {
+    "pearson_correlation": 0.964,
+    "spearman_correlation": 0.9602,
+    "mean_absolute_error": 8.5,
+    "rmse": 9.6333,
+    "interpretation": "strong",
+    "human_mean": 68.75,
+    "ai_mean": 76.05,
+    "mean_section_scores": {
+      "format": 18.35,
+      "keywords": 16.45,
+      "impact": 13.0,
+      "clarity": 17.0,
+      "completeness": 11.25
+    }
+  },
+  "per_sample": [
+    {
+      "id": "ats_01",
+      "resume_id": "resume_01",
+      "human_score_normalized": 80.0,
+      "ai_score": 87.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 15,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_02",
+      "resume_id": "resume_02",
+      "human_score_normalized": 85.0,
+      "ai_score": 97.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 22,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 12.0
+    },
+    {
+      "id": "ats_03",
+      "resume_id": "resume_03",
+      "human_score_normalized": 90.0,
+      "ai_score": 97.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 22,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_04",
+      "resume_id": "resume_04",
+      "human_score_normalized": 95.0,
+      "ai_score": 100.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 25,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 5.0
+    },
+    {
+      "id": "ats_05",
+      "resume_id": "resume_05",
+      "human_score_normalized": 55.0,
+      "ai_score": 48.0,
+      "section_scores": {
+        "format": 18,
+        "keywords": 9,
+        "impact": 5,
+        "clarity": 10,
+        "completeness": 6
+      },
+      "issue_count": 7,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_06",
+      "resume_id": "resume_06",
+      "human_score_normalized": 70.0,
+      "ai_score": 81.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 15,
+        "clarity": 20,
+        "completeness": 9
+      },
+      "issue_count": 2,
+      "diff": 11.0
+    },
+    {
+      "id": "ats_07",
+      "resume_id": "resume_07",
+      "human_score_normalized": 65.0,
+      "ai_score": 64.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 5,
+        "clarity": 10,
+        "completeness": 12
+      },
+      "issue_count": 3,
+      "diff": 1.0
+    },
+    {
+      "id": "ats_08",
+      "resume_id": "resume_08",
+      "human_score_normalized": 80.0,
+      "ai_score": 87.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 15,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_09",
+      "resume_id": "resume_09",
+      "human_score_normalized": 75.0,
+      "ai_score": 82.0,
+      "section_scores": {
+        "format": 18,
+        "keywords": 17,
+        "impact": 20,
+        "clarity": 15,
+        "completeness": 12
+      },
+      "issue_count": 3,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_10",
+      "resume_id": "resume_10",
+      "human_score_normalized": 85.0,
+      "ai_score": 97.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 22,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 12.0
+    },
+    {
+      "id": "ats_11",
+      "resume_id": "resume_11",
+      "human_score_normalized": 40.0,
+      "ai_score": 43.0,
+      "section_scores": {
+        "format": 16,
+        "keywords": 9,
+        "impact": 5,
+        "clarity": 10,
+        "completeness": 3
+      },
+      "issue_count": 8,
+      "diff": 3.0
+    },
+    {
+      "id": "ats_12",
+      "resume_id": "resume_12",
+      "human_score_normalized": 25.0,
+      "ai_score": 23.0,
+      "section_scores": {
+        "format": 3,
+        "keywords": 5,
+        "impact": 5,
+        "clarity": 10,
+        "completeness": 0
+      },
+      "issue_count": 10,
+      "diff": 2.0
+    },
+    {
+      "id": "ats_13",
+      "resume_id": "resume_13",
+      "human_score_normalized": 60.0,
+      "ai_score": 72.0,
+      "section_scores": {
+        "format": 18,
+        "keywords": 17,
+        "impact": 5,
+        "clarity": 20,
+        "completeness": 12
+      },
+      "issue_count": 3,
+      "diff": 12.0
+    },
+    {
+      "id": "ats_14",
+      "resume_id": "resume_14",
+      "human_score_normalized": 80.0,
+      "ai_score": 92.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 22,
+        "impact": 20,
+        "clarity": 15,
+        "completeness": 15
+      },
+      "issue_count": 1,
+      "diff": 12.0
+    },
+    {
+      "id": "ats_15",
+      "resume_id": "resume_15",
+      "human_score_normalized": 50.0,
+      "ai_score": 48.0,
+      "section_scores": {
+        "format": 18,
+        "keywords": 9,
+        "impact": 5,
+        "clarity": 10,
+        "completeness": 6
+      },
+      "issue_count": 7,
+      "diff": 2.0
+    },
+    {
+      "id": "ats_16",
+      "resume_id": "resume_16",
+      "human_score_normalized": 85.0,
+      "ai_score": 92.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 22,
+        "impact": 15,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 0,
+      "diff": 7.0
+    },
+    {
+      "id": "ats_17",
+      "resume_id": "resume_17",
+      "human_score_normalized": 75.0,
+      "ai_score": 89.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 12
+      },
+      "issue_count": 1,
+      "diff": 14.0
+    },
+    {
+      "id": "ats_18",
+      "resume_id": "resume_18",
+      "human_score_normalized": 65.0,
+      "ai_score": 77.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 5,
+        "clarity": 20,
+        "completeness": 15
+      },
+      "issue_count": 1,
+      "diff": 12.0
+    },
+    {
+      "id": "ats_19",
+      "resume_id": "resume_19",
+      "human_score_normalized": 70.0,
+      "ai_score": 89.0,
+      "section_scores": {
+        "format": 20,
+        "keywords": 17,
+        "impact": 20,
+        "clarity": 20,
+        "completeness": 12
+      },
+      "issue_count": 1,
+      "diff": 19.0
+    },
+    {
+      "id": "ats_20",
+      "resume_id": "resume_20",
+      "human_score_normalized": 45.0,
+      "ai_score": 56.0,
+      "section_scores": {
+        "format": 16,
+        "keywords": 9,
+        "impact": 5,
+        "clarity": 20,
+        "completeness": 6
+      },
+      "issue_count": 7,
+      "diff": 11.0
+    }
+  ]
+}

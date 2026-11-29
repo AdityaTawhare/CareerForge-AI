@@ -66,6 +66,7 @@ import PrivacyCenter from '@/pages/settings/PrivacyCenter';
 import MentorDashboard from '@/pages/mentor/MentorDashboard';
 import AdminDashboard  from '@/pages/admin/AdminDashboard';
 import PublicPassport  from '@/pages/profile/PublicPassport';
+import EvaluationDashboard from '@/pages/evaluation/EvaluationDashboard';
 
 export default function AppRouter() {
   return (
@@ -118,6 +119,7 @@ export default function AppRouter() {
           <Route path="coach"              element={<CoachChat />} />
           <Route path="settings"           element={<Settings />} />
           <Route path="settings/privacy"   element={<PrivacyCenter />} />
+          <Route path="evaluation"         element={<EvaluationDashboard />} />
         </Route>
 
         {/* ── Mentor (role-protected) ──────────────────── */}

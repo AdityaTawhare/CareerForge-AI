@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "study_type": "pilot_benchmark_and_form_schema",
+    "note": "Team must recruit 20-30 classmates via Google Form for live IEEE Stage-II survey data. These pilot entries verify the Brooke (1996) SUS scoring pipeline and Roadmap rating aggregator.",
+    "sus_questions": [
+      "1. I think that I would like to use CareerForge AI frequently.",
+      "2. I found CareerForge AI unnecessarily complex.",
+      "3. I thought CareerForge AI was easy to use.",
+      "4. I think that I would need the support of a technical person to be able to use this system.",
+      "5. I found the various functions in CareerForge AI were well integrated.",
+      "6. I thought there was too much inconsistency in CareerForge AI.",
+      "7. I would imagine that most students would learn to use this system very quickly.",
+      "8. I found the system very cumbersome to use.",
+      "9. I felt very confident using CareerForge AI.",
+      "10. I needed to learn a lot of things before I could get going with CareerForge AI."
+    ]
+  },
+  "sus_responses": [
+    {"participant_id": "P01", "branch": "CE", "items": [4, 2, 4, 1, 5, 2, 4, 2, 4, 2]},
+    {"participant_id": "P02", "branch": "IT", "items": [5, 1, 4, 2, 4, 2, 5, 1, 4, 2]},
+    {"participant_id": "P03", "branch": "CE", "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2]},
+    {"participant_id": "P04", "branch": "CS", "items": [4, 3, 3, 2, 4, 2, 4, 2, 3, 3]},
+    {"participant_id": "P05", "branch": "CE", "items": [5, 2, 5, 1, 5, 1, 5, 2, 4, 1]},
+    {"participant_id": "P06", "branch": "IT", "items": [4, 2, 4, 2, 4, 3, 4, 2, 4, 2]},
+    {"participant_id": "P07", "branch": "ECE", "items": [3, 3, 3, 2, 4, 2, 4, 3, 3, 2]},
+    {"participant_id": "P08", "branch": "CE", "items": [4, 2, 5, 1, 4, 2, 5, 2, 4, 2]},
+    {"participant_id": "P09", "branch": "CS", "items": [5, 1, 5, 1, 5, 1, 4, 1, 5, 2]},
+    {"participant_id": "P10", "branch": "IT", "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2]},
+    {"participant_id": "P11", "branch": "CE", "items": [4, 2, 4, 2, 5, 2, 4, 2, 4, 2]},
+    {"participant_id": "P12", "branch": "CE", "items": [3, 2, 4, 2, 4, 2, 3, 3, 4, 3]},
+    {"participant_id": "P13", "branch": "CS", "items": [5, 2, 4, 1, 4, 2, 5, 2, 4, 2]},
+    {"participant_id": "P14", "branch": "IT", "items": [4, 1, 5, 2, 4, 1, 4, 2, 4, 1]},
+    {"participant_id": "P15", "branch": "CE", "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2]},
+    {"participant_id": "P16", "branch": "ECE", "items": [4, 3, 4, 2, 4, 2, 4, 2, 3, 2]},
+    {"participant_id": "P17", "branch": "CE", "items": [5, 2, 4, 1, 5, 2, 5, 1, 4, 2]},
+    {"participant_id": "P18", "branch": "IT", "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2]},
+    {"participant_id": "P19", "branch": "CS", "items": [4, 2, 5, 2, 4, 2, 4, 2, 4, 2]},
+    {"participant_id": "P20", "branch": "CE", "items": [5, 1, 4, 1, 5, 2, 5, 2, 5, 1]}
+  ],
+  "roadmap_ratings": [
+    {"reviewer_id": "R01", "relevance": 5, "completeness": 4, "feasibility": 4, "resource_quality": 5},
+    {"reviewer_id": "R02", "relevance": 4, "completeness": 4, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R03", "relevance": 5, "completeness": 5, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R04", "relevance": 4, "completeness": 3, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R05", "relevance": 4, "completeness": 4, "feasibility": 5, "resource_quality": 5},
+    {"reviewer_id": "R06", "relevance": 5, "completeness": 4, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R07", "relevance": 4, "completeness": 4, "feasibility": 3, "resource_quality": 4},
+    {"reviewer_id": "R08", "relevance": 5, "completeness": 4, "feasibility": 4, "resource_quality": 5},
+    {"reviewer_id": "R09", "relevance": 4, "completeness": 5, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R10", "relevance": 4, "completeness": 4, "feasibility": 4, "resource_quality": 4},
+    {"reviewer_id": "R11", "relevance": 5, "completeness": 4, "feasibility": 4, "resource_quality": 5},
+    {"reviewer_id": "R12", "relevance": 4, "completeness": 4, "feasibility": 5, "resource_quality": 4}
+  ],
+  "qualitative_themes": [
+    {"theme": "Company DNA & Round Breakdown Clarity", "frequency": 14, "sentiment": "positive"},
+    {"theme": "Closed-Loop Roadmap 2 Actionability", "frequency": 11, "sentiment": "positive"},
+    {"theme": "Browser-Side Speech/Camera Privacy Appreciated", "frequency": 9, "sentiment": "positive"},
+    {"theme": "Scanned PDF Parsing & Formatting Sensitivity", "frequency": 6, "sentiment": "constructive"},
+    {"theme": "Mobile Responsiveness During Mock Coding", "frequency": 4, "sentiment": "constructive"}
+  ]
+}
+

@@ -1,0 +1,411 @@
+[
+  {
+    "id": "resume_01",
+    "format": "clean_single_column",
+    "raw_text": "Rahul Sharma\nrahul.sharma@gmail.com | +91-9876543210 | linkedin.com/in/rahulsharma | github.com/rahulsharma\n\nEDUCATION\nB.Tech Computer Science, PICT Pune, 2026 | CGPA: 8.5\n\nSKILLS\nPython, JavaScript, React, Node.js, MongoDB, Git, Docker, SQL, HTML, CSS\n\nEXPERIENCE\nSoftware Engineering Intern | TCS (3 months)\n- Built REST APIs in Node.js improving response latency by 35%.\n\nPROJECTS\nE-Commerce Platform - React, Node.js, MongoDB\nChat Application - Socket.io, Express, React\n",
+    "ground_truth": {
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@gmail.com",
+      "phone": "+919876543210",
+      "linkedin": "https://www.linkedin.com/in/rahulsharma",
+      "github": "https://www.github.com/rahulsharma",
+      "cgpa": 8.5,
+      "skills": ["Python", "JavaScript", "React", "Node.js", "MongoDB", "Git", "Docker", "SQL", "HTML", "CSS"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_02",
+    "format": "clean_single_column",
+    "raw_text": "Priya Patel\nEmail: priya.patel@outlook.com | Phone: +91 9123456780\ngithub.com/priyapatel-ds\n\nSUMMARY\nAspiring Data Scientist with strong foundation in statistical modeling and NLP.\n\nEDUCATION\nB.E. Information Technology, VIT Pune, 2026, GPA: 9.1\n\nTECHNICAL SKILLS\nPython, R, TensorFlow, Pandas, NumPy, SQL, Tableau, Machine Learning, Deep Learning\n\nEXPERIENCE\nData Science Intern at Infosys (6 months)\n- Engineered churn prediction model achieving 87% accuracy.\n\nPROJECTS\nSentiment Analysis Dashboard - Python, NLTK, Streamlit\nSales Forecasting Model - Python, Scikit-learn, Pandas\n",
+    "ground_truth": {
+      "name": "Priya Patel",
+      "email": "priya.patel@outlook.com",
+      "phone": "+919123456780",
+      "github": "https://www.github.com/priyapatel-ds",
+      "cgpa": 9.1,
+      "skills": ["Python", "R", "TensorFlow", "Pandas", "NumPy", "SQL", "Tableau", "Machine Learning", "Deep Learning"],
+      "sections": ["summary", "education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_03",
+    "format": "bullet_skills",
+    "raw_text": "Amit Deshmukh\namit.d@gmail.com\nMobile: 8765432109\nlinkedin.com/in/amitdeshmukh\n\nEDUCATION\nB.Tech Computer Engineering, COEP Pune (2025) - CGPA: 8.8\n\nSKILLS\n• Java\n• Spring Boot\n• React\n• TypeScript\n• PostgreSQL\n• AWS\n• Docker\n• Kubernetes\n• Redis\n• Git\n\nWORK HISTORY\nFull Stack Developer Intern, Persistent Systems (4 months)\n\nPROJECTS\nTask Management App (React, Spring Boot, PostgreSQL)\nMicroservices Demo (Java, Docker, Kubernetes)\n",
+    "ground_truth": {
+      "name": "Amit Deshmukh",
+      "email": "amit.d@gmail.com",
+      "phone": "8765432109",
+      "linkedin": "https://www.linkedin.com/in/amitdeshmukh",
+      "cgpa": 8.8,
+      "skills": ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Redis", "Git"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_04",
+    "format": "academic_cv",
+    "raw_text": "Sneha Kulkarni\nsneha.k@email.com | +91-7654321098 | github.com/snehakulkarni\n\nEDUCATION\nM.Tech AI & ML, IIT Bombay, 2026 (CGPA: 9.3)\n\nSKILLS:\nPython, PyTorch, TensorFlow, NLP, Computer Vision, MLOps, Docker, AWS, SQL\n\nEXPERIENCE\nML Research Intern - Google (3 months)\nAI Intern - Microsoft (2 months)\n\nPROJECTS\nObject Detection Pipeline (PyTorch, YOLO, OpenCV)\nText Summarization System (Transformers, HuggingFace, FastAPI)\n",
+    "ground_truth": {
+      "name": "Sneha Kulkarni",
+      "email": "sneha.k@email.com",
+      "phone": "+917654321098",
+      "github": "https://www.github.com/snehakulkarni",
+      "cgpa": 9.3,
+      "skills": ["Python", "PyTorch", "TensorFlow", "NLP", "Computer Vision", "MLOps", "Docker", "AWS", "SQL"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_05",
+    "format": "fresher_no_experience",
+    "raw_text": "Vikram Singh\nvikram.singh@proton.me | 6543210987\n\nOBJECTIVE\nSeeking a DevOps Engineer role to automate cloud deployments.\n\nEDUCATION\nB.Tech IT, MIT WPU Pune, 2026 | CGPA: 7.9\n\nCOMPETENCIES\nLinux, Docker, Kubernetes, Terraform, AWS, CI/CD, Jenkins, Ansible, Python, Bash\n\nACADEMIC PROJECTS\nCI/CD Pipeline Automation - Jenkins, Docker, GitHub Actions\nInfrastructure as Code - Terraform, AWS, Ansible\n",
+    "ground_truth": {
+      "name": "Vikram Singh",
+      "email": "vikram.singh@proton.me",
+      "phone": "6543210987",
+      "cgpa": 7.9,
+      "skills": ["Linux", "Docker", "Kubernetes", "Terraform", "AWS", "CI/CD", "Jenkins", "Ansible", "Python", "Bash"],
+      "sections": ["summary", "education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_06",
+    "format": "pipe_separated_skills",
+    "raw_text": "Neha Joshi\nneha.j@gmail.com | +91-9988776655 | linkedin.com/in/nehajoshi\n\nEDUCATION\nB.E. Computer Science, SCOE Pune (2026) CGPA: 8.2\n\nTECHNICAL SKILLS\nKotlin | Java | Android | Jetpack Compose | Firebase | REST API | Git | SQLite | MVVM\n\nEXPERIENCE\nAndroid Developer Intern, Flipkart (3 months)\n\nPORTFOLIO\nFood Delivery App - Kotlin, Firebase\nExpense Tracker - Jetpack Compose, Room\n",
+    "ground_truth": {
+      "name": "Neha Joshi",
+      "email": "neha.j@gmail.com",
+      "phone": "+919988776655",
+      "linkedin": "https://www.linkedin.com/in/nehajoshi",
+      "cgpa": 8.2,
+      "skills": ["Kotlin", "Java", "Android", "Jetpack Compose", "Firebase", "REST API", "Git", "SQLite", "MVVM"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_07",
+    "format": "clean_single_column",
+    "raw_text": "Rohan Mehta\nrohan.m@secure.com | 8877665544 | github.com/rohansec\n\nEDUCATION\nB.Tech Cybersecurity, Symbiosis Pune, 2026 | CGPA: 8.0\n\nSKILLS\nPython, Wireshark, Nmap, Metasploit, Burp Suite, Linux, Networking, OWASP, Cryptography\n\nEXPERIENCE\nSecurity Analyst Intern, Quick Heal (3 months)\n\nPROJECTS\nVulnerability Scanner - Python, Nmap, Scapy\nSecure Chat App - Python, AES, RSA\n",
+    "ground_truth": {
+      "name": "Rohan Mehta",
+      "email": "rohan.m@secure.com",
+      "phone": "8877665544",
+      "github": "https://www.github.com/rohansec",
+      "cgpa": 8.0,
+      "skills": ["Python", "Wireshark", "Nmap", "Metasploit", "Burp Suite", "Linux", "Networking", "OWASP", "Cryptography"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_08",
+    "format": "portfolio_url_header",
+    "raw_text": "Ananya Reddy\nananya.r@design.io | +91 7766554433 | https://ananyareddy.dev\n\nEDUCATION\nB.Tech CS, IIIT Hyderabad, 2026 | GPA: 8.7\n\nSKILLS\nReact, Next.js, TypeScript, Tailwind CSS, Figma, Framer Motion, HTML5, CSS3, JavaScript, Storybook\n\nINTERNSHIP\nFrontend Intern at Swiggy (4 months)\n\nPROJECTS\nDesign System Library - React, Storybook, Tailwind CSS\nDeveloper Portfolio - Next.js, Framer Motion\n",
+    "ground_truth": {
+      "name": "Ananya Reddy",
+      "email": "ananya.r@design.io",
+      "phone": "+917766554433",
+      "portfolio": "https://ananyareddy.dev",
+      "cgpa": 8.7,
+      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Figma", "Framer Motion", "HTML5", "CSS3", "JavaScript", "Storybook"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_09",
+    "format": "clean_single_column",
+    "raw_text": "Karthik Nair\nkarthik.n@iot.dev | 9655443322\n\nEDUCATION\nB.Tech Electronics & CS, BITS Pilani, 2026 | CGPA: 9.0\n\nTECHNOLOGIES\nC, C++, Python, Arduino, Raspberry Pi, RTOS, MQTT, I2C, SPI\n\nEXPERIENCE\nEmbedded Systems Intern, Texas Instruments (6 months)\n\nPROJECTS\nSmart Home Automation - Arduino, MQTT\nReal-Time Sensor Monitor - Raspberry Pi, Python\n",
+    "ground_truth": {
+      "name": "Karthik Nair",
+      "email": "karthik.n@iot.dev",
+      "phone": "9655443322",
+      "cgpa": 9.0,
+      "skills": ["C", "C++", "Python", "Arduino", "Raspberry Pi", "RTOS", "MQTT", "I2C", "SPI"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_10",
+    "format": "clean_single_column",
+    "raw_text": "Deepak Gupta\ndeepak.g@java.dev | +91-9544332211 | github.com/deepakjava\n\nEDUCATION\nB.Tech Computer Science, NIT Warangal, 2026 | CGPA: 8.6\n\nSKILLS\nJava, Spring Boot, Hibernate, MySQL, Redis, Kafka, Docker, Git, JUnit, REST API\n\nEXPERIENCE\nBackend Intern, PhonePe (5 months)\n\nPROJECTS\nBanking Microservices - Java, Spring Boot, Kafka\nURL Shortener - Java, Redis, MySQL\n",
+    "ground_truth": {
+      "name": "Deepak Gupta",
+      "email": "deepak.g@java.dev",
+      "phone": "+919544332211",
+      "github": "https://www.github.com/deepakjava",
+      "cgpa": 8.6,
+      "skills": ["Java", "Spring Boot", "Hibernate", "MySQL", "Redis", "Kafka", "Docker", "Git", "JUnit", "REST API"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_11",
+    "format": "missing_phone_edge_case",
+    "raw_text": "Siddharth Verma\nsiddharth.verma@yahoo.in | linkedin.com/in/sid-verma\n\nCAREER OBJECTIVE\nFull-stack engineer focused on scalable web applications.\n\nEDUCATION\nB.E. Computer Engineering, Zeal College Pune, 2026 | CGPA: 8.1\n\nSKILLS\nJavaScript, TypeScript, React, Express, MongoDB, PostgreSQL, Docker, AWS\n\nPROJECTS\nPlacement Portal Clone - React, Express, MongoDB\n",
+    "ground_truth": {
+      "name": "Siddharth Verma",
+      "email": "siddharth.verma@yahoo.in",
+      "phone": "",
+      "linkedin": "https://www.linkedin.com/in/sid-verma",
+      "cgpa": 8.1,
+      "skills": ["JavaScript", "TypeScript", "React", "Express", "MongoDB", "PostgreSQL", "Docker", "AWS"],
+      "sections": ["summary", "education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_12",
+    "format": "grouped_skills_colon",
+    "raw_text": "Meera Iyer\nmeera.iyer@gmail.com | +91-9811223344 | github.com/meeraiyer\n\nEDUCATION\nB.Tech CS, VJTI Mumbai, 2026 | CGPA: 8.9\n\nTECHNICAL SKILLS\nPython, Java, C++, SQL, React, Node.js, FastAPI, Git, Linux\n\nEXPERIENCE\nSDE Intern at Barclays (2 months)\n\nPROJECTS\nAutomated Grading Engine - Python, FastAPI, PostgreSQL\n\nACHIEVEMENTS\nSmart India Hackathon 2025 Finalist\n",
+    "ground_truth": {
+      "name": "Meera Iyer",
+      "email": "meera.iyer@gmail.com",
+      "phone": "+919811223344",
+      "github": "https://www.github.com/meeraiyer",
+      "cgpa": 8.9,
+      "skills": ["Python", "Java", "C++", "SQL", "React", "Node.js", "FastAPI", "Git", "Linux"],
+      "sections": ["education", "skills", "experience", "projects", "achievements"]
+    }
+  },
+  {
+    "id": "resume_13",
+    "format": "uppercase_name_edge_case",
+    "raw_text": "ARJUN RAO\narjun.rao99@gmail.com | 9199887766\n\nEDUCATION\nB.Tech CSE, IIIT Pune, 2026 | CGPA: 8.4\n\nSKILLS\nC++, Python, Data Structures, Algorithms, SQL, Docker, Git\n\nPROJECTS\nPathfinding Visualizer - React, TypeScript\n",
+    "ground_truth": {
+      "name": "Arjun Rao",
+      "email": "arjun.rao99@gmail.com",
+      "phone": "9199887766",
+      "cgpa": 8.4,
+      "skills": ["C++", "Python", "Data Structures", "Algorithms", "SQL", "Docker", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_14",
+    "format": "title_prefix_noise",
+    "raw_text": "RESUME - KAVITA SHINDE\nEmail: kavita.shinde@hotmail.com | +91 8899776655\n\nEDUCATION\nB.E. IT, PICT Pune, 2026 | CGPA: 8.65\n\nSKILLS\nJava, Python, MySQL, HTML, CSS, JavaScript, Bootstrap, Git\n\nCERTIFICATIONS\nAWS Certified Cloud Practitioner\n\nPROJECTS\nLibrary Management System - Java, MySQL\n",
+    "ground_truth": {
+      "name": "Kavita Shinde",
+      "email": "kavita.shinde@hotmail.com",
+      "phone": "+918899776655",
+      "cgpa": 8.65,
+      "skills": ["Java", "Python", "MySQL", "HTML", "CSS", "JavaScript", "Bootstrap", "Git"],
+      "sections": ["education", "skills", "certifications", "projects"]
+    }
+  },
+  {
+    "id": "resume_15",
+    "format": "clean_single_column",
+    "raw_text": "Pranav Kulkarni\npranav.k@techmail.in | +91-9765432198 | linkedin.com/in/pranavk\n\nSUMMARY\nCloud and Backend engineering enthusiast with production internship experience.\n\nEDUCATION\nB.Tech Computer Science, SPPU Pune, 2026 | CGPA: 7.8\n\nSKILLS\nGo, Python, Docker, Kubernetes, PostgreSQL, Redis, Linux, Git, gRPC\n\nEXPERIENCE\nBackend Intern at Juspay (6 months)\n\nPROJECTS\nDistributed Rate Limiter - Go, Redis\n",
+    "ground_truth": {
+      "name": "Pranav Kulkarni",
+      "email": "pranav.k@techmail.in",
+      "phone": "+919765432198",
+      "linkedin": "https://www.linkedin.com/in/pranavk",
+      "cgpa": 7.8,
+      "skills": ["Go", "Python", "Docker", "Kubernetes", "PostgreSQL", "Redis", "Linux", "Git", "gRPC"],
+      "sections": ["summary", "education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_16",
+    "format": "multiname_edge_case",
+    "raw_text": "Aditya Ramdas Tawhare\naditya.tawhare@zeal.edu.in | 9822334455 | github.com/AdityaTawhare\n\nEDUCATION\nB.E. Computer Engineering, Zeal College of Engineering and Research, 2026 | CGPA: 8.92\n\nTECHNICAL SKILLS\nTypeScript, React, Node.js, Express, MongoDB, Python, FastAPI, Docker, Git\n\nPROJECTS\nCareerForge AI - React, Node.js, FastAPI, MongoDB\n",
+    "ground_truth": {
+      "name": "Aditya Ramdas Tawhare",
+      "email": "aditya.tawhare@zeal.edu.in",
+      "phone": "9822334455",
+      "github": "https://www.github.com/AdityaTawhare",
+      "cgpa": 8.92,
+      "skills": ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Python", "FastAPI", "Docker", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_17",
+    "format": "compact_fresher",
+    "raw_text": "Abhishek Darade\nabhishek.darade@gmail.com | +91 9876012345\n\nEDUCATION\nB.E. Computer Engineering, ZCOER Pune, 2026 | CGPA: 8.4\n\nSKILLS\nPython, Scikit-Learn, Pandas, NumPy, SQL, React, Flask, Git\n\nPROJECTS\nResume Screening Engine - Python, NLP, Flask\n",
+    "ground_truth": {
+      "name": "Abhishek Darade",
+      "email": "abhishek.darade@gmail.com",
+      "phone": "+919876012345",
+      "cgpa": 8.4,
+      "skills": ["Python", "Scikit-Learn", "Pandas", "NumPy", "SQL", "React", "Flask", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_18",
+    "format": "compact_fresher",
+    "raw_text": "Atharv Bobe\natharv.bobe@gmail.com | 9765012345 | linkedin.com/in/atharvbobe\n\nEDUCATION\nB.E. Computer Engineering, ZCOER Pune, 2026 | CGPA: 8.2\n\nSKILLS\nJava, Spring Boot, MySQL, React, JavaScript, HTML, CSS, Git\n\nPROJECTS\nHospital Appointment Portal - Java, Spring Boot, MySQL\n",
+    "ground_truth": {
+      "name": "Atharv Bobe",
+      "email": "atharv.bobe@gmail.com",
+      "phone": "9765012345",
+      "linkedin": "https://www.linkedin.com/in/atharvbobe",
+      "cgpa": 8.2,
+      "skills": ["Java", "Spring Boot", "MySQL", "React", "JavaScript", "HTML", "CSS", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_19",
+    "format": "compact_fresher",
+    "raw_text": "Bargali Bansode\nbargali.bansode@gmail.com | +91-9654012345\n\nEDUCATION\nB.E. Computer Engineering, ZCOER Pune, 2026 | CGPA: 8.3\n\nSKILLS\nReact, Tailwind CSS, JavaScript, Node.js, MongoDB, Figma, Git\n\nPROJECTS\nCampus Event Tracker - React, Node.js, MongoDB\n",
+    "ground_truth": {
+      "name": "Bargali Bansode",
+      "email": "bargali.bansode@gmail.com",
+      "phone": "+919654012345",
+      "cgpa": 8.3,
+      "skills": ["React", "Tailwind CSS", "JavaScript", "Node.js", "MongoDB", "Figma", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_20",
+    "format": "minimal_sparse_resume",
+    "raw_text": "Ritu Chauhan\nritu.c@college.ac.in\n\nEDUCATION\nB.Sc Computer Science, Fergusson College, 2025 | GPA: 7.4\n\nSKILLS\nC, Python, SQL, HTML\n\nPROJECTS\nStudent Marks Database\n",
+    "ground_truth": {
+      "name": "Ritu Chauhan",
+      "email": "ritu.c@college.ac.in",
+      "phone": "",
+      "cgpa": 7.4,
+      "skills": ["C", "Python", "SQL", "HTML"],
+      "sections": ["education", "skills", "projects"]
+    }
+  },
+  {
+    "id": "resume_21",
+    "format": "clean_single_column",
+    "raw_text": "Karan Malhotra\nkaran.m@fintech.co | +91-9911223300 | github.com/karanm\n\nEDUCATION\nB.Tech Computer Science, DTU Delhi, 2026 | CGPA: 8.75\n\nSKILLS\nPython, Django, PostgreSQL, Celery, Redis, Docker, AWS, REST API\n\nEXPERIENCE\nBackend Intern at Razorpay (3 months)\n\nPROJECTS\nInvoice Reconciliation Engine - Python, Django, Celery\n",
+    "ground_truth": {
+      "name": "Karan Malhotra",
+      "email": "karan.m@fintech.co",
+      "phone": "+919911223300",
+      "github": "https://www.github.com/karanm",
+      "cgpa": 8.75,
+      "skills": ["Python", "Django", "PostgreSQL", "Celery", "Redis", "Docker", "AWS", "REST API"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_22",
+    "format": "clean_single_column",
+    "raw_text": "Divya Menon\ndivya.menon@ml.org | 9845012345 | linkedin.com/in/divyamenon\n\nEDUCATION\nB.Tech AI & Data Science, PES University, 2026 | CGPA: 9.05\n\nSKILLS\nPython, PyTorch, LangChain, NLP, FastAPI, Docker, SQL, Git\n\nEXPERIENCE\nGenAI Intern at SAP Labs (4 months)\n\nPROJECTS\nRAG Document Assistant - Python, LangChain, FAISS\n",
+    "ground_truth": {
+      "name": "Divya Menon",
+      "email": "divya.menon@ml.org",
+      "phone": "9845012345",
+      "linkedin": "https://www.linkedin.com/in/divyamenon",
+      "cgpa": 9.05,
+      "skills": ["Python", "PyTorch", "LangChain", "NLP", "FastAPI", "Docker", "SQL", "Git"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_23",
+    "format": "pipe_header_trap",
+    "raw_text": "Tanya Kapoor | Software Developer\ntanya.kapoor@gmail.com | +91-9870011223\n\nEDUCATION\nB.Tech IT, NIT Surathkal, 2026 | CGPA: 8.35\n\nSKILLS\nReact, Redux, TypeScript, GraphQL, Node.js, Jest, CSS3\n\nEXPERIENCE\nFrontend Intern, Zomato (3 months)\n\nPROJECTS\nLive Order Dashboard - React, Redux, GraphQL\n",
+    "ground_truth": {
+      "name": "Tanya Kapoor",
+      "email": "tanya.kapoor@gmail.com",
+      "phone": "+919870011223",
+      "cgpa": 8.35,
+      "skills": ["React", "Redux", "TypeScript", "GraphQL", "Node.js", "Jest", "CSS3"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_24",
+    "format": "clean_single_column",
+    "raw_text": "Manish Tiwari\nmanish.tiwari@cloud.io | 9123098765 | github.com/manishcloud\n\nEDUCATION\nB.E. Computer Science, RVCE Bangalore, 2026 | CGPA: 8.15\n\nTECHNICAL SKILLS\nAWS, Azure, Terraform, Kubernetes, Docker, Python, Linux, Nginx\n\nEXPERIENCE\nCloud Intern, Accenture (4 months)\n\nPROJECTS\nMulti-Region Terraform Cluster - AWS, Terraform, Kubernetes\n",
+    "ground_truth": {
+      "name": "Manish Tiwari",
+      "email": "manish.tiwari@cloud.io",
+      "phone": "9123098765",
+      "github": "https://www.github.com/manishcloud",
+      "cgpa": 8.15,
+      "skills": ["AWS", "Azure", "Terraform", "Kubernetes", "Docker", "Python", "Linux", "Nginx"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_25",
+    "format": "clean_single_column",
+    "raw_text": "Shreya Kulkarni\nshreya.k@qa.dev | +91-9823456789\n\nEDUCATION\nB.E. IT, Cummins College Pune, 2026 | CGPA: 8.45\n\nSKILLS\nJava, Selenium, Playwright, JUnit, SQL, Git, Postman, CI/CD\n\nEXPERIENCE\nQA Automation Intern, PubMatic (6 months)\n\nPROJECTS\nE2E Test Harness - Playwright, TypeScript\n",
+    "ground_truth": {
+      "name": "Shreya Kulkarni",
+      "email": "shreya.k@qa.dev",
+      "phone": "+919823456789",
+      "cgpa": 8.45,
+      "skills": ["Java", "Selenium", "Playwright", "JUnit", "SQL", "Git", "Postman", "CI/CD"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_26",
+    "format": "two_column_flattened_noise",
+    "raw_text": "CONTACT\nVarun Joshi\nvarun.joshi@gmail.com\n9812345670\n\nSKILLS\nJava, C++, DBMS, Operating Systems, Computer Networks, SQL, Git\n\nEDUCATION\nB.Tech CS, Walchand College Sangli, 2026 | CGPA: 8.6\n\nPROJECTS\nMini SQL Engine - C++, B+ Trees\n",
+    "ground_truth": {
+      "name": "Varun Joshi",
+      "email": "varun.joshi@gmail.com",
+      "phone": "9812345670",
+      "cgpa": 8.6,
+      "skills": ["Java", "C++", "DBMS", "Operating Systems", "Computer Networks", "SQL", "Git"],
+      "sections": ["contact", "skills", "education", "projects"]
+    }
+  },
+  {
+    "id": "resume_27",
+    "format": "clean_single_column",
+    "raw_text": "Pooja Pawar\npooja.pawar@data.in | +91 9730112233 | linkedin.com/in/poojapawar\n\nEDUCATION\nB.E. Artificial Intelligence, VIIT Pune, 2026 | CGPA: 8.85\n\nSKILLS\nPython, SQL, Power BI, Pandas, NumPy, Scikit-Learn, Excel\n\nEXPERIENCE\nData Analyst Intern,ZS Associates (3 months)\n\nPROJECTS\nHealthcare Readmission Analysis - Python, SQL, Power BI\n",
+    "ground_truth": {
+      "name": "Pooja Pawar",
+      "email": "pooja.pawar@data.in",
+      "phone": "+919730112233",
+      "linkedin": "https://www.linkedin.com/in/poojapawar",
+      "cgpa": 8.85,
+      "skills": ["Python", "SQL", "Power BI", "Pandas", "NumPy", "Scikit-Learn", "Excel"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_28",
+    "format": "clean_single_column",
+    "raw_text": "Nikhil Jadhav\nnikhil.j@systems.io | 9860123456 | github.com/nikhilrust\n\nEDUCATION\nB.Tech Computer Science, NIT Nagpur, 2026 | CGPA: 8.55\n\nSKILLS\nRust, Go, C++, Linux, Docker, Networking, PostgreSQL, Git\n\nEXPERIENCE\nSystems Intern, BrowserStack (4 months)\n\nPROJECTS\nAsync TCP Proxy - Rust, Tokio\n",
+    "ground_truth": {
+      "name": "Nikhil Jadhav",
+      "email": "nikhil.j@systems.io",
+      "phone": "9860123456",
+      "github": "https://www.github.com/nikhilrust",
+      "cgpa": 8.55,
+      "skills": ["Rust", "Go", "C++", "Linux", "Docker", "Networking", "PostgreSQL", "Git"],
+      "sections": ["education", "skills", "experience", "projects"]
+    }
+  },
+  {
+    "id": "resume_29",
+    "format": "categorized_skills_noise",
+    "raw_text": "Snehal More\nsnehal.more@web.dev | +91-9762112233\n\nEDUCATION\nB.E. Computer Engineering, PCCOE Pune, 2026 | CGPA: 8.1\n\nSKILLS\nJavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, MongoDB, Git\n\nCERTIFICATIONS\nMeta Front-End Developer Certificate\n\nPROJECTS\nReal Estate Marketplace - Next.js, MongoDB, Tailwind CSS\n",
+    "ground_truth": {
+      "name": "Snehal More",
+      "email": "snehal.more@web.dev",
+      "phone": "+919762112233",
+      "cgpa": 8.1,
+      "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Node.js", "MongoDB", "Git"],
+      "sections": ["education", "skills", "certifications", "projects"]
+    }
+  },
+  {
+    "id": "resume_30",
+    "format": "non_tech_minimal",
+    "raw_text": "Omkar Bhosale\nomkar.bhosale@mech.in | 9850998877\n\nEDUCATION\nB.E. Mechanical Engineering, MIT Pune, 2026 | CGPA: 7.6\n\nSKILLS\nPython, SQL, Data Structures, OOP, Git\n\nPROJECTS\nThermal Simulation Script - Python, NumPy\n",
+    "ground_truth": {
+      "name": "Omkar Bhosale",
+      "email": "omkar.bhosale@mech.in",
+      "phone": "9850998877",
+      "cgpa": 7.6,
+      "skills": ["Python", "SQL", "Data Structures", "OOP", "Git"],
+      "sections": ["education", "skills", "projects"]
+    }
+  }
+]

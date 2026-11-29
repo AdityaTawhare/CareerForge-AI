@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Search, LayoutDashboard, FileText, User, Target, BarChart2, Map, Mic, Briefcase, MessageSquare, Settings, ArrowRight } from 'lucide-react';
+import { Search, LayoutDashboard, FileText, User, Target, BarChart2, Map, Mic, Briefcase, MessageSquare, Settings, ArrowRight, FlaskConical } from 'lucide-react';
 import { ROUTES } from '@/lib/constants';
 import { useKeyboardShortcut } from '@/hooks/useKeyboardShortcut';
 import styles from './CommandPalette.module.css';
@@ -16,6 +16,7 @@ const commands = [
   { label: 'Mock Interview', href: ROUTES.MOCK_SETUP,  icon: Mic,             category: 'Navigate' },
   { label: 'Job Tracker',    href: ROUTES.JOB_TRACKER, icon: Briefcase,       category: 'Navigate' },
   { label: 'AI Coach',       href: ROUTES.COACH_CHAT,  icon: MessageSquare,   category: 'Navigate' },
+  { label: 'Evaluation',     href: ROUTES.EVALUATION,  icon: FlaskConical,    category: 'Navigate' },
   { label: 'Settings',       href: ROUTES.SETTINGS,    icon: Settings,        category: 'Settings' },
 ];
 

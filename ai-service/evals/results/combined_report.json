@@ -1,0 +1,550 @@
+{
+  "generated_at": "2026-11-29T16:02:51.853156",
+  "evaluations": {
+    "resume_parser": {
+      "name": {
+        "accuracy": 0.9667,
+        "correct": 29,
+        "total": 30
+      },
+      "email": {
+        "accuracy": 1.0,
+        "correct": 30,
+        "total": 30
+      },
+      "phone": {
+        "accuracy": 1.0,
+        "correct": 30,
+        "total": 30
+      },
+      "cgpa": {
+        "accuracy": 1.0,
+        "correct": 30,
+        "total": 30
+      },
+      "skills": {
+        "precision": 0.5664,
+        "recall": 0.9045,
+        "f1": 0.6922
+      },
+      "sections": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "is_resume_detection_rate": 1.0,
+      "overall_exact_accuracy": 0.9889,
+      "overall_f1": 0.8461,
+      "avg_latency_ms": 799.521,
+      "llm_fallback_used": false,
+      "notes": "Evaluated deterministic regex/heuristic stage (use_llm_fallback=False). Structured arrays (education, experience, projects) depend on LLM fallback in production."
+    },
+    "parser_confusion_count": 30,
+    "jd_extraction": {
+      "all_skills": {
+        "precision": 0.8874,
+        "recall": 0.9589,
+        "f1": 0.9203
+      },
+      "must_have": {
+        "precision": 0.8728,
+        "recall": 0.9574,
+        "f1": 0.9113
+      },
+      "nice_to_have": {
+        "precision": 0.8865,
+        "recall": 0.9617,
+        "f1": 0.9168
+      }
+    },
+    "ats_sanity": {
+      "pearson_correlation": 0.964,
+      "spearman_correlation": 0.9602,
+      "mean_absolute_error": 8.5,
+      "rmse": 9.6333,
+      "interpretation": "strong",
+      "human_mean": 68.75,
+      "ai_mean": 76.05,
+      "mean_section_scores": {
+        "format": 18.35,
+        "keywords": 16.45,
+        "impact": 13.0,
+        "clarity": 17.0,
+        "completeness": 11.25
+      }
+    },
+    "ats_points": [
+      {
+        "id": "ats_01",
+        "human": 80.0,
+        "ai": 87.0
+      },
+      {
+        "id": "ats_02",
+        "human": 85.0,
+        "ai": 97.0
+      },
+      {
+        "id": "ats_03",
+        "human": 90.0,
+        "ai": 97.0
+      },
+      {
+        "id": "ats_04",
+        "human": 95.0,
+        "ai": 100.0
+      },
+      {
+        "id": "ats_05",
+        "human": 55.0,
+        "ai": 48.0
+      },
+      {
+        "id": "ats_06",
+        "human": 70.0,
+        "ai": 81.0
+      },
+      {
+        "id": "ats_07",
+        "human": 65.0,
+        "ai": 64.0
+      },
+      {
+        "id": "ats_08",
+        "human": 80.0,
+        "ai": 87.0
+      },
+      {
+        "id": "ats_09",
+        "human": 75.0,
+        "ai": 82.0
+      },
+      {
+        "id": "ats_10",
+        "human": 85.0,
+        "ai": 97.0
+      },
+      {
+        "id": "ats_11",
+        "human": 40.0,
+        "ai": 43.0
+      },
+      {
+        "id": "ats_12",
+        "human": 25.0,
+        "ai": 23.0
+      },
+      {
+        "id": "ats_13",
+        "human": 60.0,
+        "ai": 72.0
+      },
+      {
+        "id": "ats_14",
+        "human": 80.0,
+        "ai": 92.0
+      },
+      {
+        "id": "ats_15",
+        "human": 50.0,
+        "ai": 48.0
+      },
+      {
+        "id": "ats_16",
+        "human": 85.0,
+        "ai": 92.0
+      },
+      {
+        "id": "ats_17",
+        "human": 75.0,
+        "ai": 89.0
+      },
+      {
+        "id": "ats_18",
+        "human": 65.0,
+        "ai": 77.0
+      },
+      {
+        "id": "ats_19",
+        "human": 70.0,
+        "ai": 89.0
+      },
+      {
+        "id": "ats_20",
+        "human": 45.0,
+        "ai": 56.0
+      }
+    ],
+    "scoring_agreement": {
+      "overall": {
+        "cohens_kappa": 0.0517,
+        "weighted_kappa": 0.3403,
+        "pearson_r": 0.6002,
+        "mae": 1.2267,
+        "interpretation": "slight",
+        "weighted_interpretation": "fair"
+      },
+      "human_inter_rater": {
+        "cohens_kappa": 0.4234,
+        "weighted_kappa": 0.7339,
+        "pearson_r": 0.9228,
+        "mae": 0.3733,
+        "interpretation": "moderate",
+        "weighted_interpretation": "substantial"
+      },
+      "per_dimension": {
+        "relevance": {
+          "cohens_kappa": 0.1329,
+          "weighted_kappa": 0.4406,
+          "pearson_r": 0.6932,
+          "mae": 1.0667,
+          "interpretation": "slight",
+          "weighted_interpretation": "moderate"
+        },
+        "depth": {
+          "cohens_kappa": -0.052,
+          "weighted_kappa": 0.2174,
+          "pearson_r": 0.7448,
+          "mae": 1.8,
+          "interpretation": "poor",
+          "weighted_interpretation": "fair"
+        },
+        "communication": {
+          "cohens_kappa": 0.0636,
+          "weighted_kappa": 0.2554,
+          "pearson_r": 0.471,
+          "mae": 1.3667,
+          "interpretation": "slight",
+          "weighted_interpretation": "fair"
+        },
+        "structure": {
+          "cohens_kappa": 0.0393,
+          "weighted_kappa": 0.2984,
+          "pearson_r": 0.5131,
+          "mae": 1.2333,
+          "interpretation": "slight",
+          "weighted_interpretation": "fair"
+        },
+        "confidence": {
+          "cohens_kappa": 0.0895,
+          "weighted_kappa": 0.469,
+          "pearson_r": 0.7943,
+          "mae": 0.6667,
+          "interpretation": "slight",
+          "weighted_interpretation": "moderate"
+        }
+      },
+      "scorer_mode": "deterministic_fallback_rubric (offline mode without external LLM calls)"
+    },
+    "ablation_study": {
+      "backend": "sentence-transformers/all-MiniLM-L6-v2 (local)",
+      "summary": {
+        "rules_exact": {
+          "mae": 38.85,
+          "rmse": 45.06,
+          "accuracy_at_10": 0.15,
+          "pearson_r": 0.471,
+          "n": 20
+        },
+        "rules_aliases": {
+          "mae": 8.8,
+          "rmse": 11.37,
+          "accuracy_at_10": 0.75,
+          "pearson_r": 0.8869,
+          "n": 20
+        },
+        "sbert_only": {
+          "mae": 10.2,
+          "rmse": 13.2,
+          "accuracy_at_10": 0.6,
+          "pearson_r": 0.8945,
+          "n": 20
+        },
+        "full_hybrid": {
+          "mae": 8.47,
+          "rmse": 11.7,
+          "accuracy_at_10": 0.85,
+          "pearson_r": 0.8845,
+          "n": 20
+        }
+      },
+      "improvement": {
+        "mae_reduction_exact_to_full": 30.38,
+        "alias_contribution_mae": 30.05,
+        "hybrid_over_aliases_mae": 0.33,
+        "accuracy_gain_exact_to_full": 0.7
+      }
+    },
+    "user_study": {
+      "study_type": "pilot_benchmark_and_form_schema",
+      "note": "Team must recruit 20-30 classmates via Google Form for live IEEE Stage-II survey data. These pilot entries verify the Brooke (1996) SUS scoring pipeline and Roadmap rating aggregator.",
+      "sus": {
+        "participants": 20,
+        "mean": 78.62,
+        "median": 77.5,
+        "std_dev": 9.3,
+        "min": 62.5,
+        "max": 95.0,
+        "benchmark_threshold": 68.0,
+        "grade": "B (Good)",
+        "distribution": {
+          "<50": 0,
+          "50-67.9": 3,
+          "68-79.9": 8,
+          "80+": 9
+        },
+        "per_participant": [
+          {
+            "participant_id": "P01",
+            "branch": "CE",
+            "sus_score": 80.0
+          },
+          {
+            "participant_id": "P02",
+            "branch": "IT",
+            "sus_score": 85.0
+          },
+          {
+            "participant_id": "P03",
+            "branch": "CE",
+            "sus_score": 75.0
+          },
+          {
+            "participant_id": "P04",
+            "branch": "CS",
+            "sus_score": 65.0
+          },
+          {
+            "participant_id": "P05",
+            "branch": "CE",
+            "sus_score": 92.5
+          },
+          {
+            "participant_id": "P06",
+            "branch": "IT",
+            "sus_score": 72.5
+          },
+          {
+            "participant_id": "P07",
+            "branch": "ECE",
+            "sus_score": 62.5
+          },
+          {
+            "participant_id": "P08",
+            "branch": "CE",
+            "sus_score": 82.5
+          },
+          {
+            "participant_id": "P09",
+            "branch": "CS",
+            "sus_score": 95.0
+          },
+          {
+            "participant_id": "P10",
+            "branch": "IT",
+            "sus_score": 75.0
+          },
+          {
+            "participant_id": "P11",
+            "branch": "CE",
+            "sus_score": 77.5
+          },
+          {
+            "participant_id": "P12",
+            "branch": "CE",
+            "sus_score": 65.0
+          },
+          {
+            "participant_id": "P13",
+            "branch": "CS",
+            "sus_score": 82.5
+          },
+          {
+            "participant_id": "P14",
+            "branch": "IT",
+            "sus_score": 85.0
+          },
+          {
+            "participant_id": "P15",
+            "branch": "CE",
+            "sus_score": 75.0
+          },
+          {
+            "participant_id": "P16",
+            "branch": "ECE",
+            "sus_score": 70.0
+          },
+          {
+            "participant_id": "P17",
+            "branch": "CE",
+            "sus_score": 87.5
+          },
+          {
+            "participant_id": "P18",
+            "branch": "IT",
+            "sus_score": 75.0
+          },
+          {
+            "participant_id": "P19",
+            "branch": "CS",
+            "sus_score": 77.5
+          },
+          {
+            "participant_id": "P20",
+            "branch": "CE",
+            "sus_score": 92.5
+          }
+        ]
+      },
+      "roadmap_usefulness": {
+        "reviewers": 12,
+        "overall_mean_out_of_5": 4.23,
+        "per_dimension": {
+          "relevance": {
+            "mean": 4.42,
+            "std": 0.51,
+            "n": 12
+          },
+          "completeness": {
+            "mean": 4.08,
+            "std": 0.51,
+            "n": 12
+          },
+          "feasibility": {
+            "mean": 4.08,
+            "std": 0.51,
+            "n": 12
+          },
+          "resource_quality": {
+            "mean": 4.33,
+            "std": 0.49,
+            "n": 12
+          }
+        }
+      },
+      "qualitative_themes": [
+        {
+          "theme": "Company DNA & Round Breakdown Clarity",
+          "frequency": 14,
+          "sentiment": "positive"
+        },
+        {
+          "theme": "Closed-Loop Roadmap 2 Actionability",
+          "frequency": 11,
+          "sentiment": "positive"
+        },
+        {
+          "theme": "Browser-Side Speech/Camera Privacy Appreciated",
+          "frequency": 9,
+          "sentiment": "positive"
+        },
+        {
+          "theme": "Scanned PDF Parsing & Formatting Sensitivity",
+          "frequency": 6,
+          "sentiment": "constructive"
+        },
+        {
+          "theme": "Mobile Responsiveness During Mock Coding",
+          "frequency": 4,
+          "sentiment": "constructive"
+        }
+      ]
+    },
+    "latency": {
+      "mode": "real_fastapi_testclient_benchmark",
+      "note": "In-process ASGI benchmark over FastAPI router + Pydantic + service computation (excludes external network/LLM RTT).",
+      "endpoints": [
+        {
+          "endpoint": "GET /health",
+          "requests": 50,
+          "concurrency": 1,
+          "p50_ms": 3.54,
+          "p95_ms": 5.52,
+          "p99_ms": 6.42,
+          "mean_ms": 3.82,
+          "throughput_rps": 261.6,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "FN parse_resume(offline)",
+          "requests": 50,
+          "concurrency": 1,
+          "p50_ms": 369.44,
+          "p95_ms": 491.57,
+          "p99_ms": 656.43,
+          "mean_ms": 391.93,
+          "throughput_rps": 2.6,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "POST /analyze/resume",
+          "requests": 50,
+          "concurrency": 1,
+          "p50_ms": 4.61,
+          "p95_ms": 5.79,
+          "p99_ms": 6.25,
+          "mean_ms": 4.79,
+          "throughput_rps": 208.7,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "POST /analyze/skills",
+          "requests": 50,
+          "concurrency": 1,
+          "p50_ms": 4.81,
+          "p95_ms": 6.07,
+          "p99_ms": 6.45,
+          "mean_ms": 4.96,
+          "throughput_rps": 201.4,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "POST /gap/analyze",
+          "requests": 50,
+          "concurrency": 1,
+          "p50_ms": 9.03,
+          "p95_ms": 10.55,
+          "p99_ms": 11.1,
+          "mean_ms": 9.14,
+          "throughput_rps": 109.4,
+          "error_rate_pct": 0.0
+        }
+      ],
+      "concurrency_sweep": [
+        {
+          "endpoint": "POST /gap/analyze",
+          "requests": 40,
+          "concurrency": 5,
+          "p50_ms": 40.9,
+          "p95_ms": 50.19,
+          "p99_ms": 58.8,
+          "mean_ms": 41.85,
+          "throughput_rps": 116.3,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "POST /gap/analyze",
+          "requests": 80,
+          "concurrency": 10,
+          "p50_ms": 74.17,
+          "p95_ms": 92.5,
+          "p99_ms": 98.89,
+          "mean_ms": 74.64,
+          "throughput_rps": 130.4,
+          "error_rate_pct": 0.0
+        },
+        {
+          "endpoint": "POST /gap/analyze",
+          "requests": 160,
+          "concurrency": 20,
+          "p50_ms": 153.11,
+          "p95_ms": 197.41,
+          "p99_ms": 204.65,
+          "mean_ms": 151.09,
+          "throughput_rps": 127.7,
+          "error_rate_pct": 0.0
+        }
+      ]
+    }
+  }
+}
